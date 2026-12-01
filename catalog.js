@@ -1882,5 +1882,53 @@ window.VIDEOS = [
     "dateEvidence": "11-14 广东",
     "dateVerifiedOn": "2026-11-26",
     "dateAccuracy": "按原笔记所见发布日期换算；精度到日"
+  },
+  {
+    "bvid": "BV1CX1VzVEVF",
+    "title": "召唤流安妮-熊天帝",
+    "published": "2026-11-29T12:20:23+08:00",
+    "duration": 111,
+    "thumbnail": "assets/thumbs/BV1CX1VzVEVF.jpg",
+    "thumbnailSource": "http://i0.hdslb.com/bfs/archive/78e4255771037aa96d6a44219759a0282c3c4e7f.jpg",
+    "status": "已整理",
+    "hero": "安妮",
+    "aliases": [
+      "安妮",
+      "黑暗之女",
+      "Annie",
+      "熊天帝",
+      "提伯斯"
+    ],
+    "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "乱斗螃蟹",
+    "versionNote": "按 2026-11-29 原片配音、烧录字幕与画面整理；卡牌页标题写「熊天帝」。数值、评级和触发门槛属于作者当期语境，未做当前版本实机验证。",
+    "ideaCount": 3,
+    "addedOn": "2026-12-01",
+    "publishedDisplay": "2026-11-29 12:20:23 北京时间"
+  },
+  {
+    "bvid": "BV1o619zCE85",
+    "title": "开黑究极黑科技，全员黑盾破盾刀都打不破",
+    "published": "2026-12-01T01:39:24+08:00",
+    "duration": 77,
+    "thumbnail": "assets/thumbs/BV1o619zCE85.jpg",
+    "thumbnailSource": "http://i2.hdslb.com/bfs/archive/d202aac55ee3aa961f1378e0362edf4407f83ddc.jpg",
+    "status": "已整理",
+    "hero": "琴女",
+    "aliases": [
+      "琴女",
+      "娑娜",
+      "Sona"
+    ],
+    "url": "https://www.bilibili.com/video/BV1o619zCE85/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "太农712",
+    "versionNote": "按 2026-12-01 原片配音、烧录字幕与画面整理；00:11 护盾削减数是该局开黑演示面板。数值、评级和触发门槛属于作者当期语境，未做当前版本实机验证。",
+    "ideaCount": 3,
+    "addedOn": "2026-12-01",
+    "publishedDisplay": "2026-12-01 01:39:24 北京时间"
   }
 ];

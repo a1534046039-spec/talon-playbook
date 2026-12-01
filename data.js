@@ -14892,5 +14892,284 @@ window.IDEAS = [
     ],
     "image": "assets/frames/xhs-6af7c8c4-archmage-haste-budget.webp",
     "fullImage": "assets/frames/xhs-6af7c8c4-archmage-haste-budget.jpg"
+  },
+  {
+    "id": "bv1cx1vzvevf-tibbers-bonus-hp",
+    "bvid": "BV1CX1VzVEVF",
+    "hero": "安妮",
+    "title": "提伯斯吃 50% 法强和 150% 额外生命，持续 45 秒",
+    "summary": "00:21 的 R 浮窗写明提伯斯生命值受 50% 法强与 150% 额外生命值加成，召唤后持续 45 秒。",
+    "category": "机制",
+    "tags": [
+      "安妮",
+      "黑暗之女",
+      "Annie",
+      "熊天帝",
+      "提伯斯",
+      "提伯斯之怒",
+      "额外生命值",
+      "法强",
+      "召唤流"
+    ],
+    "time": 21,
+    "timeLabel": "00:21",
+    "imageTime": 21,
+    "sections": [
+      {
+        "heading": "R 浮窗上的持续时间与生命加成",
+        "text": "00:21 打开 [R] 提伯斯之怒。面板写提伯斯在接下来的 45 秒里留在场上，生命值受 50% 法强和 150% 额外生命值加成。烧录字幕写「安妮的大招提伯斯新增 150% 额外生命值加成」。"
+      },
+      {
+        "heading": "血量和法强都会进到熊身上",
+        "text": "加生命的海克斯，以及能把属性转到法强的海克斯，都会反映到提伯斯的生命上。原片没有单独的成装公式，不对着对局物品栏补装备名。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:21 · R 浮窗的 45 秒与生命加成",
+        "time": 21,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=21"
+      }
+    ],
+    "image": "assets/frames/bv1cx1vzvevf-tibbers-bonus-hp.webp",
+    "fullImage": "assets/frames/bv1cx1vzvevf-tibbers-bonus-hp.jpg"
+  },
+  {
+    "id": "bv1cx1vzvevf-bear-emperor-hexes",
+    "bvid": "BV1CX1VzVEVF",
+    "hero": "安妮",
+    "title": "熊天帝核心四张，补强再加任意加血量海克斯",
+    "summary": "卡牌页核心是钢化你心、歌利亚巨人、仆从大师、坦克引擎；下面是终极刷新等补强，以及一切加生命海克斯。",
+    "category": "海克斯",
+    "tags": [
+      "安妮",
+      "熊天帝",
+      "提伯斯",
+      "任务：钢化你心",
+      "钢化你心",
+      "歌利亚巨人",
+      "仆从大师",
+      "坦克引擎",
+      "终极刷新",
+      "科学狂人",
+      "尤里卡",
+      "物法皆修",
+      "虚幻武器",
+      "心之钢",
+      "召唤流"
+    ],
+    "time": 61,
+    "timeLabel": "00:61",
+    "imageTime": 61,
+    "sections": [
+      {
+        "heading": "核心四张",
+        "text": "00:61 卡牌页标题写「召唤流安妮-熊天帝-核心海克斯」。上面一排是任务：钢化你心、歌利亚巨人、仆从大师、坦克引擎。"
+      },
+      {
+        "heading": "补强，以及任意加血量",
+        "text": "下面一排是终极刷新、科学狂人、尤里卡、物法皆修、虚幻武器。字幕写「然后只要是加血量的海克斯都可以搭配」。这是推荐池，不是一局必须同时拿到。"
+      },
+      {
+        "heading": "钢化你心的卡面门槛",
+        "text": "任务卡面写着持有心之钢，且层数在 350 层或以上，奖励把心之钢层数乘以 3。这是原片卡面上的条件，未按当前版本实机复测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:61 · 熊天帝核心与补强卡牌",
+        "time": 61,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=61"
+      }
+    ],
+    "image": "assets/frames/bv1cx1vzvevf-bear-emperor-hexes.webp",
+    "fullImage": "assets/frames/bv1cx1vzvevf-bear-emperor-hexes.jpg"
+  },
+  {
+    "id": "bv1cx1vzvevf-refresh-chain-r",
+    "bvid": "BV1CX1VzVEVF",
+    "hero": "安妮",
+    "title": "45 秒提伯斯接终极刷新，再放一次 R",
+    "summary": "提伯斯能站 45 秒，终极刷新把大招接回来；原片把这段衔接叫做无限大招。",
+    "category": "操作",
+    "tags": [
+      "安妮",
+      "熊天帝",
+      "提伯斯",
+      "终极刷新",
+      "无限大招",
+      "R",
+      "召唤流"
+    ],
+    "time": 71,
+    "timeLabel": "00:71",
+    "imageTime": 71,
+    "sections": [
+      {
+        "heading": "熊还在场上时把 R 接回来",
+        "text": "提伯斯持续 45 秒。这段时间里若有终极刷新，可以在熊仍在场上时再放一次 R，把下一次召唤接上。00:71 字幕写「就能实现无限大招」。"
+      },
+      {
+        "heading": "这一帧不是成装页",
+        "text": "00:71 是对局演示。原片没有单独给出成装公式，不从物品栏猜测装备名。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:21 · 提伯斯持续 45 秒",
+        "time": 21,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=21"
+      },
+      {
+        "label": "00:61 · 补强里的终极刷新",
+        "time": 61,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=61"
+      },
+      {
+        "label": "00:71 · 无限大招的衔接演示",
+        "time": 71,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=71"
+      }
+    ],
+    "image": "assets/frames/bv1cx1vzvevf-refresh-chain-r.webp",
+    "fullImage": "assets/frames/bv1cx1vzvevf-refresh-chain-r.jpg"
+  },
+  {
+    "id": "bv1o619zce85-spirit-bomb",
+    "bvid": "BV1o619zCE85",
+    "hero": "琴女",
+    "title": "灵魄炸弹把治疗和护盾变成炸弹",
+    "summary": "灵魄炸弹让琴女的治疗、护盾生成炸弹；物法皆修把攻击装转到法强，再抬高 W。00:11 的 466 万是该局开黑面板。",
+    "category": "机制",
+    "tags": [
+      "琴女",
+      "娑娜",
+      "Sona",
+      "灵魄炸弹",
+      "物法皆修",
+      "治疗",
+      "护盾",
+      "W",
+      "巨蛇之牙",
+      "破盾刀",
+      "全员黑盾"
+    ],
+    "time": 23,
+    "timeLabel": "00:11–00:23",
+    "imageTime": 23,
+    "sections": [
+      {
+        "heading": "治疗和护盾会生成炸弹",
+        "text": "00:23 烧录字幕写「治疗护盾效果生成炸弹」。作者说明灵魄炸弹可以让琴女的治疗、护盾效果生成炸弹，再用物法皆修把攻击装转到法强，进一步抬高 W 的治疗和护盾。"
+      },
+      {
+        "heading": "466 万是这一局的面板",
+        "text": "00:11 打开巨蛇之牙，浮窗「已削减的护盾值」为 4,665,527，字幕写破盾刀打了 466 万的盾。这是该局开黑、抱团演示读到的面板，不是版本保底，也不是单排稳定数字。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:11 · 巨蛇之牙已削减护盾 4,665,527",
+        "time": 11,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=11"
+      },
+      {
+        "label": "00:23 · 治疗护盾效果生成炸弹",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=23"
+      }
+    ],
+    "image": "assets/frames/bv1o619zce85-spirit-bomb.webp",
+    "fullImage": "assets/frames/bv1o619zce85-spirit-bomb.jpg"
+  },
+  {
+    "id": "bv1o619zce85-reference-build",
+    "bvid": "BV1o619zCE85",
+    "hero": "琴女",
+    "title": "原片成装参考：五件可辨认，右下角以画面为准",
+    "summary": "00:31 是作者给出的一套成装参考图，能确认五件；右下角白色棱镜图标不另写译名。",
+    "category": "出装",
+    "tags": [
+      "琴女",
+      "娑娜",
+      "Sona",
+      "灭世者的死亡之帽",
+      "斯塔缇克电刃",
+      "卢安娜的飓风",
+      "纳沃利迅刃",
+      "振奋盔甲",
+      "灵魄炸弹",
+      "物法皆修"
+    ],
+    "time": 31,
+    "timeLabel": "00:31",
+    "imageTime": 31,
+    "sections": [
+      {
+        "heading": "这是成装参考图",
+        "text": "00:31 字幕写「出装可以用这一套」，画面是六件图标，不是逐件购买顺序。能确认的是灭世者的死亡之帽、斯塔缇克电刃、卢安娜的飓风、纳沃利迅刃、振奋盔甲。"
+      },
+      {
+        "heading": "右下角不另起译名",
+        "text": "同一张图右下角还有一枚白色棱镜图标。正式国服译名以原片 00:31 画面为准，这里不补写名称。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:31 · 成装参考图",
+        "time": 31,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=31"
+      }
+    ],
+    "image": "assets/frames/bv1o619zce85-reference-build.webp",
+    "fullImage": "assets/frames/bv1o619zce85-reference-build.jpg"
+  },
+  {
+    "id": "bv1o619zce85-synergy-hexes",
+    "bvid": "BV1o619zCE85",
+    "hero": "琴女",
+    "title": "核心是灵魄炸弹和物法皆修，其余是联动池",
+    "summary": "01:16 的联动推荐包含蛋白质奶昔、无限循环往复等，不代表每一局都要拿齐。",
+    "category": "海克斯",
+    "tags": [
+      "琴女",
+      "娑娜",
+      "Sona",
+      "灵魄炸弹",
+      "物法皆修",
+      "蛋白质奶昔",
+      "无限循环往复",
+      "秘术冲拳",
+      "超强大脑",
+      "物理转魔法",
+      "狂热者"
+    ],
+    "time": 76,
+    "timeLabel": "01:16",
+    "imageTime": 76,
+    "sections": [
+      {
+        "heading": "这页标题是联动推荐",
+        "text": "01:16 卡牌页标题写「联动海克斯推荐」。上面能看到物法皆修、蛋白质奶昔、无限循环往复、秘术冲拳，下面是超强大脑、物理转魔法、狂热者。页底字幕也标了狂热者。"
+      },
+      {
+        "heading": "核心和池子分开看",
+        "text": "这套的核心是灵魄炸弹和物法皆修。灵魄炸弹负责让治疗、护盾生成炸弹；物法皆修负责把攻击装转到法强。页上其余几张是联动池，不是单局必须全齐。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:23 · 灵魄炸弹生成炸弹",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=23"
+      },
+      {
+        "label": "01:16 · 联动海克斯推荐",
+        "time": 76,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=76"
+      }
+    ],
+    "image": "assets/frames/bv1o619zce85-synergy-hexes.webp",
+    "fullImage": "assets/frames/bv1o619zce85-synergy-hexes.jpg"
   }
 ];
