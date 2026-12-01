@@ -14892,5 +14892,862 @@ window.IDEAS = [
     ],
     "image": "assets/frames/xhs-6af7c8c4-archmage-haste-budget.webp",
     "fullImage": "assets/frames/xhs-6af7c8c4-archmage-haste-budget.jpg"
+  },
+  {
+    "id": "bv1cx1vzvevf-tibbers-bonus-hp",
+    "bvid": "BV1CX1VzVEVF",
+    "hero": "安妮",
+    "title": "提伯斯吃 50% 法强和 150% 额外生命，持续 45 秒",
+    "summary": "00:21 的 R 浮窗写明提伯斯生命值受 50% 法强与 150% 额外生命值加成，召唤后持续 45 秒。",
+    "category": "机制",
+    "tags": [
+      "安妮",
+      "黑暗之女",
+      "Annie",
+      "熊天帝",
+      "提伯斯",
+      "提伯斯之怒",
+      "额外生命值",
+      "法强",
+      "召唤流"
+    ],
+    "time": 21,
+    "timeLabel": "00:21",
+    "imageTime": 21,
+    "sections": [
+      {
+        "heading": "R 浮窗上的持续时间与生命加成",
+        "text": "00:21 打开 [R] 提伯斯之怒。面板写提伯斯在接下来的 45 秒里留在场上，生命值受 50% 法强和 150% 额外生命值加成。烧录字幕写「安妮的大招提伯斯新增 150% 额外生命值加成」。"
+      },
+      {
+        "heading": "血量和法强都会进到熊身上",
+        "text": "加生命的海克斯，以及能把属性转到法强的海克斯，都会反映到提伯斯的生命上。原片没有单独的成装公式，不对着对局物品栏补装备名。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:21 · R 浮窗的 45 秒与生命加成",
+        "time": 21,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=21"
+      }
+    ],
+    "image": "assets/frames/bv1cx1vzvevf-tibbers-bonus-hp.webp",
+    "fullImage": "assets/frames/bv1cx1vzvevf-tibbers-bonus-hp.jpg"
+  },
+  {
+    "id": "bv1cx1vzvevf-bear-emperor-hexes",
+    "bvid": "BV1CX1VzVEVF",
+    "hero": "安妮",
+    "title": "熊天帝核心四张，补强再加任意加血量海克斯",
+    "summary": "卡牌页核心是钢化你心、歌利亚巨人、仆从大师、坦克引擎；下面是终极刷新等补强，以及一切加生命海克斯。",
+    "category": "海克斯",
+    "tags": [
+      "安妮",
+      "熊天帝",
+      "提伯斯",
+      "任务：钢化你心",
+      "钢化你心",
+      "歌利亚巨人",
+      "仆从大师",
+      "坦克引擎",
+      "终极刷新",
+      "科学狂人",
+      "尤里卡",
+      "物法皆修",
+      "虚幻武器",
+      "心之钢",
+      "召唤流"
+    ],
+    "time": 61,
+    "timeLabel": "00:61",
+    "imageTime": 61,
+    "sections": [
+      {
+        "heading": "核心四张",
+        "text": "00:61 卡牌页标题写「召唤流安妮-熊天帝-核心海克斯」。上面一排是任务：钢化你心、歌利亚巨人、仆从大师、坦克引擎。"
+      },
+      {
+        "heading": "补强，以及任意加血量",
+        "text": "下面一排是终极刷新、科学狂人、尤里卡、物法皆修、虚幻武器。字幕写「然后只要是加血量的海克斯都可以搭配」。这是推荐池，不是一局必须同时拿到。"
+      },
+      {
+        "heading": "钢化你心的卡面门槛",
+        "text": "任务卡面写着持有心之钢，且层数在 350 层或以上，奖励把心之钢层数乘以 3。这是原片卡面上的条件，未按当前版本实机复测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:61 · 熊天帝核心与补强卡牌",
+        "time": 61,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=61"
+      }
+    ],
+    "image": "assets/frames/bv1cx1vzvevf-bear-emperor-hexes.webp",
+    "fullImage": "assets/frames/bv1cx1vzvevf-bear-emperor-hexes.jpg"
+  },
+  {
+    "id": "bv1cx1vzvevf-refresh-chain-r",
+    "bvid": "BV1CX1VzVEVF",
+    "hero": "安妮",
+    "title": "45 秒提伯斯接终极刷新，再放一次 R",
+    "summary": "提伯斯能站 45 秒，终极刷新把大招接回来；原片把这段衔接叫做无限大招。",
+    "category": "操作",
+    "tags": [
+      "安妮",
+      "熊天帝",
+      "提伯斯",
+      "终极刷新",
+      "无限大招",
+      "R",
+      "召唤流"
+    ],
+    "time": 71,
+    "timeLabel": "00:71",
+    "imageTime": 71,
+    "sections": [
+      {
+        "heading": "熊还在场上时把 R 接回来",
+        "text": "提伯斯持续 45 秒。这段时间里若有终极刷新，可以在熊仍在场上时再放一次 R，把下一次召唤接上。00:71 字幕写「就能实现无限大招」。"
+      },
+      {
+        "heading": "这一帧不是成装页",
+        "text": "00:71 是对局演示。原片没有单独给出成装公式，不从物品栏猜测装备名。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:21 · 提伯斯持续 45 秒",
+        "time": 21,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=21"
+      },
+      {
+        "label": "00:61 · 补强里的终极刷新",
+        "time": 61,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=61"
+      },
+      {
+        "label": "00:71 · 无限大招的衔接演示",
+        "time": 71,
+        "url": "https://www.bilibili.com/video/BV1CX1VzVEVF/?t=71"
+      }
+    ],
+    "image": "assets/frames/bv1cx1vzvevf-refresh-chain-r.webp",
+    "fullImage": "assets/frames/bv1cx1vzvevf-refresh-chain-r.jpg"
+  },
+  {
+    "id": "bv1o619zce85-spirit-bomb",
+    "bvid": "BV1o619zCE85",
+    "hero": "琴女",
+    "title": "灵魄炸弹把治疗和护盾变成炸弹",
+    "summary": "灵魄炸弹让琴女的治疗、护盾生成炸弹；物法皆修把攻击装转到法强，再抬高 W。00:11 的 466 万是该局开黑面板。",
+    "category": "机制",
+    "tags": [
+      "琴女",
+      "娑娜",
+      "Sona",
+      "灵魄炸弹",
+      "物法皆修",
+      "治疗",
+      "护盾",
+      "W",
+      "巨蛇之牙",
+      "破盾刀",
+      "全员黑盾"
+    ],
+    "time": 23,
+    "timeLabel": "00:11–00:23",
+    "imageTime": 23,
+    "sections": [
+      {
+        "heading": "治疗和护盾会生成炸弹",
+        "text": "00:23 烧录字幕写「治疗护盾效果生成炸弹」。作者说明灵魄炸弹可以让琴女的治疗、护盾效果生成炸弹，再用物法皆修把攻击装转到法强，进一步抬高 W 的治疗和护盾。"
+      },
+      {
+        "heading": "466 万是这一局的面板",
+        "text": "00:11 打开巨蛇之牙，浮窗「已削减的护盾值」为 4,665,527，字幕写破盾刀打了 466 万的盾。这是该局开黑、抱团演示读到的面板，不是版本保底，也不是单排稳定数字。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:11 · 巨蛇之牙已削减护盾 4,665,527",
+        "time": 11,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=11"
+      },
+      {
+        "label": "00:23 · 治疗护盾效果生成炸弹",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=23"
+      }
+    ],
+    "image": "assets/frames/bv1o619zce85-spirit-bomb.webp",
+    "fullImage": "assets/frames/bv1o619zce85-spirit-bomb.jpg"
+  },
+  {
+    "id": "bv1o619zce85-reference-build",
+    "bvid": "BV1o619zCE85",
+    "hero": "琴女",
+    "title": "原片成装参考：五件可辨认，右下角以画面为准",
+    "summary": "00:31 是作者给出的一套成装参考图，能确认五件；右下角白色棱镜图标不另写译名。",
+    "category": "出装",
+    "tags": [
+      "琴女",
+      "娑娜",
+      "Sona",
+      "灭世者的死亡之帽",
+      "斯塔缇克电刃",
+      "卢安娜的飓风",
+      "纳沃利迅刃",
+      "振奋盔甲",
+      "灵魄炸弹",
+      "物法皆修"
+    ],
+    "time": 31,
+    "timeLabel": "00:31",
+    "imageTime": 31,
+    "sections": [
+      {
+        "heading": "这是成装参考图",
+        "text": "00:31 字幕写「出装可以用这一套」，画面是六件图标，不是逐件购买顺序。能确认的是灭世者的死亡之帽、斯塔缇克电刃、卢安娜的飓风、纳沃利迅刃、振奋盔甲。"
+      },
+      {
+        "heading": "右下角不另起译名",
+        "text": "同一张图右下角还有一枚白色棱镜图标。正式国服译名以原片 00:31 画面为准，这里不补写名称。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:31 · 成装参考图",
+        "time": 31,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=31"
+      }
+    ],
+    "image": "assets/frames/bv1o619zce85-reference-build.webp",
+    "fullImage": "assets/frames/bv1o619zce85-reference-build.jpg"
+  },
+  {
+    "id": "bv1o619zce85-synergy-hexes",
+    "bvid": "BV1o619zCE85",
+    "hero": "琴女",
+    "title": "核心是灵魄炸弹和物法皆修，其余是联动池",
+    "summary": "01:16 的联动推荐包含蛋白质奶昔、无限循环往复等，不代表每一局都要拿齐。",
+    "category": "海克斯",
+    "tags": [
+      "琴女",
+      "娑娜",
+      "Sona",
+      "灵魄炸弹",
+      "物法皆修",
+      "蛋白质奶昔",
+      "无限循环往复",
+      "秘术冲拳",
+      "超强大脑",
+      "物理转魔法",
+      "狂热者"
+    ],
+    "time": 76,
+    "timeLabel": "01:16",
+    "imageTime": 76,
+    "sections": [
+      {
+        "heading": "这页标题是联动推荐",
+        "text": "01:16 卡牌页标题写「联动海克斯推荐」。上面能看到物法皆修、蛋白质奶昔、无限循环往复、秘术冲拳，下面是超强大脑、物理转魔法、狂热者。页底字幕也标了狂热者。"
+      },
+      {
+        "heading": "核心和池子分开看",
+        "text": "这套的核心是灵魄炸弹和物法皆修。灵魄炸弹负责让治疗、护盾生成炸弹；物法皆修负责把攻击装转到法强。页上其余几张是联动池，不是单局必须全齐。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:23 · 灵魄炸弹生成炸弹",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=23"
+      },
+      {
+        "label": "01:16 · 联动海克斯推荐",
+        "time": 76,
+        "url": "https://www.bilibili.com/video/BV1o619zCE85/?t=76"
+      }
+    ],
+    "image": "assets/frames/bv1o619zce85-synergy-hexes.webp",
+    "fullImage": "assets/frames/bv1o619zce85-synergy-hexes.jpg"
+  },
+  {
+    "id": "bv1stybzcebq-overview",
+    "bvid": "BV1styBzCEBq",
+    "hero": "综合",
+    "title": "海斗4.0符文晚发测评：读数口径与数据来源",
+    "summary": "开篇标题为「16.23海斗4.0新符文深度解析 迟来的晚发测评」。简介写明部分内容采用 AI 辅助制作，数据来自 aramhex.com、101.qq.com 排行榜和 B 站 toy/resg；多处标题卡胜率/排名与随后对局 HUD 不一致，必须分来源引用。",
+    "category": "机制",
+    "tags": [
+      "综合",
+      "海斗4.0",
+      "符文测评",
+      "16.23",
+      "数据来源"
+    ],
+    "time": 0,
+    "timeLabel": "00:00–00:09",
+    "imageTime": 0,
+    "sections": [
+      {
+        "heading": "开篇画面（00:00）",
+        "text": "FILE 0001 开篇大字为「16.23海斗4.0新符文深度解析 迟来的晚发测评」，并写「本期视频为海斗4.0新符文晚发测评」。四周环绕若干符文图标，不是单张机制卡。"
+      },
+      {
+        "heading": "官方元数据与数据来源",
+        "text": "B 站公开 view 接口：作者化学催化剂i（mid 169233778），官方发布时间 2026-11-25 16:00:00（北京时间），上传 ctime 为 2026-11-25 12:36:19（北京时间），时长 1215 秒，单 P，源分辨率 1920×1080。简介原文写明本期部分内容采用 AI 辅助制作，并给出数据来源 https://aramhex.com、https://101.qq.com/#/rankings/rift、https://www.bilibili.com/toy/resg/index.html。详情接口 argue_info 为「可能含AI生成内容」。无官方 CC 字幕，无分 P，无 view_points 章节。"
+      },
+      {
+        "heading": "读数红线",
+        "items": [
+          "标题卡常同时给出「综合排名 x/220」和「胜率」，部分页面脚注写明英雄样本数、16.22 或 16.23 国服、以及「数据更新」日期（可见 11-09、11-15、11-17、11-21）。",
+          "同一符文的标题卡数字，与稍后对局 HUD 上的胜率、排名经常不一致（如小蜜蜂、珠光手镯、孤勇者、王冠之重、大腕、伤不过三、热舞怪兽、蓝色屏障、吸元秘术、音之屏障）。入库时必须并列标注来源，不能合并成一个数字。",
+          "本稿只依据原片标题卡、英雄/装备表、烧录字幕与对局 HUD 整理，未做当前版本实机复测；胜率与门槛均属于该期演示数据。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "开篇标题",
+        "time": 0,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=0"
+      }
+    ],
+    "image": "assets/frames/BV1styBzCEBq-intro.webp",
+    "fullImage": "assets/frames/BV1styBzCEBq-intro.jpg"
+  },
+  {
+    "id": "bv1stybzcebq-top-tier",
+    "bvid": "BV1styBzCEBq",
+    "hero": "综合",
+    "title": "高排名核心：命运之武器、鼓声暴起、装甲冲击，兼谈屹立不倒",
+    "summary": "标题卡综合排名分别为命运之武器第 2/220（胜率 63.32%）、鼓声暴起第 4/220（62.22%）、装甲冲击第 14/220（58.17%）。屹立不倒未给出独立总榜，只在命运武器 ADC 出装页和孤勇者联动里出现。",
+    "category": "海克斯",
+    "tags": [
+      "综合",
+      "命运之武器",
+      "命运武器",
+      "鼓声暴起",
+      "低音轰鸣",
+      "装甲冲击",
+      "屹立不倒",
+      "海斗4.0"
+    ],
+    "time": 10,
+    "timeLabel": "装甲冲击 00:10 · 鼓声暴起 01:30 · 命运之武器 02:00 · 屹立不倒 03:00",
+    "imageTime": 120,
+    "sections": [
+      {
+        "heading": "装甲冲击（00:10，截图 BV1styBzCEBq-armor-impact）",
+        "text": "释放技能后，下次普攻将造成 25–125 + 220% 额外护甲的物理伤害。综合排名：14/220，胜率：58.17%。同屏削弱：伤害从 50–125 + 250% 额外护甲调整为 25–125 + 220% 额外护甲。字幕：「新版本削弱了基础数值与加成」。00:20 适配英雄表头写「仅供参考」，并给出希瓦娜 62.1%、波比 62.0%、塔里克 59.9%、墨菲特 58.9%、锤石 55.8%、拉莫斯 50.7%、奎桑提 50.6% 等选取胜率。00:60「最被低估的装甲冲击驾驶员」页给出选取胜率 59%，写明 W 增加 10% 总护甲；被动为释放技能后下两次攻击攻速翻倍，造成 25–93+15% 额外护甲的魔法伤害，并使基础技能减少 1 秒 CD；Q 被动可刷新 1 层。装备推荐冰拳、冰心、贾修、兰顿。该页未用大字标出英雄正式名，以头像与技能描述为准。"
+      },
+      {
+        "heading": "鼓声暴起 · 低音轰鸣（01:30，截图 BV1styBzCEBq-drum-bass）",
+        "text": "施放技能后，下次攻击获得 50% 攻速，造成额外魔法伤害并提供至多 150% 衰减移速，并注明「没有冷却时间」。综合排名：4/220，胜率：62.22%。字幕：「三项加巫妖的合体增强版」。推荐选取胜率：亚索 68.2%、剑姬 65.0%、永恩 63.6%、人马 61.7%、武器 62.3%。约 01:48 以人马为例，写 Q 冷却 4 秒、Q+平A=不断触，字幕「集大成英雄：人马」。"
+      },
+      {
+        "heading": "命运之武器（02:00，截图 BV1styBzCEBq-destiny-weapon）",
+        "text": "你的第一件传说级装备成为命运之武器，属性基于参与击杀英雄数提升。属性价值 200 金币。综合排名：2/220，胜率：63.32%。字幕：「它的效果触目惊心」。同屏「胜率提升」：无穷饥渴 +5.8%、破败 +5.5%、巨蛇 +3.8%、凡性提醒 +3.7%、界弓 +3.6%、荒野箭 +3.5%、科技枪 +3.2%。约 02:01 浮窗写：参与击杀在 3 秒内造成过伤害的英雄后，会永久提升这件装备的属性。约 02:13 标题卡写「16.22 版本削弱」：固定护甲穿透增长系数 35→20。03:46 坦克出装字幕为「坦克英雄心之刚/头盔二选一」，两件装备胜率提升 3.1% 与 3.0%。03:55 软辅出装给出一件装备胜率提升 2.2%，字幕为「软辅英雄选择璀璨黎明」；卡片本身未打印该装备正式名，名称以字幕为准，是否即迷人蝴蝶页写出的「黎明核心」待对照商店。"
+      },
+      {
+        "heading": "屹立不倒（03:00，截图 BV1styBzCEBq-undying）",
+        "text": "出现在「攻速型 ADC / 技能型 ADC 出装推荐」页的叠卡，卡面写：基于已损失生命值获得攻击速度和生命偷取。字幕：「别忘了屹立不倒也是增加攻速与生命偷取」。本片未见屹立不倒独立综合排名或总胜率标题卡。12:47 孤勇者标题卡写与贾修、屹立不倒、装甲冲击、保持坚定有联动。"
+      }
+    ],
+    "references": [
+      {
+        "label": "装甲冲击标题卡",
+        "time": 10,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=10"
+      },
+      {
+        "label": "装甲冲击适配英雄",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=20"
+      },
+      {
+        "label": "装甲冲击驾驶员页",
+        "time": 60,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=60"
+      },
+      {
+        "label": "鼓声暴起标题卡",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=90"
+      },
+      {
+        "label": "人马示例",
+        "time": 108,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=108"
+      },
+      {
+        "label": "命运之武器标题卡",
+        "time": 120,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=120"
+      },
+      {
+        "label": "16.22 穿透削弱",
+        "time": 133,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=133"
+      },
+      {
+        "label": "坦克出装",
+        "time": 226,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=226"
+      },
+      {
+        "label": "软辅出装字幕",
+        "time": 235,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=235"
+      },
+      {
+        "label": "屹立不倒叠卡",
+        "time": 180,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=180"
+      },
+      {
+        "label": "孤勇者联动列表",
+        "time": 767,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=767"
+      }
+    ],
+    "image": "assets/frames/BV1styBzCEBq-destiny-weapon.webp",
+    "fullImage": "assets/frames/BV1styBzCEBq-destiny-weapon.jpg"
+  },
+  {
+    "id": "bv1stybzcebq-onhit",
+    "bvid": "BV1styBzCEBq",
+    "hero": "综合",
+    "title": "攻击特效与持续压制：小蜜蜂、灵魂乐流、将他们放倒倒倒",
+    "summary": "小蜜蜂标题卡综合排名第 1/220、胜率 64.16%；灵魂乐流第 63/220、53.82%；将他们放倒倒倒第 12/220、58.75%。三者都围绕技能或普攻后的持续压制。",
+    "category": "海克斯",
+    "tags": [
+      "综合",
+      "小蜜蜂",
+      "灵魂乐流",
+      "将他们放倒倒倒",
+      "放倒倒",
+      "攻击特效",
+      "攻速",
+      "海斗4.0"
+    ],
+    "time": 290,
+    "timeLabel": "小蜜蜂 04:50 · 灵魂乐流 05:51 · 将他们放倒倒倒 07:54",
+    "imageTime": 290,
+    "sections": [
+      {
+        "heading": "小蜜蜂（04:50，截图 BV1styBzCEBq-bee）",
+        "text": "每过一段时间，下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。综合排名：第 1/220，胜率：64.16%。页脚：171 个英雄·16.22 国服·数据更新 11-09。选取胜率：格温 65.0%、塔姆 63.2%、艾克 61.8%、提莫 60.7%、卡莎 60.6%、佛耶戈 59.6%、崔斯特 59.3%。约 05:00 对局 HUD 写胜率 62.64%、排名 1/220，并写削弱：基础伤害降低 60 点，飞行速度由 1600 码→1200 码；该 HUD 胜率与标题卡 64.16% 不一致。05:27「技能带攻击特效英雄」再列格温、塔姆、提莫、卡莎、狗熊 58.9%、卑尔维斯 58.4%、天使 58.4%、剑圣 58.0%。"
+      },
+      {
+        "heading": "灵魂乐流（05:51，截图 BV1styBzCEBq-soul-melody）",
+        "text": "施放【指定技能】后，提供持续 4 秒的 60%–120% 攻击速度。综合排名：第 63/220，胜率：53.82%。字幕：「释放强化技能后提供额外攻速」。选取胜率：格温 57.9%、亚恒 57.5%、卑尔维斯 57.5%。"
+      },
+      {
+        "heading": "将他们放倒倒倒（07:54，截图 BV1styBzCEBq-knock-them-down）",
+        "text": "普攻和技能命中造成额外魔法伤害并施加层数。满层时消耗所有层数，基于已损失生命值造成魔法伤害，并回复生命值。综合排名：第 12/220，胜率：58.75%。字幕：「将他们放倒倒」。选取胜率：亚索 62.4%、赵信 61.4%、永恩 60.9%。"
+      }
+    ],
+    "references": [
+      {
+        "label": "小蜜蜂标题卡 64.16%",
+        "time": 290,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=290"
+      },
+      {
+        "label": "对局 HUD 削弱与 62.64%",
+        "time": 300,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=300"
+      },
+      {
+        "label": "攻击特效英雄表",
+        "time": 327,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=327"
+      },
+      {
+        "label": "灵魂乐流标题卡",
+        "time": 351,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=351"
+      },
+      {
+        "label": "将他们放倒倒倒标题卡",
+        "time": 474,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=474"
+      }
+    ],
+    "image": "assets/frames/BV1styBzCEBq-bee.webp",
+    "fullImage": "assets/frames/BV1styBzCEBq-bee.jpg"
+  },
+  {
+    "id": "bv1stybzcebq-skill-combo",
+    "bvid": "BV1styBzCEBq",
+    "hero": "综合",
+    "title": "指定技能与位移连招：深红钴蓝闪光、翻倍时间、罪恶快感",
+    "summary": "深红钴蓝闪光标题卡第 114/220、胜率 51.57%；翻倍时间第 154/220、50.35%；罪恶快感第 110/220、51.60%。重点是指定技能接平 A、双技能触发，以及驾驶飞弹的位移爆发。",
+    "category": "海克斯",
+    "tags": [
+      "综合",
+      "深红钴蓝闪光",
+      "翻倍时间",
+      "罪恶快感",
+      "指定技能",
+      "海斗4.0"
+    ],
+    "time": 544,
+    "timeLabel": "深红钴蓝闪光 09:04 · 翻倍时间 10:11 · 罪恶快感 10:30",
+    "imageTime": 544,
+    "sections": [
+      {
+        "heading": "深红钴蓝闪光（09:04，截图 BV1styBzCEBq-crimson-cobalt）",
+        "text": "用【指定技能】伤害过的敌方英雄会被标记 4 秒。攻击一个带标记敌人会造成魔法伤害，并缩短该【指定技能】65% 冷却时间。综合排名：第 114/220，胜率：51.57%。页脚：平均胜率 47.7%·85 个英雄·16.22 国服。选取胜率：艾克 54.2%、赵信 54.1%、永恩 53.8%、崔斯特 53.7%、贾克斯 53.1%、特朗德尔 52.0%、卑尔维斯 51.8%。10:01「英雄推荐·二」以「技能秒接平A触发」列出狼母 QA、蛮王 EA、琴女 QA、萨勒芬妮 QA、佛耶戈 QAA、烬 QA、男刀 QA、卢锡安 QA、永恩 WA、铁男 EQA、潘森 QA、皎月 QEA、塞拉斯 WA 等。"
+      },
+      {
+        "heading": "翻倍时间（10:11，截图 BV1styBzCEBq-double-time）",
+        "text": "4 秒内用 2 种不同技能对一名敌方英雄造成伤害时，造成魔法伤害并提供 25 点法力值。综合排名：第 154/220，胜率：50.35%。字幕：「瑞天帝的又一灵根」。选取胜率：瑞兹 56.4%、莉莉娅 54.8%、卡萨丁 54.0%、崔斯特 52.1%。10:24 适配页高亮写明莉莉娅、火男「被动算作技能，单技能即可触发翻倍时间」，字幕「最适配火男 莉莉娅」。"
+      },
+      {
+        "heading": "罪恶快感（10:30，截图 BV1styBzCEBq-guilty-pleasure）",
+        "text": "驾驶一枚飞弹，在命中敌方英雄、建筑物或地形时爆炸。基于飞行距离对目标和附近敌方英雄造成 50～600 + 3%～24% 已损失生命的物理伤害。冲击半径随行进增长；驾驭期间免疫伤害且不可被选取。综合排名：第 110/220，胜率：51.60%。选取胜率：亚索 55.3%、菲奥娜 54.5%、格温 54.3%、崔斯特 54.2%、赵信 53.2%、贾克斯 53.2%、易 52.8%。"
+      }
+    ],
+    "references": [
+      {
+        "label": "深红钴蓝闪光标题卡",
+        "time": 544,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=544"
+      },
+      {
+        "label": "秒接平A英雄表",
+        "time": 601,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=601"
+      },
+      {
+        "label": "翻倍时间标题卡",
+        "time": 611,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=611"
+      },
+      {
+        "label": "莉莉娅与火男单技能触发",
+        "time": 624,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=624"
+      },
+      {
+        "label": "罪恶快感标题卡",
+        "time": 630,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=630"
+      }
+    ],
+    "image": "assets/frames/BV1styBzCEBq-crimson-cobalt.webp",
+    "fullImage": "assets/frames/BV1styBzCEBq-crimson-cobalt.jpg"
+  },
+  {
+    "id": "bv1stybzcebq-crit",
+    "bvid": "BV1styBzCEBq",
+    "hero": "综合",
+    "title": "暴击与成长输出：珠光手镯、大腕、远射天资、伤不过三",
+    "summary": "珠光手镯标题卡第 55/220、胜率 54.34%；大腕第 101/220、52.16%；远射天资垫底第 220/220、45.50%；伤不过三第 186/220、49.05%。作者原片评价远射天资「数值偏低」，并将伤不过三比作可成长的 VN-W。",
+    "category": "海克斯",
+    "tags": [
+      "综合",
+      "珠光手镯",
+      "大腕",
+      "远射天资",
+      "伤不过三",
+      "暴击",
+      "海斗4.0"
+    ],
+    "time": 671,
+    "timeLabel": "珠光手镯 11:11 · 大腕 14:05 · 远射天资 15:30 · 伤不过三 15:40",
+    "imageTime": 671,
+    "sections": [
+      {
+        "heading": "珠光手镯（11:11，截图 BV1styBzCEBq-pearl-bracelet）",
+        "text": "【终极技能】可以暴击，造成 45% 额外伤害。获得 25% 暴击几率。综合排名：第 55/220，胜率：54.34%。页脚：26 个英雄·16.22 国服·数据更新 11-15。字幕：「只能暴击大招」。选取胜率：卢锡安 57.3%、亚索 55.7%、德莱文 54.2%、永恩 53.6%、库奇 53.4%、尼菈 53.0%、格雷福斯 51.5%。11:24 英雄推荐分两栏：左栏「带暴击加成但不能暴击的大招」（卢锡安 57.3%、尼菈 53.0%、女警 50.0%、阿克尚 46.2% 且页内标「不推荐」）；右栏为远射类高加成大招。同页对局 HUD 写胜率 55.37%，与标题卡 54.34% 不一致。"
+      },
+      {
+        "heading": "大腕（14:05，截图 BV1styBzCEBq-big-arm）",
+        "text": "获得 35% 暴击伤害和 25 额外攻击力。你的 75% 攻击速度转化为暴击伤害。综合排名：第 101/220，胜率：52.16%。字幕：「大腕 属性看着唬人」。选取胜率：卢锡安 56.5%、普朗克 51.6%、尼菈 50.7%、格雷福斯 50.3%、库奇 50.2%、易 50.1%、佛耶戈 50.0%。随后对局 HUD 写胜率 54.91%、排名 47/220，与标题卡不一致。字幕还包括「中后期轻易拥有200%以上爆伤」「实际玩着烧心」。约 15:00 英雄推荐写「具有高爆发的远程英雄 只能切脆皮，打不动肉」，列出德莱文、尼菈、烬、莎弥拉、女枪、女警、厄菲琉斯、VN。"
+      },
+      {
+        "heading": "远射天资（15:30，截图 BV1styBzCEBq-longshot-talent）",
+        "text": "在超过 75% 最大攻击距离处打出的攻击，会额外造成 15% 额外攻击力（20% 法术强度）的物理伤害攻击特效。综合排名：第 220/220，胜率：45.50%。页脚：43 个英雄·16.22 国服·数据更新 11-15。字幕：「且数值平平 甚至可以用低来形容」，稍后还有「纯粹的垃圾」。对局 HUD 写胜率 45.60%、排名 220/220。选取胜率：崔斯特 51.6%、提莫 50.8%、薇恩 47.9%、卢锡安 47.7%、锤石 47.5%、德莱文 47.0%、阿狸 46.9%。以上评价是原片口径，不是独立复测。"
+      },
+      {
+        "heading": "伤不过三（15:40，截图 BV1styBzCEBq-no-third-hit）",
+        "text": "4 秒内对一个敌方英雄的三次连续普攻，造成 6% 最大生命值的真实伤害，并永久获得一层叠加固定真伤；之后真伤总和为：6% 最大生命值真伤 + 每层×10 固定真伤（远程数额减半）。综合排名：第 186/220，胜率：49.05%。页脚：90 个英雄·16.22 国服·数据更新 11-15。字幕：「可无限成长的VN-W技能」。选取胜率：赵信 59.8%、卡特琳娜 59.1%、易 57.6%、卑尔维斯 57.5%、格温 54.4%、亚索 54.3%、菲奥娜 54.0%。随后对局 HUD 写胜率 49.52%、排名 181/220。字幕还有「体感上特效流比暴击流更好叠伤不过三」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "珠光手镯标题卡 54.34%",
+        "time": 671,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=671"
+      },
+      {
+        "label": "英雄表与 HUD 55.37%",
+        "time": 684,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=684"
+      },
+      {
+        "label": "大腕标题卡 52.16%",
+        "time": 845,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=845"
+      },
+      {
+        "label": "对局 HUD 54.91%",
+        "time": 851,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=851"
+      },
+      {
+        "label": "远程高爆发英雄表",
+        "time": 900,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=900"
+      },
+      {
+        "label": "远射天资标题卡（垫底）",
+        "time": 930,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=930"
+      },
+      {
+        "label": "伤不过三标题卡 49.05%",
+        "time": 940,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=940"
+      }
+    ],
+    "image": "assets/frames/BV1styBzCEBq-pearl-bracelet.webp",
+    "fullImage": "assets/frames/BV1styBzCEBq-pearl-bracelet.jpg"
+  },
+  {
+    "id": "bv1stybzcebq-ap-mana",
+    "bvid": "BV1styBzCEBq",
+    "hero": "综合",
+    "title": "法强、蓝量与装备升级：巫妖大脑、风暴狂涌、没法力没问题、蓝色屏障",
+    "summary": "巫妖大脑标题卡第 64/220、胜率 53.78%；升级：风暴狂涌第 53/220、54.48%；没法力，没问题第 123/220、51.32%；蓝色屏障第 42/220、55.40%。",
+    "category": "海克斯",
+    "tags": [
+      "综合",
+      "巫妖大脑",
+      "升级：风暴狂涌",
+      "风暴狂涌",
+      "没法力，没问题",
+      "蓝色屏障",
+      "法强",
+      "法力值",
+      "海斗4.0"
+    ],
+    "time": 702,
+    "timeLabel": "巫妖大脑 11:42 · 升级：风暴狂涌 12:20 · 没法力，没问题 17:50 · 蓝色屏障 18:07",
+    "imageTime": 702,
+    "sections": [
+      {
+        "heading": "巫妖大脑（11:42，截图 BV1styBzCEBq-lich-brain）",
+        "text": "获得 30 点法术强度，并额外获得 4% 额外生命值的法术强度。综合排名：第 64/220，胜率：53.78%。页脚：102 个英雄·16.22 国服·数据更新 11-15。字幕：「并基于额外生命值提供法强」。选取胜率：塔姆 59.2%、格温 58.2%、赵信 57.9%、瑞兹 55.9%、沃利贝尔 55.8%、加里奥 55.4%、龙女 54.6%。约 11:46 塔姆页弹出培养品味，并推荐心之钢、峡谷制造者（画面写「基于 2% 最大生命值获得法强」），字幕「代表塔姆」。"
+      },
+      {
+        "heading": "升级：风暴狂涌（12:20，截图 BV1styBzCEBq-upgrade-stormsurge）",
+        "text": "风啸现在总会在一个区域内引爆，对附近敌人造成 10%（每点法术强度 +0.02%）最大生命值的魔法伤害。被初次引爆命中的敌方英雄会被风啸标记，获得 500 金币。综合排名：第 53/220，胜率：54.48%。字幕：「升级风暴狂涌」。12:34 出门装：守护者法球、增幅典籍；装备推荐：风暴狂涌、影焰、法穿棒、大帽；并写在拥有循环往复、无限循环往复、尤里卡时推荐。"
+      },
+      {
+        "heading": "没法力，没问题（17:50，截图 BV1styBzCEBq-no-mana-no-problem）",
+        "text": "来自装备的法力值转化为法术强度，使总法术强度提升 15%。综合排名：第 123/220，胜率：51.32%。页脚：105 个英雄·16.22 国服·数据更新 11-15。字幕：「将法力值转化法强」。选取胜率：格温 57.1%、莉莉娅 56.5%、凯尔 56.1%、崔斯特 56.0%、艾克 55.0%、赵信 54.4%、阿狸 53.4%。"
+      },
+      {
+        "heading": "蓝色屏障（18:07，截图 BV1styBzCEBq-blue-barrier）",
+        "text": "获得持续 1.5 秒护盾，数额相当于你花费的 200%–450% 法力值（至多 800 点）。综合排名：第 42/220，胜率：55.40%。页脚：105 个英雄·16.22 国服·数据更新 11-15。字幕：「和盾书亚索相比有过之而不及」。选取胜率：卡萨丁 63.6%、奇亚娜 59.2%、瑞兹 58.9%、赵信 58.9%、格温 58.1%、娑娜 58.0%、崔斯特 57.9%。约 18:20 对局 HUD 写胜率 55.73%、排名 36/220，与标题卡不完全一致。字幕：「蓝耗逐渐翻倍」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "巫妖大脑标题卡",
+        "time": 702,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=702"
+      },
+      {
+        "label": "塔姆与培养品味",
+        "time": 706,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=706"
+      },
+      {
+        "label": "升级：风暴狂涌标题卡",
+        "time": 740,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=740"
+      },
+      {
+        "label": "出装与符文条件",
+        "time": 754,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=754"
+      },
+      {
+        "label": "没法力，没问题标题卡",
+        "time": 1070,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1070"
+      },
+      {
+        "label": "蓝色屏障标题卡 55.40%",
+        "time": 1087,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1087"
+      }
+    ],
+    "image": "assets/frames/BV1styBzCEBq-lich-brain.webp",
+    "fullImage": "assets/frames/BV1styBzCEBq-lich-brain.jpg"
+  },
+  {
+    "id": "bv1stybzcebq-stack-fight",
+    "bvid": "BV1styBzCEBq",
+    "hero": "综合",
+    "title": "冲阵、叠层与续航：孤勇者、王冠之重、热舞怪兽、吸元秘术",
+    "summary": "孤勇者标题卡第 83/220、胜率 52.83%；王冠之重第 97/220、52.28%；热舞怪兽第 168/220、49.67%；吸元秘术第 48/220、54.85%。这一组都强调进场、叠层或技能缩短冷却。",
+    "category": "海克斯",
+    "tags": [
+      "综合",
+      "孤勇者",
+      "王冠之重",
+      "热舞怪兽",
+      "吸元秘术",
+      "叠层",
+      "海斗4.0"
+    ],
+    "time": 763,
+    "timeLabel": "孤勇者 12:47 · 王冠之重 13:03 · 热舞怪兽 16:51 · 吸元秘术 19:22",
+    "imageTime": 767,
+    "sections": [
+      {
+        "heading": "孤勇者（12:47，截图 BV1styBzCEBq-lone-hero）",
+        "text": "冲阵时至多提供 75% 攻速、50 护甲、50 魔抗。与贾修、屹立不倒、装甲冲击、保持坚定有联动。综合排名：第 83/220，胜率：52.83%。页脚：101 个英雄·16.22 国服·数据更新 11-15。字幕：「至多可提供75点攻速-50点双抗」。选取胜率：亚索 58.8%、永恩 56.0%、赵信 55.3%、格温 55.0%、卑尔维斯 54.9%、菲奥娜 54.1%、波比 54.0%。更早淡入卡（约 12:44）还写：附近 600 码内每有一个敌方英雄，获得 15% 攻击速度、10 护甲和 10 魔法抗性。随后对局 HUD 写胜率 51.67%、排名 118/220，与标题卡不一致。"
+      },
+      {
+        "heading": "王冠之重（13:03，截图 BV1styBzCEBq-crown-weight）",
+        "text": "获得 10 攻击力、25 法术强度，战斗中移速降低 5%。额外攻击力/法强/攻速提升 10%，每层背负再 +5%、移速 -2.5%。阵亡时失去一半层数。综合排名：第 97/220，胜率：52.28%。选取胜率：格温 60.9%、亚索 60.1%、永恩 59.6%、赵信 59.3%、易 59.0%。对局 HUD 多次写胜率 51.70%、排名 117/220。字幕包括「等叠到15层以上 开大会粘脚」。13:54 英雄推荐面向位移多的英雄。"
+      },
+      {
+        "heading": "热舞怪兽（16:51，截图 BV1styBzCEBq-dance-monster）",
+        "text": "释放大招获得 300–750 额外生命值，技能持续期间使附近敌人减速 50%；参与击杀永久提升 15–30 生命值，并扩大减速地带范围。开大期间参与击杀获得三倍叠加。综合排名：第 168/220，胜率：49.67%。页脚：13 个英雄·16.22 国服·数据更新 11-15。字幕：「使其释放时提供额外生命值与一个减速立场」。选取胜率：辛吉德 52.4%、阿利斯塔 51.3%、内瑟斯 50.9%、奥拉夫 50.8%、亚托克斯 50.1%、沃利贝尔 49.5%、锐雯 48.7%。对局 HUD 另写胜率 49.71%、排名 178/220。17:31 蒙多举例页写「提供至多 750 额外生命值 + 叠层生命值 + 超大范围减速立场」，并以 3000 生命值提供 96 点攻击力等作该页演算，不是通用保证。"
+      },
+      {
+        "heading": "吸元秘术（19:22，截图 BV1styBzCEBq-siphon）",
+        "text": "每 20 秒强化下次攻击，施技能会缩短冷却。额外造成 80–300（+5% 额外生命值）物理伤害，并回复 50–250（+8% 最大生命值）生命值。综合排名：第 48/220，胜率：54.85%。页脚：84 个英雄·16.22 国服·数据更新 11-15。字幕：「强化下次平A伤害并提供回血」。选取胜率：菲奥娜 58.2%、格温 57.8%、卑尔维斯 57.4%、亚恒 57.2%、希瓦娜 56.8%、贾克斯 56.8%、波比 56.3%。随后对局 HUD 写胜率 53.84%、排名 69/220。字幕：「战刺类英雄靠高频小技能反复触发吸元秘术」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "孤勇者淡入机制（600 码）",
+        "time": 764,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=764"
+      },
+      {
+        "label": "孤勇者完整标题卡",
+        "time": 767,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=767"
+      },
+      {
+        "label": "王冠之重标题卡 52.28%",
+        "time": 783,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=783"
+      },
+      {
+        "label": "位移英雄表",
+        "time": 834,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=834"
+      },
+      {
+        "label": "热舞怪兽标题卡 49.67%",
+        "time": 1011,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1011"
+      },
+      {
+        "label": "蒙多举例页",
+        "time": 1051,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1051"
+      },
+      {
+        "label": "吸元秘术标题卡 54.85%",
+        "time": 1162,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1162"
+      }
+    ],
+    "image": "assets/frames/BV1styBzCEBq-lone-hero.webp",
+    "fullImage": "assets/frames/BV1styBzCEBq-lone-hero.jpg"
+  },
+  {
+    "id": "bv1stybzcebq-support",
+    "bvid": "BV1styBzCEBq",
+    "hero": "综合",
+    "title": "护盾、治疗与辅助触发：迷人蝴蝶、音之屏障、水果化",
+    "summary": "迷人蝴蝶标题卡第 51/220、胜率 54.53%；音之屏障第 114/220、51.49%；水果化第 94/220、52.59%。装备页明确写出花晓之剑、救赎、米凯尔祝福、黎明核心和月石再生器等。",
+    "category": "海克斯",
+    "tags": [
+      "综合",
+      "迷人蝴蝶",
+      "音之屏障",
+      "水果化",
+      "琴女",
+      "娑娜",
+      "花晓之剑",
+      "黎明核心",
+      "月石再生器",
+      "海斗4.0"
+    ],
+    "time": 376,
+    "timeLabel": "迷人蝴蝶 06:16 · 音之屏障 19:39 · 水果化 19:56",
+    "imageTime": 376,
+    "sections": [
+      {
+        "heading": "迷人蝴蝶（06:16，截图 BV1styBzCEBq-charming-butterfly）",
+        "text": "为友方提供护盾/治疗时汇聚蝴蝶，收集 7 只后，对敌方英雄造成伤害时会发射出去，造成法强/生命值/护盾治疗加成的魔法伤害，后续蝴蝶造成 75% 伤害。综合排名：第 51/220，胜率：54.53%。字幕：「集满7只蝴蝶下次伤害发射出去」。选取胜率：娑娜 58.1%、悠米 57.2%、迦娜 55.9%、艾翁 55.6%。06:27 英雄推荐中，琴女选取胜率 58.1%，写 W 技能 6 只蝴蝶、QA 触发；字幕「琴女W一次5个盾1个奶」。07:00 装备推荐弹出「花晓之剑：平 A 获得 1 只蝴蝶」；其他可选写明救赎（5 只蝴蝶）、米凯尔祝福（1 只蝴蝶）、炽热香炉、流水法杖、黎明核心。同页还出现月石。"
+      },
+      {
+        "heading": "音之屏障（19:39，截图 BV1styBzCEBq-sound-barrier）",
+        "text": "为一名友军提供护盾时触发，在 1.5 秒内提供持续衰减的移动速度和幽灵状态。综合排名：第 114/220，胜率：51.49%。页脚：28 个英雄·16.22 国服·数据更新 11-17。字幕：「护盾提供加速」。标题卡选取胜率：永恩 57.2%、艾翁 54.0%、娑娜 53.8%、迦娜 53.3%、烈娜塔 51.7%、悠米 51.0%、塔里克 50.8%。随后对局 HUD 写胜率 52.63%、排名 93/220，与标题卡不一致。19:40 起另有群体护盾软辅表（列娜塔、赛纳、拉克丝等）以及「音之屏障 英雄推荐」：强力单盾含永恩 57.2%、安蓓萨 56.0%、艾翁 54.0%、风女 53.3%、猫咪 51.0%、宝石 50.8%、丁真 50.7%、璐璐 49.8%、洛 48.1%；非常规框出安妮 50.3%、发条 48.7%。装备推荐：月石再生器（「连锁一个护盾，多提供一个加速」）、毁坏仪式（「有会心治疗出，给自己也提供加速」）。"
+      },
+      {
+        "heading": "水果化（19:56，截图 BV1styBzCEBq-fruitify）",
+        "text": "参与击杀会引发水果爆炸，水果可回复生命值和法力值。综合排名：第 94/220，胜率：52.59%。页脚：20 个英雄·16.23 国服·数据更新 11-21。字幕：「精品大果 治疗效果不错」。选取胜率：娑娜 55.8%、阿利斯塔 55.6%、蒙多 54.7%、加里奥 53.6%、诺提勒斯 52.9%、茂凯 52.7%、锤石 52.6%。稍后对局字幕还有「需要你站在敌方附近」。该符文标题卡胜率与对局 HUD 52.59%、第 94/220 一致。约 20:10 出现「以上就是本期视频的全部内容」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "迷人蝴蝶标题卡",
+        "time": 376,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=376"
+      },
+      {
+        "label": "琴女与英雄表",
+        "time": 387,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=387"
+      },
+      {
+        "label": "花晓之剑与黎明核心等装备",
+        "time": 420,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=420"
+      },
+      {
+        "label": "音之屏障标题卡 51.49%",
+        "time": 1179,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1179"
+      },
+      {
+        "label": "群体护盾软辅表",
+        "time": 1180,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1180"
+      },
+      {
+        "label": "英雄推荐与月石再生器",
+        "time": 1195,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1195"
+      },
+      {
+        "label": "水果化标题卡 52.59%",
+        "time": 1196,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1196"
+      },
+      {
+        "label": "需要站在敌方附近",
+        "time": 1200,
+        "url": "https://www.bilibili.com/video/BV1styBzCEBq/?t=1200"
+      }
+    ],
+    "image": "assets/frames/BV1styBzCEBq-charming-butterfly.webp",
+    "fullImage": "assets/frames/BV1styBzCEBq-charming-butterfly.jpg"
   }
 ];
