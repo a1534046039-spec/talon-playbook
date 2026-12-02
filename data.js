@@ -15749,5 +15749,808 @@ window.IDEAS = [
     ],
     "image": "assets/frames/BV1styBzCEBq-charming-butterfly.webp",
     "fullImage": "assets/frames/BV1styBzCEBq-charming-butterfly.jpg"
+  },
+  {
+    "id": "bv1x71qzse38-guilty-pleasure",
+    "bvid": "BV1X71qzsE38",
+    "hero": "蝎子",
+    "title": "放完 E 后，用罪恶快感把 Q 石头打成追踪",
+    "summary": "00:16 字幕是「蝎子拿罪恶快感」。00:22 与 00:23 字幕都是「就可以实现追踪导弹」。作者把这段接在放完 E 之后。",
+    "category": "海克斯",
+    "tags": [
+      "蝎子",
+      "斯卡纳",
+      "水晶先锋",
+      "Skarner",
+      "罪恶快感",
+      "Q",
+      "E",
+      "追踪导弹"
+    ],
+    "time": 16,
+    "timeLabel": "00:16–00:23",
+    "imageTime": 23,
+    "sections": [
+      {
+        "heading": "先拿出罪恶快感",
+        "text": "00:16 画面打开罪恶快感卡，烧录字幕是「蝎子拿罪恶快感」。卡面小字在这一帧看不清，不转写数值。"
+      },
+      {
+        "heading": "放完 E，石头改成追踪",
+        "text": "作者的接法是：放完 E 之后用罪恶快感，让 Q 扔出的石头可以追踪。00:22 和 00:23 的烧录字幕都是「就可以实现追踪导弹」。"
+      },
+      {
+        "heading": "和晚风课堂是另一套",
+        "text": "图鉴里晚风乱斗的蝎子是 QW 远程消耗，面具、泪甲走肉，E 留给反手。本片改的是 Q 的飞行方式。"
+      },
+      {
+        "heading": "00:30 的口播没有落地成已选卡",
+        "text": "00:30 字幕写「罪恶快感加大法师」。同屏选卡能看到质变：混沌、和我一起困在这里、双刀流，左侧主卡被挡住。这些没有确认选择动画，不记成已经选定。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 蝎子拿罪恶快感",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=16"
+      },
+      {
+        "label": "00:22 · 就可以实现追踪导弹",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=22"
+      },
+      {
+        "label": "00:23 · 就可以实现追踪导弹",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=23"
+      },
+      {
+        "label": "00:30 · 罪恶快感加大法师",
+        "time": 30,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=30"
+      }
+    ],
+    "image": "assets/frames/bv1x71qzse38-guilty-pleasure.webp",
+    "fullImage": "assets/frames/bv1x71qzse38-guilty-pleasure.jpg"
+  },
+  {
+    "id": "bv1x71qzse38-wasd",
+    "bvid": "BV1X71qzsE38",
+    "hero": "蝎子",
+    "title": "选项改成 WASD，用来扳石头的方向",
+    "summary": "00:20 字幕是「换成WASD移动」。追踪石头靠这套移动来控方向。",
+    "category": "操作",
+    "tags": [
+      "蝎子",
+      "斯卡纳",
+      "水晶先锋",
+      "Skarner",
+      "WASD",
+      "罪恶快感",
+      "Q"
+    ],
+    "time": 20,
+    "timeLabel": "00:20",
+    "imageTime": 20,
+    "sections": [
+      {
+        "heading": "移动改成 WASD",
+        "text": "00:20 烧录字幕是「换成WASD移动」。作者要的是键盘移动：想怎么走就怎么走，玩够了再把方向扳回来，用来带那颗可追踪的 Q 石头。"
+      },
+      {
+        "heading": "字幕里没有的词",
+        "text": "标题和标签里的「漂移」「bug」没有出现在烧录字幕里。原片没有把这段移动定性成故障，这里只记 WASD。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:20 · 换成 WASD 移动",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=20"
+      },
+      {
+        "label": "00:23 · 追踪导弹",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=23"
+      }
+    ],
+    "image": "assets/frames/bv1x71qzse38-wasd.webp",
+    "fullImage": "assets/frames/bv1x71qzse38-wasd.jpg"
+  },
+  {
+    "id": "bv1x71qzse38-items",
+    "bvid": "BV1X71qzsE38",
+    "hero": "蝎子",
+    "title": "出装字幕五件：狂妄、收集者，以及三件简称",
+    "summary": "00:43 字幕是「狂妄收集者大穿巨蛇涡流剑」，并排五枚图标。第六件没有给出。大穿、巨蛇、涡流剑保留作者简称。",
+    "category": "出装",
+    "tags": [
+      "蝎子",
+      "斯卡纳",
+      "水晶先锋",
+      "Skarner",
+      "狂妄",
+      "收集者",
+      "大穿",
+      "巨蛇",
+      "涡流剑"
+    ],
+    "time": 43,
+    "timeLabel": "00:43",
+    "imageTime": 43,
+    "sections": [
+      {
+        "heading": "字幕点了五件",
+        "text": "00:43 烧录字幕连写成「狂妄收集者大穿巨蛇涡流剑」，画面并排五枚图标。这是成装展示，不是逐步购买动画。狂妄、收集者按作者用名记录。"
+      },
+      {
+        "heading": "三件简称不补全名",
+        "text": "大穿、巨蛇、涡流剑是作者简称。这帧没有打开装备浮窗。涡流剑在图鉴腕豪条目里也只记到「涡流剑／蜗牛剑」。巨蛇不写成巨蛇之牙。"
+      },
+      {
+        "heading": "第六件没有",
+        "text": "原片没有给出第六件的名称。物品栏里没被字幕点名的格子，不补成成装。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:43 · 狂妄收集者大穿巨蛇涡流剑",
+        "time": 43,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=43"
+      }
+    ],
+    "image": "assets/frames/bv1x71qzse38-items.webp",
+    "fullImage": "assets/frames/bv1x71qzse38-items.jpg"
+  },
+  {
+    "id": "bv1x71qzse38-one-hit-wonder",
+    "bvid": "BV1X71qzsE38",
+    "hero": "蝎子",
+    "title": "15 级拿下单曲红人，Q 满级冷却仍约 3 秒",
+    "summary": "00:47 字幕是「15级又拿下单曲红人」。00:51 字幕说 Q 满级 CD 也就 3 秒，Q 浮窗冷却约 2.78 秒。",
+    "category": "海克斯",
+    "tags": [
+      "蝎子",
+      "斯卡纳",
+      "水晶先锋",
+      "Skarner",
+      "单曲红人",
+      "Q",
+      "技能急速"
+    ],
+    "time": 47,
+    "timeLabel": "00:47–00:51",
+    "imageTime": 47,
+    "sections": [
+      {
+        "heading": "确认拿到的是单曲红人",
+        "text": "00:47 烧录字幕是「15级又拿下单曲红人」。作者说虽然拿了单曲红人，技能不再吃急速，Q 满级冷却仍大约 3 秒。"
+      },
+      {
+        "heading": "3 秒旁边的浮窗",
+        "text": "00:51 字幕是「但是Q满级CD也就3秒」。同一帧 Q 浮窗的冷却显示约 2.78 秒。这是该局面板，不写成当前版本的固定冷却。"
+      },
+      {
+        "heading": "同屏其他卡没有确认",
+        "text": "选卡页还出现过尖端发明家、奥术公理，以及 00:30 的质变：混沌、和我一起困在这里、双刀流。除单曲红人和前面的罪恶快感外，没有确认选择动画。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:47 · 15 级又拿下单曲红人",
+        "time": 47,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=47"
+      },
+      {
+        "label": "00:51 · Q 满级 CD 也就 3 秒",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=51"
+      }
+    ],
+    "image": "assets/frames/bv1x71qzse38-one-hit-wonder.webp",
+    "fullImage": "assets/frames/bv1x71qzse38-one-hit-wonder.jpg"
+  },
+  {
+    "id": "bv1x71qzse38-w-refresh-q",
+    "bvid": "BV1X71qzsE38",
+    "hero": "蝎子",
+    "title": "一级 W 能马上刷新 Q，满级按 2.4 秒算",
+    "summary": "00:53 字幕是「一级W可以立马刷新Q」。作者把满级 W 刷新 Q 算成 2.4 秒，算式是 8×0.3=2.4。00:63 先拿来消耗。",
+    "category": "机制",
+    "tags": [
+      "蝎子",
+      "斯卡纳",
+      "水晶先锋",
+      "Skarner",
+      "W",
+      "震地壁垒",
+      "Q",
+      "刷新"
+    ],
+    "time": 53,
+    "timeLabel": "00:53–01:03",
+    "imageTime": 53,
+    "sections": [
+      {
+        "heading": "一级，和满级的算式",
+        "text": "00:53 打开 W 震地壁垒，烧录字幕是「一级W可以立马刷新Q」。满级刷新 Q 的 2.4 秒来自作者算式 8×0.3=2.4，这一帧字幕没有把算式打出来。"
+      },
+      {
+        "heading": "先用刷新出来的 Q 消耗",
+        "text": "01:03 字幕是「先频繁w刷新q进行消耗」。先靠 W 把 Q 刷出来磨血，再考虑进场。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:53 · 一级 W 可以立马刷新 Q",
+        "time": 53,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=53"
+      },
+      {
+        "label": "01:03 · 先频繁 W 刷新 Q 进行消耗",
+        "time": 63,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=63"
+      }
+    ],
+    "image": "assets/frames/bv1x71qzse38-w-refresh-q.webp",
+    "fullImage": "assets/frames/bv1x71qzse38-w-refresh-q.jpg"
+  },
+  {
+    "id": "bv1x71qzse38-ad-to-cd",
+    "bvid": "BV1X71qzsE38",
+    "hero": "蝎子",
+    "title": "攻击力指向技能急速，这一帧没有海克斯全名",
+    "summary": "01:25 示意图是「攻击力 → 技能急速」，字幕是「攻击转CD」。没有写出对应海克斯或装备的全名。",
+    "category": "机制",
+    "tags": [
+      "蝎子",
+      "斯卡纳",
+      "水晶先锋",
+      "Skarner",
+      "攻击力",
+      "技能急速",
+      "攻击转CD"
+    ],
+    "time": 85,
+    "timeLabel": "01:25",
+    "imageTime": 85,
+    "sections": [
+      {
+        "heading": "图上只有转换方向",
+        "text": "01:25 画面是攻击力指向技能急速的示意图，烧录字幕是「攻击转CD」。没有卡牌名，也没有装备名。"
+      },
+      {
+        "heading": "不对号入座",
+        "text": "图鉴其他片子里有攻击力转急速的装备说法。这一帧没有点名，不把示意图写成某一件装备或某一张海克斯。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:25 · 攻击转 CD",
+        "time": 85,
+        "url": "https://www.bilibili.com/video/BV1X71qzsE38/?t=85"
+      }
+    ],
+    "image": "assets/frames/bv1x71qzse38-ad-to-cd.webp",
+    "fullImage": "assets/frames/bv1x71qzse38-ad-to-cd.jpg"
+  },
+  {
+    "id": "bv1rf1vzueen-ad-build",
+    "bvid": "BV1rf1VzuEeN",
+    "hero": "塞拉斯",
+    "title": "AD 前三件固定，后三件默认顺序可以改",
+    "summary": "前三件是吸蓝刀、盾书、死舞，顺序不变。后三件默认无尽、法穿棒、无穷饥渴；伤害溢出或容错不够，就提前无穷饥渴。",
+    "category": "出装",
+    "tags": [
+      "塞拉斯",
+      "Sylas",
+      "解脱者",
+      "吸蓝刀",
+      "盾书",
+      "死舞",
+      "死亡之舞",
+      "无尽",
+      "法穿棒",
+      "无穷饥渴",
+      "长剑"
+    ],
+    "time": 46,
+    "timeLabel": "00:28–01:07",
+    "imageTime": 46,
+    "sections": [
+      {
+        "heading": "出门只点名了长剑",
+        "text": "00:28 给出两枚出门图标，字幕是「长剑来提供基础CD和血量」。左边那件没有中文名，这里不补。"
+      },
+      {
+        "heading": "前三件顺序不变",
+        "text": "00:31 字幕是「然后吸蓝刀盾书死舞前三件套不变」。吸蓝刀、盾书、死舞都按作者用名记录。死舞在图鉴其他条目里，同一红绿环刃写成死亡之舞；本片没有打出全称。"
+      },
+      {
+        "heading": "后三件默认可改",
+        "text": "00:34 字幕是「后续也是固定无尽法穿棒无穷饥渴」。00:46 一图流写着「后三件顺序可改」。伤害溢出、缺容错时，提前做无穷饥渴。"
+      },
+      {
+        "heading": "这套换的是容错",
+        "text": "00:02 字幕是「ad塞拉斯由一位贴吧老哥开源」。01:07 字幕是「ad塞拉斯的优势在于容错高」。作者把它说成牺牲上限换容错，适合熟练度没那么高、或者 AD 这边更稳的时候再玩。这是作者判断，不是胜率。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:02 · 贴吧老哥开源",
+        "time": 2,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=2"
+      },
+      {
+        "label": "00:28 · 长剑提供基础 CD 和血量",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=28"
+      },
+      {
+        "label": "00:31 · 吸蓝刀盾书死舞",
+        "time": 31,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=31"
+      },
+      {
+        "label": "00:34 · 无尽法穿棒无穷饥渴",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=34"
+      },
+      {
+        "label": "00:46 · AD 一图流",
+        "time": 46,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=46"
+      },
+      {
+        "label": "01:07 · 优势在于容错高",
+        "time": 67,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=67"
+      }
+    ],
+    "image": "assets/frames/bv1rf1vzueen-ad-build.webp",
+    "fullImage": "assets/frames/bv1rf1vzueen-ad-build.jpg"
+  },
+  {
+    "id": "bv1rf1vzueen-ap-build",
+    "bvid": "BV1rf1VzuEeN",
+    "hero": "塞拉斯",
+    "title": "AP 一图流六件只按画面记，正式名待核",
+    "summary": "01:39 标题是「AP塞拉斯一图流」，字幕说做了个一图流、低容错。出门两件和后续六件都没有打出中文全名。",
+    "category": "出装",
+    "tags": [
+      "塞拉斯",
+      "Sylas",
+      "解脱者",
+      "AP",
+      "法穿棒",
+      "低容错"
+    ],
+    "time": 99,
+    "timeLabel": "01:39–01:44",
+    "imageTime": 99,
+    "sections": [
+      {
+        "heading": "出门两件没有中文名",
+        "text": "01:39 出门装是一枚蓝色水晶球和一本棕色法术书。画面没有打出名字，正式名待核。"
+      },
+      {
+        "heading": "后续六件按图标描述",
+        "text": "同一张一图流从左到右是：金黄法刃、紫黑飞翼、绿色短靴、紫色法杖、宽檐法师帽、金色沙漏。紫色法杖和 AD 公式里的「法穿棒」是同类图标。其余五件这帧没有正式名，不把推测名写进来。"
+      },
+      {
+        "heading": "爆杀，容错低",
+        "text": "01:39 字幕是「做了个一图流啊低容错」。作者把 AP 说成爆杀流，对熟练度要求更高。01:44 字幕是想玩什么流派可以自行选择。没有胜率。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:39 · AP 塞拉斯一图流",
+        "time": 99,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=99"
+      },
+      {
+        "label": "01:44 · 想玩什么流派可以自行选择",
+        "time": 104,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=104"
+      }
+    ],
+    "image": "assets/frames/bv1rf1vzueen-ap-build.webp",
+    "fullImage": "assets/frames/bv1rf1vzueen-ap-build.jpg"
+  },
+  {
+    "id": "bv1rf1vzueen-hex-notes",
+    "bvid": "BV1rf1VzuEeN",
+    "hero": "塞拉斯",
+    "title": "AD 别拿珠光护手；那三张只是 AP 友好示例",
+    "summary": "01:04 字幕「法爆记得不要选」，同屏卡牌全名是珠光护手。01:35 的无限循环往复、神射法师、珠光护手只标了「之类 AP 友好的海克斯」。",
+    "category": "海克斯",
+    "tags": [
+      "塞拉斯",
+      "Sylas",
+      "解脱者",
+      "法爆",
+      "珠光护手",
+      "无限循环往复",
+      "神射法师"
+    ],
+    "time": 64,
+    "timeLabel": "01:04–01:35",
+    "imageTime": 64,
+    "sections": [
+      {
+        "heading": "AD 侧劝退这一张",
+        "text": "01:04 烧录字幕是「法爆记得不要选」，同屏卡牌全名是「珠光护手」。卡面写着技能可以造成暴击，并获得 25% 暴击几率。作者的理由是被动本来就能暴击，技能又全是法强加成，所以伤害低。这句话出现在讲 AD 之后，按 AD 侧劝退来记。"
+      },
+      {
+        "heading": "01:35 不是必拿清单",
+        "text": "01:35 三张卡是无限循环往复、神射法师、珠光护手，字幕是「之类AP友好的海克斯」。作者没有宣布已经选定。神射法师和无限循环往复的卡面正文这一帧没有看全，不转写。"
+      },
+      {
+        "heading": "没有指定核心海克斯",
+        "text": "原片没有给出必须拿到的核心卡，也没有确认买入的选择动画。01:00 前后说海克斯能选的非常多，没有列出完整推荐名单。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:04 · 法爆记得不要选，卡面为珠光护手",
+        "time": 64,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=64"
+      },
+      {
+        "label": "01:35 · 之类 AP 友好的海克斯",
+        "time": 95,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=95"
+      }
+    ],
+    "image": "assets/frames/bv1rf1vzueen-hex-notes.webp",
+    "fullImage": "assets/frames/bv1rf1vzueen-hex-notes.jpg"
+  },
+  {
+    "id": "bv1rf1vzueen-skill-and-combo",
+    "bvid": "BV1rf1VzuEeN",
+    "hero": "塞拉斯",
+    "title": "建议主 E；AP 是 E 到接 A Q W A，AD 是 E 过去连 A",
+    "summary": "00:50 字幕是「技能加点建议主e」。01:15 是 AP 连招，01:23 是 AD 连招。",
+    "category": "操作",
+    "tags": [
+      "塞拉斯",
+      "Sylas",
+      "解脱者",
+      "E",
+      "连招",
+      "AD",
+      "AP"
+    ],
+    "time": 50,
+    "timeLabel": "00:50–01:23",
+    "imageTime": 75,
+    "sections": [
+      {
+        "heading": "主 E",
+        "text": "00:50 字幕是「技能加点建议主e」。作者的理由是：除被动外，技能都是法强加成，主 E 提升机动更舒服。副系看个人喜好，原片没有再指定第二件主点。"
+      },
+      {
+        "heading": "两套连招",
+        "items": [
+          "AP：01:15 字幕「AP的常见连招是e到接a q w a」。",
+          "AD：01:23 字幕「而ad塞拉斯的连招是e过去a w a a a q a」。作者称这套简单粗暴。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:50 · 技能加点建议主 E",
+        "time": 50,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=50"
+      },
+      {
+        "label": "01:15 · AP 连招 E 到接 A Q W A",
+        "time": 75,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=75"
+      },
+      {
+        "label": "01:23 · AD 连招 E 过去 A W A A A Q A",
+        "time": 83,
+        "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/?t=83"
+      }
+    ],
+    "image": "assets/frames/bv1rf1vzueen-skill-and-combo.webp",
+    "fullImage": "assets/frames/bv1rf1vzueen-skill-and-combo.jpg"
+  },
+  {
+    "id": "bv1da1yzeeb2-lucky-hexes",
+    "bvid": "BV1dA1YzEEb2",
+    "hero": "赛娜",
+    "title": "小蜜蜂、迷人蝴蝶、喂呜喂呜只是天胡示例",
+    "summary": "00:27 三张卡面是「小蜜蜂！！！」「迷人蝴蝶」「喂呜喂呜」。烧录字幕写成「嗯呜嗯呜」，以卡面为准。后面带「等」，不是必拿清单。",
+    "category": "海克斯",
+    "tags": [
+      "赛娜",
+      "Senna",
+      "小蜜蜂",
+      "小蜜蜂！！！",
+      "迷人蝴蝶",
+      "喂呜喂呜",
+      "天胡"
+    ],
+    "time": 27,
+    "timeLabel": "00:27",
+    "imageTime": 27,
+    "sections": [
+      {
+        "heading": "以卡面全名为准",
+        "text": "00:27 三张卡从左到右是「小蜜蜂！！！」「迷人蝴蝶」「喂呜喂呜」。烧录字幕把第三张写成「嗯呜嗯呜」，卡面写作「喂呜喂呜」。"
+      },
+      {
+        "heading": "示例，不是完整清单",
+        "text": "字幕说这些属于赛娜的天胡海克斯，并且池子里辅助海克斯很多，句尾有「等」。作者没有指定一张必须拿到的核心海克斯。卡面效果正文这一帧不转写成数值。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:27 · 小蜜蜂、迷人蝴蝶、喂呜喂呜",
+        "time": 27,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=27"
+      }
+    ],
+    "image": "assets/frames/bv1da1yzeeb2-lucky-hexes.webp",
+    "fullImage": "assets/frames/bv1da1yzeeb2-lucky-hexes.jpg"
+  },
+  {
+    "id": "bv1da1yzeeb2-enchanter-build",
+    "bvid": "BV1dA1YzEEb2",
+    "hero": "赛娜",
+    "title": "奶枪公式：电刀到流水，海利亚可以换掉",
+    "summary": "作者优先推荐奶枪。常用顺序是电刀、海利亚、花剑，再是三速鞋、月石、流水。除海利亚外，另外五件建议不动。电刀、海利亚、花剑、三速鞋、月石、流水、耳语头环都是作者用名。",
+    "category": "出装",
+    "tags": [
+      "赛娜",
+      "Senna",
+      "奶枪",
+      "守护者之刃",
+      "短剑",
+      "电刀",
+      "海利亚",
+      "花剑",
+      "三速鞋",
+      "月石",
+      "流水",
+      "黎明核心",
+      "眼泪",
+      "耳语头环"
+    ],
+    "time": 44,
+    "timeLabel": "00:32–00:58",
+    "imageTime": 44,
+    "sections": [
+      {
+        "heading": "两套出门相同",
+        "text": "出门是守护者之刃加短剑。00:32 字幕是「出门装依旧强调」，00:33 字幕是「守护者之刃加短剑」。作者强调 15CD 和 150 生命值是前期要用的属性，尽量别为了优化出门拿掉。短剑按作者用名记录。"
+      },
+      {
+        "heading": "常用顺序，海利亚可换",
+        "text": "00:41 到 00:44 是「赛娜奶枪一图流」。00:41 字幕「后续一般是按电刀海利亚花剑」，00:44 字幕「三速鞋月石流水这个顺序来出」。图上单独标了「海利亚可替换」。00:47 字幕「除了海利亚这个装备以外」，另外五件建议不变。"
+      },
+      {
+        "heading": "不太敢 A，就跳过海利亚",
+        "text": "00:51 字幕是「那不太敢a人可以不出海利亚」，接着直接花剑。00:54 字幕是「最后一件补出黎明核心」。"
+      },
+      {
+        "heading": "CD 海克斯多，就走眼泪",
+        "text": "前期 CD 海克斯较多时，00:57 字幕是「可以换成眼泪」，00:58 字幕是「叠满后合成耳语头环」。耳语头环是作者用名，这帧没有打出正式全称。"
+      },
+      {
+        "heading": "优先是作者的推荐",
+        "text": "标题「奶枪>输出」和片尾仍建议优先奶枪，都是作者的实战判断：下限和上限都比较舒服，因为辅助海克斯多。不是统计胜率。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:32 · 出门装依旧强调",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=32"
+      },
+      {
+        "label": "00:33 · 守护者之刃加短剑",
+        "time": 33,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=33"
+      },
+      {
+        "label": "00:44 · 三速鞋月石流水",
+        "time": 44,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=44"
+      },
+      {
+        "label": "00:47 · 除了海利亚以外",
+        "time": 47,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=47"
+      },
+      {
+        "label": "00:51 · 不太敢 A 可以不出海利亚",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=51"
+      },
+      {
+        "label": "00:54 · 最后一件补出黎明核心",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=54"
+      },
+      {
+        "label": "00:57 · 可以换成眼泪",
+        "time": 57,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=57"
+      },
+      {
+        "label": "00:58 · 叠满后合成耳语头环",
+        "time": 58,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=58"
+      }
+    ],
+    "image": "assets/frames/bv1da1yzeeb2-enchanter-build.webp",
+    "fullImage": "assets/frames/bv1da1yzeeb2-enchanter-build.jpg"
+  },
+  {
+    "id": "bv1da1yzeeb2-enchanter-play",
+    "bvid": "BV1dA1YzEEb2",
+    "hero": "赛娜",
+    "title": "奶枪一直 A 小兵刷 Q，团战再 A 前排",
+    "summary": "01:20 字幕是一直 A 小兵刷 Q，给队友回血。团战再找机会 A 前排。比较怕男刀、狼母突脸。",
+    "category": "操作",
+    "tags": [
+      "赛娜",
+      "Senna",
+      "奶枪",
+      "Q",
+      "男刀",
+      "狼母",
+      "安蓓萨"
+    ],
+    "time": 80,
+    "timeLabel": "01:20",
+    "imageTime": 80,
+    "sections": [
+      {
+        "heading": "用小兵把 Q 刷出来",
+        "text": "01:20 字幕是「不然呢一直a小兵刷q给队友回回血」。平时对着小兵平 A，把 Q 的治疗刷给队友。"
+      },
+      {
+        "heading": "团战和怕的对手",
+        "text": "团战再找机会多 A 一下前排。作者说比较怕男刀、狼母这类直接突脸秒人的英雄。加点原片没有单独讲。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:20 · 一直 A 小兵刷 Q 给队友回血",
+        "time": 80,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=80"
+      }
+    ],
+    "image": "assets/frames/bv1da1yzeeb2-enchanter-play.webp",
+    "fullImage": "assets/frames/bv1da1yzeeb2-enchanter-play.jpg"
+  },
+  {
+    "id": "bv1da1yzeeb2-cleaver-build",
+    "bvid": "BV1dA1YzEEb2",
+    "hero": "赛娜",
+    "title": "黑切流前五件必备，最后一件灵活",
+    "summary": "01:34 一图流写「前五件公式」「这五件必备」：电刀、黑切、三速鞋、镜片、无尽。最后一件作者举例飓风、吸蓝刀、败魔、兰顿等。镜片是作者用名。",
+    "category": "出装",
+    "tags": [
+      "赛娜",
+      "Senna",
+      "黑切",
+      "电刀",
+      "三速鞋",
+      "镜片",
+      "无尽",
+      "飓风",
+      "吸蓝刀",
+      "败魔",
+      "兰顿",
+      "守护者之刃",
+      "短剑"
+    ],
+    "time": 94,
+    "timeLabel": "01:29–01:37",
+    "imageTime": 94,
+    "sections": [
+      {
+        "heading": "出门还是那两件",
+        "text": "01:29 到 01:30，黑切流的出门字幕仍是「出门装还是守护者之刃加短剑」。"
+      },
+      {
+        "heading": "前五件",
+        "text": "01:34 标题是「黑切流赛娜一图流」，红字写「前五件公式」，字幕是「这五件必备」。作者点名的五件是电刀、黑切、三速鞋、镜片、无尽。第四件是金黄色筒状图标，作者称镜片，这帧没有正式全称。"
+      },
+      {
+        "heading": "为什么带着三速",
+        "text": "02:01 字幕是「因此才会选择电刀黑切三速」。作者用这几件补机动：手不算特别长，没有位移，身板脆，要靠移速腾挪。"
+      },
+      {
+        "heading": "最后一件只是举例",
+        "text": "01:37 红字是「最后一件灵活选择」，字幕是「最后一件功能性装备咱们灵活变通」。作者口头举例飓风、吸蓝刀、败魔、兰顿等。这些名字没有印在图标上，不把其中一件写成必出。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:30 · 出门还是守护者之刃加短剑",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=90"
+      },
+      {
+        "label": "01:34 · 前五件必备",
+        "time": 94,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=94"
+      },
+      {
+        "label": "01:37 · 最后一件灵活变通",
+        "time": 97,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=97"
+      },
+      {
+        "label": "02:01 · 因此才会选择电刀黑切三速",
+        "time": 121,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=121"
+      }
+    ],
+    "image": "assets/frames/bv1da1yzeeb2-cleaver-build.webp",
+    "fullImage": "assets/frames/bv1da1yzeeb2-cleaver-build.jpg"
+  },
+  {
+    "id": "bv1da1yzeeb2-cleaver-play",
+    "bvid": "BV1dA1YzEEb2",
+    "hero": "赛娜",
+    "title": "黑切流要一直偷 A；作者仍把奶枪放在前面",
+    "summary": "作者认为黑切流上限更高，但要一直偷 A，还得躲技能和雪球。02:09 说这套几乎是最优解，02:16 仍建议优先奶枪。都是推荐，不是胜率。",
+    "category": "操作",
+    "tags": [
+      "赛娜",
+      "Senna",
+      "黑切",
+      "奶枪",
+      "偷A",
+      "三速鞋"
+    ],
+    "time": 121,
+    "timeLabel": "01:42–02:16",
+    "imageTime": 121,
+    "sections": [
+      {
+        "heading": "上限高，条件是一直偷 A",
+        "text": "01:42 前后作者把黑切流说成赛娜更高的上限。打法是一直偷 A，同时躲技能、躲雪球，避免被突脸。手短、没有位移、身板脆，是这套难打的原因。"
+      },
+      {
+        "heading": "最优解有前提",
+        "text": "02:09 字幕是「这套几乎已经是最优解了啊」。按原片上下文，这是不想玩奶枪、想打输出时的判断。作者还把它和魔宗、收集者、打穿那类出装对比，认为发力更早、容错更高。"
+      },
+      {
+        "heading": "片尾仍优先奶枪",
+        "text": "02:16 烧录字幕起句是「但是整体来说」。作者的结论仍是优先选择奶枪，游戏体验更稳。标题「奶枪>输出」按这个推荐理解，不是统计结果。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:42 · 黑切流是更高上限",
+        "time": 102,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=102"
+      },
+      {
+        "label": "02:01 · 电刀黑切三速",
+        "time": 121,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=121"
+      },
+      {
+        "label": "02:09 · 这套几乎已经是最优解了",
+        "time": 129,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=129"
+      },
+      {
+        "label": "02:16 · 但是整体来说，仍优先奶枪",
+        "time": 136,
+        "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/?t=136"
+      }
+    ],
+    "image": "assets/frames/bv1da1yzeeb2-cleaver-play.webp",
+    "fullImage": "assets/frames/bv1da1yzeeb2-cleaver-play.jpg"
   }
 ];

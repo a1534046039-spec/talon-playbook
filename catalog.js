@@ -1979,5 +1979,81 @@ window.VIDEOS = [
     "ideaCount": 8,
     "addedOn": "2026-12-01",
     "publishedDisplay": "2026-11-25 16:00:00 北京时间"
+  },
+  {
+    "bvid": "BV1X71qzsE38",
+    "title": "我一个Q打你半管，导弹还会漂移，你气不气",
+    "published": "2026-12-02T05:04:08+08:00",
+    "duration": 99,
+    "thumbnail": "assets/thumbs/BV1X71qzsE38.jpg",
+    "thumbnailSource": "原片核验封面",
+    "status": "已整理",
+    "hero": "蝎子",
+    "aliases": [
+      "蝎子",
+      "斯卡纳",
+      "水晶先锋",
+      "Skarner"
+    ],
+    "url": "https://www.bilibili.com/video/BV1X71qzsE38/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "太农712",
+    "versionNote": "按 2026-12-02 原片烧录字幕与画面整理。标题里的「漂移」「bug」未写入思路卡。大穿、巨蛇、涡流剑保留作者简称；第六件未给出。除罪恶快感与单曲红人外，选卡页其他海克斯未见确认选择。数值属于该局演示，未做当前版本实机验证。未能核对小红书同步来源。",
+    "ideaCount": 6,
+    "addedOn": "2026-12-02",
+    "publishedDisplay": "2026-12-02 05:04:08 北京时间",
+    "dateEvidence": "B站 view 接口 pubdate=1764623048",
+    "dateVerifiedOn": "2026-12-02"
+  },
+  {
+    "bvid": "BV1rf1VzuEeN",
+    "title": "塞拉斯ADAP孰优孰劣？两套出装公式一个视频解决",
+    "published": "2026-11-29T11:58:50+08:00",
+    "duration": 105,
+    "thumbnail": "assets/thumbs/BV1rf1VzuEeN.jpg",
+    "thumbnailSource": "原片核验封面",
+    "status": "已整理",
+    "hero": "塞拉斯",
+    "aliases": [
+      "塞拉斯",
+      "Sylas",
+      "解脱者"
+    ],
+    "url": "https://www.bilibili.com/video/BV1rf1VzuEeN/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "以小冬",
+    "versionNote": "按 2026-11-29 原片烧录字幕与一图流整理。AD 容错、AP 爆杀是作者判断，不是胜率。吸蓝刀、盾书、死舞、无尽、法穿棒、无穷饥渴保留作者用名；死舞仅注明图鉴其他条目写作死亡之舞。AP 出门与六件正式名待核。01:35 三张海克斯是示例，未宣布选定。未能核对小红书同步来源。",
+    "ideaCount": 4,
+    "addedOn": "2026-12-02",
+    "publishedDisplay": "2026-11-29 11:58:50 北京时间",
+    "dateEvidence": "B站 view 接口 pubdate",
+    "dateVerifiedOn": "2026-12-02"
+  },
+  {
+    "bvid": "BV1dA1YzEEb2",
+    "title": "海斗异食癖第五期:赛娜 双流派公式 奶枪>输出",
+    "published": "2026-12-01T14:57:24+08:00",
+    "duration": 140,
+    "thumbnail": "assets/thumbs/BV1dA1YzEEb2.jpg",
+    "thumbnailSource": "原片核验封面",
+    "status": "已整理",
+    "hero": "赛娜",
+    "aliases": [
+      "赛娜",
+      "Senna",
+      "奶枪"
+    ],
+    "url": "https://www.bilibili.com/video/BV1dA1YzEEb2/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "以小冬",
+    "versionNote": "按 2026-12-01 原片烧录字幕与一图流整理。标题「奶枪>输出」是作者推荐，不是胜率。电刀、海利亚、花剑、三速鞋、月石、流水、镜片、耳语头环保留作者用名。00:27 三张海克斯是天胡示例。加点原片未单独讲。未能核对小红书同步来源。",
+    "ideaCount": 5,
+    "addedOn": "2026-12-02",
+    "publishedDisplay": "2026-12-01 14:57:24 北京时间",
+    "dateEvidence": "B站 view 接口 pubdate",
+    "dateVerifiedOn": "2026-12-02"
   }
 ];
