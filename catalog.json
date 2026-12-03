@@ -855,8 +855,28 @@
     "author": "晚风乱斗",
     "url": "https://www.xiaohongshu.com/explore/6ad36cb4000000001803a64f?xsec_token=ABMI5ntsGl9TYl_EsVHVRAUFJa05mYcdKcfTrPzChtCWw=&xsec_source=pc_feed",
     "mode": "海克斯大乱斗",
-    "versionNote": "按 2026-10-18 原片配音、烧录字幕和画面整理；数值与评级仅代表作者当期演示，未做当前版本实测。小红书链接打开原笔记，请按标注时间手动定位。",
-    "ideaCount": 4
+    "versionNote": "按 2026-10-18 原片配音、烧录字幕和画面整理；数值与评级仅代表作者当期演示，未做当前版本实测。小红书链接打开原笔记，请按标注时间手动定位。2026-12-02 同作者 B 站后续课堂并入 alsoSources；片内未能下载，4.0 海克斯只依据封面和简介。",
+    "ideaCount": 4,
+    "alsoSources": [
+      {
+        "platform": "B站",
+        "author": "晚风乱斗",
+        "title": "海斗小课堂：蝎子太好玩了",
+        "bvid": "BV1G71qzxEXu",
+        "url": "https://www.bilibili.com/video/BV1G71qzxEXu/",
+        "published": "2026-12-02T17:00:00+08:00",
+        "publishedDisplay": "2026-12-02 17:00 北京时间",
+        "dateEvidence": "批准清单写明原始发布时间 2026-12-02 17:00（Asia/Shanghai）。x/web-interface/view 与 wbi/view 均返回 -412，未能读到 pubdate。x/player/pagelist 的 ctime 为 1796158834（2026-12-02 05:00:34 +08），这是分P创建时间，不当作发布时间。",
+        "duration": 79,
+        "durationEvidence": "x/player/pagelist 的 duration 为 79。不替换本条小红书的 89 秒。",
+        "relation": "同思路后续课堂",
+        "partTitle": "海斗小课堂：蝎子太好玩了，我必须立刻推荐",
+        "cover": "assets/frames/BV1G71qzxEXu-cover-hexes.jpg",
+        "coverPreview": "assets/frames/BV1G71qzxEXu-cover-hexes.webp",
+        "coverCredit": "封面原图来自晚风乱斗 BV1G71qzxEXu。详情页配图仍用小红书原帧，避免把封面标成带时间点的小红书截图。",
+        "note": "同一作者的后续课堂，不另开思路卡。简介全文：海斗4.0利好战刺，蝎子逮捕战刺，最适合路人局的英雄。适配的海克斯多，虚幻武器加深红钴蓝就胡牌。出装还是老一套，守护者之刃加眼泪，第一件面具，第二件合成泪甲，这两件是固定的。对面A P多就从败魔，深渊，自然之力选，对面A D多就从蓝盾，冰心选。有人能C就出骑士，以肉为主，最后补出甲修。记住你是丢丢，多丢人，少去A，你是保镖不是打手。封面从左到右为虚幻武器、小蜜蜂、深红钻蓝。不记录播放量。分P接口 part 为「海斗小课堂：蝎子太好玩了，我必须立刻推荐」，封面大字是「海斗小课堂」「海斗4.0蝎子太好玩」。条目标题用批准的《海斗小课堂：蝎子太好玩了》，不加书名号。"
+      }
+    ]
   },
   {
     "bvid": "BV1ts4K6eEX7",

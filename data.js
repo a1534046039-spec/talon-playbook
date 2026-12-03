@@ -6292,7 +6292,7 @@ window.IDEAS = [
     "image": "assets/xhs/xhs-6ad36cb4-poke-role.webp",
     "fullImage": "assets/xhs/xhs-6ad36cb4-poke-role.jpg",
     "imageTime": 16,
-    "versionNote": "按该小红书原片日期与演示版本整理；未做当前版本游戏实测。",
+    "versionNote": "按该小红书原片日期与演示版本整理；未做当前版本游戏实测。2026-12-02 的 B 站后续课堂只核对了封面和简介，片内画面未能下载。",
     "sections": [
       {
         "heading": "开头是在纠正误区",
@@ -6305,6 +6305,10 @@ window.IDEAS = [
       {
         "heading": "虚幻武器分支",
         "text": "原片说明拿到虚幻武器后，Q 接 W 还能触发被动的百分比灼烧。伤害数字和该联动按视频日期保留，未作现版本验证。"
+      },
+      {
+        "heading": "4.0 后续课堂没有复核这一条",
+        "text": "2026-12-02 的 B 站课堂没有带时间点的片内帧。封面和简介里的虚幻武器写在海克斯卡的 4.0 分支上，不能用来复核上面这条 Q 接 W 触发被动灼烧。"
       }
     ],
     "references": [
@@ -6322,6 +6326,10 @@ window.IDEAS = [
         "label": "00:23 · 虚幻武器分支",
         "time": 23,
         "url": "https://www.xiaohongshu.com/explore/6ad36cb4000000001803a64f?xsec_token=ABMI5ntsGl9TYl_EsVHVRAUFJa05mYcdKcfTrPzChtCWw=&xsec_source=pc_feed"
+      },
+      {
+        "label": "封面与简介 · 未复核 Q 接 W 灼烧（无片内时间点）",
+        "url": "https://www.bilibili.com/video/BV1G71qzxEXu/"
       }
     ]
   },
@@ -6330,7 +6338,7 @@ window.IDEAS = [
     "bvid": "xhs-6ad36cb4000000001803a64f",
     "hero": "蝎子",
     "title": "蝎子当保镖：E 留给突进，顶墙后接 R",
-    "summary": "QW 继续消耗；敌方战士刺客切己方核心时，再用 ER 做反手。",
+    "summary": "QW 继续消耗；敌方战士刺客切己方核心时，再用 ER 做反手。4.0 简介仍写你是保镖不是打手。",
     "category": "操作",
     "tags": [
       "蝎子",
@@ -6348,7 +6356,7 @@ window.IDEAS = [
     "image": "assets/xhs/xhs-6ad36cb4-bodyguard.webp",
     "fullImage": "assets/xhs/xhs-6ad36cb4-bodyguard.jpg",
     "imageTime": 33,
-    "versionNote": "按该小红书原片日期与演示版本整理；未做当前版本游戏实测。",
+    "versionNote": "按该小红书原片日期与演示版本整理；未做当前版本游戏实测。2026-12-02 的 B 站后续课堂只核对了封面和简介，片内画面未能下载。",
     "sections": [
       {
         "heading": "E 的用途变了",
@@ -6361,6 +6369,10 @@ window.IDEAS = [
       {
         "heading": "定位提醒",
         "text": "作者的总结是多丢技能、少执着于贴身普攻，扮演保镖而非主打手。并不是说每次 E 或 R 都能保证命中。"
+      },
+      {
+        "heading": "4.0 简介仍说是保镖（无片内时间点）",
+        "text": "2026-12-02 同作者 B 站简介开头写「海斗4.0利好战刺，蝎子逮捕战刺，最适合路人局的英雄」，末句是「记住你是丢丢，多丢人，少去A，你是保镖不是打手」。这和本卡的保镖定位同向。两句都来自简介，不是带时间点的片内操作帧，也不另写一套 E、R 顺序。"
       }
     ],
     "references": [
@@ -6373,6 +6385,10 @@ window.IDEAS = [
         "label": "00:33 · 顶墙接 R 与整体职责",
         "time": 33,
         "url": "https://www.xiaohongshu.com/explore/6ad36cb4000000001803a64f?xsec_token=ABMI5ntsGl9TYl_EsVHVRAUFJa05mYcdKcfTrPzChtCWw=&xsec_source=pc_feed"
+      },
+      {
+        "label": "简介 · 你是保镖不是打手（无片内时间点）",
+        "url": "https://www.bilibili.com/video/BV1G71qzxEXu/"
       }
     ]
   },
@@ -6381,7 +6397,7 @@ window.IDEAS = [
     "bvid": "xhs-6ad36cb4000000001803a64f",
     "hero": "蝎子",
     "title": "面具起手、第二件泪甲，再按敌方伤害补肉",
-    "summary": "守护者之刃加眼泪过渡；QW 减速触发泪甲护盾，后续装备服务于消耗与保护。",
+    "summary": "守护者之刃加眼泪过渡；QW 减速触发泪甲护盾，后续装备服务于消耗与保护。4.0 简介仍把面具和泪甲写成固定的前两件。",
     "category": "出装",
     "tags": [
       "蝎子",
@@ -6393,14 +6409,20 @@ window.IDEAS = [
       "骑士",
       "兰顿",
       "败魔",
-      "鸟盾"
+      "鸟盾",
+      "深渊",
+      "自然之力",
+      "蓝盾",
+      "冰心",
+      "甲修",
+      "海斗4.0"
     ],
     "time": 39,
     "timeLabel": "00:39–01:02",
     "image": "assets/xhs/xhs-6ad36cb4-tank-items.webp",
     "fullImage": "assets/xhs/xhs-6ad36cb4-tank-items.jpg",
     "imageTime": 49,
-    "versionNote": "按该小红书原片日期与演示版本整理；未做当前版本游戏实测。",
+    "versionNote": "按该小红书原片日期与演示版本整理；未做当前版本游戏实测。2026-12-02 的 B 站后续课堂只核对了封面和简介，片内画面未能下载。",
     "sections": [
       {
         "heading": "出门与前两件",
@@ -6421,6 +6443,10 @@ window.IDEAS = [
       {
         "heading": "装备服务定位",
         "text": "思路是面具补消耗，护盾和抗性保证留在后排附近保护队友；不是默认把所有候选装备一次买齐。"
+      },
+      {
+        "heading": "4.0 简介：出装还是老一套（无片内时间点）",
+        "text": "2026-12-02 同作者 B 站简介写「出装还是老一套，守护者之刃加眼泪，第一件面具，第二件合成泪甲，这两件是固定的」。前两件和本卡一致。后文按原词保留：对面A P多就从败魔，深渊，自然之力选；对面A D多就从蓝盾，冰心选；有人能C就出骑士；以肉为主，最后补出甲修。这是简介，不是片内购买画面。深渊、蓝盾、冰心、甲修不补成装备全名。小红书原片里的兰顿、鸟盾、抗性鞋没有出现在这条简介里，两边都不互相填空。本卡配图仍是小红书原帧。"
       }
     ],
     "references": [
@@ -6438,6 +6464,10 @@ window.IDEAS = [
         "label": "00:53 · 抗性鞋及局势补装",
         "time": 53,
         "url": "https://www.xiaohongshu.com/explore/6ad36cb4000000001803a64f?xsec_token=ABMI5ntsGl9TYl_EsVHVRAUFJa05mYcdKcfTrPzChtCWw=&xsec_source=pc_feed"
+      },
+      {
+        "label": "简介 · 出装还是老一套（无片内时间点）",
+        "url": "https://www.bilibili.com/video/BV1G71qzxEXu/"
       }
     ]
   },
@@ -6446,7 +6476,7 @@ window.IDEAS = [
     "bvid": "xhs-6ad36cb4000000001803a64f",
     "hero": "蝎子",
     "title": "蝎子强化按颜色查：消耗、护盾与生存优先",
-    "summary": "原片各列三项棱彩、黄金、白银强化，可据已拿到的组合补足打法。",
+    "summary": "原片各列三项棱彩、黄金、白银强化。4.0 封面另写虚幻武器、小蜜蜂、深红钻蓝；简介写虚幻武器加深红钴蓝，没有片内时间点。",
     "category": "海克斯",
     "tags": [
       "蝎子",
@@ -6460,14 +6490,18 @@ window.IDEAS = [
       "大力",
       "魔转物",
       "魔法转物理",
-      "由心及物"
+      "由心及物",
+      "小蜜蜂",
+      "深红钻蓝",
+      "深红钴蓝",
+      "海斗4.0"
     ],
     "time": 61,
     "timeLabel": "01:01–01:16",
     "image": "assets/xhs/xhs-6ad36cb4-color-hexes.webp",
     "fullImage": "assets/xhs/xhs-6ad36cb4-color-hexes.jpg",
     "imageTime": 70,
-    "versionNote": "按该小红书原片日期与演示版本整理；未做当前版本游戏实测。",
+    "versionNote": "按该小红书原片日期与演示版本整理；未做当前版本游戏实测。2026-12-02 的 B 站后续课堂只核对了封面和简介，片内画面未能下载。",
     "sections": [
       {
         "heading": "棱彩推荐",
@@ -6480,6 +6514,10 @@ window.IDEAS = [
       {
         "heading": "白银推荐",
         "text": "大力、魔转物（魔法转物理）、由心及物。这是作者为这条消耗保镖路线给出的候选清单，未提供每项统计胜率或固定优先级。"
+      },
+      {
+        "heading": "4.0 封面组合（无片内时间点）",
+        "text": "2026-12-02 同作者 B 站《海斗小课堂：蝎子太好玩了》的封面从左到右写着虚幻武器、小蜜蜂、深红钻蓝，下面还有「上手容易」「胡牌简单」。简介原文是「适配的海克斯多，虚幻武器加深红钴蓝就胡牌」。封面写深红钻蓝，简介写深红钴蓝，两处用字不同；都没有带时间点的海克斯卡面，所以不并成同一张卡的全名，也不补数值、技能顺序，或和上面按颜色那张表的对应。小蜜蜂只出现在封面上，简介没有点名它。本卡配图仍是小红书按颜色的原帧，不是这张 B 站封面。"
       }
     ],
     "references": [
@@ -6502,6 +6540,10 @@ window.IDEAS = [
         "label": "01:13 · 白银",
         "time": 73,
         "url": "https://www.xiaohongshu.com/explore/6ad36cb4000000001803a64f?xsec_token=ABMI5ntsGl9TYl_EsVHVRAUFJa05mYcdKcfTrPzChtCWw=&xsec_source=pc_feed"
+      },
+      {
+        "label": "封面 · 虚幻武器、小蜜蜂、深红钻蓝（无片内时间点）",
+        "url": "https://www.bilibili.com/video/BV1G71qzxEXu/"
       }
     ]
   },
