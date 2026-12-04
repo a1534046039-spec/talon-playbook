@@ -16594,5 +16594,383 @@ window.IDEAS = [
     ],
     "image": "assets/frames/bv1da1yzeeb2-cleaver-play.webp",
     "fullImage": "assets/frames/bv1da1yzeeb2-cleaver-play.jpg"
+  },
+  {
+    "id": "bv1tbk1zaes5-ew-loop",
+    "bvid": "BV1TBk1zAES5",
+    "hero": "派克",
+    "title": "四级 W、满级 E，就可以 EW 互刷",
+    "summary": "00:25 字幕是「派克四级W和满级E」，00:30 是「就可以实现互刷」。QW 要再隔开，不在这一步。",
+    "category": "机制",
+    "tags": [
+      "派克",
+      "湮灭者",
+      "Pyke",
+      "法派克",
+      "派克大法师",
+      "W",
+      "E",
+      "EW",
+      "互刷"
+    ],
+    "time": 25,
+    "timeLabel": "00:25–00:30",
+    "imageTime": 25,
+    "sections": [
+      {
+        "heading": "门槛在 W 和 E",
+        "text": "00:25 烧录字幕是「派克四级W和满级E」，浮窗打开的是 W 和 E。技能中文全名以这一帧浮窗为准，未另做版本改名核对，正文只用 W、E。"
+      },
+      {
+        "heading": "先做 EW",
+        "text": "00:30 字幕是「就可以实现互刷」。作者说达到这个等级就可以 EW 互刷。QW 要隔一小段时间再用，放在后面的操作里，不和这一步写成同时成立。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:25 · 派克四级 W 和满级 E",
+        "time": 25,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=25"
+      },
+      {
+        "label": "00:30 · 就可以实现互刷",
+        "time": 30,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=30"
+      }
+    ],
+    "image": "assets/frames/bv1tbk1zaes5-ew-loop.webp",
+    "fullImage": "assets/frames/bv1tbk1zaes5-ew-loop.jpg"
+  },
+  {
+    "id": "bv1tbk1zaes5-bass-sorcerer",
+    "bvid": "BV1TBk1zAES5",
+    "hero": "派克",
+    "title": "低音轰鸣是点名的核心，术师负责把攻速转急速",
+    "summary": "字幕点名鼓声暴起 低音轰鸣。纯粹主义者 - 术师把攻击速度转成技能急速。面包和黄油、循环往复只是同屏备选。",
+    "category": "海克斯",
+    "tags": [
+      "派克",
+      "湮灭者",
+      "Pyke",
+      "法派克",
+      "派克大法师",
+      "鼓声暴起 低音轰鸣",
+      "低音轰鸣",
+      "纯粹主义者 - 术师",
+      "纯粹主义者",
+      "术师",
+      "术士",
+      "面包和黄油",
+      "循环往复"
+    ],
+    "time": 40,
+    "timeLabel": "00:35–00:45",
+    "imageTime": 40,
+    "sections": [
+      {
+        "heading": "字幕点名的是这一张",
+        "text": "00:40 中间金色卡是「鼓声暴起 低音轰鸣」，大字幕就写这张名字。本局卡面含额外魔法伤害和移动速度。这一帧的伤害算式不抄成固定数值。"
+      },
+      {
+        "heading": "术师把攻速转成急速",
+        "text": "00:35 浮窗标题是「纯粹主义者 - 术师」，效果是把攻击速度转成技能急速。同屏字幕是「本来还需要苟着」。00:45 示意图从攻击速度指向这张卡，字幕是「可以通过纯粹主义术士」。术士是口播，卡面是术师。百分比以浮窗为准，这里不另抄。"
+      },
+      {
+        "heading": "同屏两张不是必拿",
+        "text": "同一屏左侧银色是面包和黄油，作者标注可大幅缩短 Q 冷却，卡面写的是给 Q 技能急速。右侧银色是循环往复，卡面是获得技能急速。两张都是这一屏上的备选，不写成已证实的必拿核心。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:35 · 纯粹主义者 - 术师，本来还需要苟着",
+        "time": 35,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=35"
+      },
+      {
+        "label": "00:40 · 面包和黄油、低音轰鸣、循环往复",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=40"
+      },
+      {
+        "label": "00:45 · 攻击速度可以通过纯粹主义术士",
+        "time": 45,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=45"
+      }
+    ],
+    "image": "assets/frames/bv1tbk1zaes5-bass-sorcerer.webp",
+    "fullImage": "assets/frames/bv1tbk1zaes5-bass-sorcerer.jpg"
+  },
+  {
+    "id": "bv1tbk1zaes5-mana-cdr",
+    "bvid": "BV1TBk1zAES5",
+    "hero": "派克",
+    "title": "出装以蓝量为核，再用无穷饥渴转冷却",
+    "summary": "作者认为饭盒提供的蓝量不稳定。五件装备自带冷却之后，再按字幕用无穷饥渴转成冷却。除无穷饥渴外，成装官方译名不写死。",
+    "category": "出装",
+    "tags": [
+      "派克",
+      "湮灭者",
+      "Pyke",
+      "法派克",
+      "派克大法师",
+      "蓝量",
+      "饭盒",
+      "无穷饥渴",
+      "冷却",
+      "技能急速"
+    ],
+    "time": 52,
+    "timeLabel": "00:52–01:05",
+    "imageTime": 65,
+    "sections": [
+      {
+        "heading": "饭盒只保留原片叫法",
+        "text": "00:52 画面划掉一个饭盒图标，字幕是「饭盒提供的蓝量不稳定」。原片只给图标和「饭盒」这个叫法，不写成某一件官方装备或海克斯。作者的理由是 EW 过程中对面不一定打得到派克。"
+      },
+      {
+        "heading": "蓝量是出装核心",
+        "text": "00:55 字幕是「所以出装以蓝量为核心来出」。这是作者当期的出装口径，不是一套已经逐件核对过的购买顺序。"
+      },
+      {
+        "heading": "五件自带冷却，再点无穷饥渴",
+        "text": "01:00 字幕是「5件装备自带CD的同时」。01:05 字幕是「再通过无穷饥渴转化为CD」，示意图把攻击力指向一件装备。无穷饥渴按作者字幕收录。其余图标 HUD 不够清晰，官方译名不写死。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:52 · 饭盒提供的蓝量不稳定",
+        "time": 52,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=52"
+      },
+      {
+        "label": "00:55 · 出装以蓝量为核心来出",
+        "time": 55,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=55"
+      },
+      {
+        "label": "01:00 · 5 件装备自带 CD",
+        "time": 60,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=60"
+      },
+      {
+        "label": "01:05 · 再通过无穷饥渴转化为 CD",
+        "time": 65,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=65"
+      }
+    ],
+    "image": "assets/frames/bv1tbk1zaes5-mana-cdr.webp",
+    "fullImage": "assets/frames/bv1tbk1zaes5-mana-cdr.jpg"
+  },
+  {
+    "id": "bv1tbk1zaes5-qw-loop",
+    "bvid": "BV1TBk1zAES5",
+    "hero": "派克",
+    "title": "隔开再 E，然后用 QW 互刷",
+    "summary": "01:15 字幕是「之后用QW互刷」，01:20 是「可以直接实现互刷」。演示里的瞬移晕人不是斩杀线。",
+    "category": "操作",
+    "tags": [
+      "派克",
+      "湮灭者",
+      "Pyke",
+      "法派克",
+      "派克大法师",
+      "Q",
+      "W",
+      "E",
+      "QW",
+      "互刷",
+      "瞬移",
+      "拉克丝"
+    ],
+    "time": 75,
+    "timeLabel": "01:15–01:30",
+    "imageTime": 80,
+    "sections": [
+      {
+        "heading": "和 EW 隔开",
+        "text": "作者说要隔一小段时间再 E，之后用 QW 互刷。01:15 字幕是「之后用QW互刷」。01:20 示意图是 Q 与 E 图标来回，字幕是「可以直接实现互刷」。"
+      },
+      {
+        "heading": "瞬移晕人只是这一段的例子",
+        "text": "后段演示用瞬移晕住拉克丝，并可以接着 EW。这是这一段的打法例子，不把演示伤害写成普遍斩杀线。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:15 · 之后用 QW 互刷",
+        "time": 75,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=75"
+      },
+      {
+        "label": "01:20 · Q 与 E 图标可以直接实现互刷",
+        "time": 80,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=80"
+      },
+      {
+        "label": "01:25 · 瞬移晕住拉克丝的演示",
+        "time": 85,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=85"
+      },
+      {
+        "label": "01:30 · 可以接着 EW",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1TBk1zAES5/?t=90"
+      }
+    ],
+    "image": "assets/frames/bv1tbk1zaes5-qw-loop.webp",
+    "fullImage": "assets/frames/bv1tbk1zaes5-qw-loop.jpg"
+  },
+  {
+    "id": "bv1wckrzvezg-infinite-w",
+    "bvid": "BV1wCkrzVEzG",
+    "hero": "寒冰",
+    "title": "老练狙神把万箭齐发打到接近无冷却，再叠夺金",
+    "summary": "靠老练狙神把 W 万箭齐发打到接近无冷却。夺金在攻击或技能命中英雄时给额外魔法伤害，并提供金币和移动速度。",
+    "category": "机制",
+    "tags": [
+      "寒冰",
+      "艾希",
+      "寒冰射手",
+      "Ashe",
+      "无限W寒冰",
+      "老练狙神",
+      "夺金",
+      "W",
+      "万箭齐发",
+      "金币",
+      "移动速度"
+    ],
+    "time": 10,
+    "timeLabel": "00:05–00:40",
+    "imageTime": 10,
+    "sections": [
+      {
+        "heading": "W 接近无冷却",
+        "text": "00:10 烧录字幕是「靠着老练狙神无限万箭齐发」。这里的 W 按原片称作万箭齐发。老练狙神的完整卡面数值这一片没有清楚定格，细节以游戏内卡面为准。"
+      },
+      {
+        "heading": "夺金负责命中后的额外收益",
+        "text": "00:05 夺金卡面写：用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和移动速度。00:40 字幕是「但好在有夺金爆金币」，画面有金币弹出。单次金币数不写成固定数值。"
+      },
+      {
+        "heading": "和秒杀流不是同一条",
+        "text": "00:00 字幕先说「都说AP寒冰一个人恶心9个人」，那是在引常见的 AP 寒冰，不是这套的强度结论。图鉴里另有乱斗螃蟹的秒杀流寒冰，核心是小蜜蜂加低音轰鸣、主 R 对齐复活。本片是 W 和夺金，触发条件不同，单独成卡。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:00 · 都说 AP 寒冰一个人恶心 9 个人",
+        "time": 0,
+        "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/?t=0"
+      },
+      {
+        "label": "00:05 · 夺金卡面",
+        "time": 5,
+        "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/?t=5"
+      },
+      {
+        "label": "00:10 · 靠着老练狙神无限万箭齐发",
+        "time": 10,
+        "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/?t=10"
+      },
+      {
+        "label": "00:40 · 但好在有夺金爆金币",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/?t=40"
+      }
+    ],
+    "image": "assets/frames/bv1wckrzvezg-infinite-w.webp",
+    "fullImage": "assets/frames/bv1wckrzvezg-infinite-w.jpg"
+  },
+  {
+    "id": "bv1wckrzvezg-sniper-gold",
+    "bvid": "BV1wCkrzVEzG",
+    "hero": "寒冰",
+    "title": "核心只有老练狙神和夺金",
+    "summary": "原片点名的核心就是这两张。没有完整的棱彩、黄金、白银推荐表，这里不补。",
+    "category": "海克斯",
+    "tags": [
+      "寒冰",
+      "艾希",
+      "寒冰射手",
+      "Ashe",
+      "无限W寒冰",
+      "老练狙神",
+      "夺金",
+      "W",
+      "万箭齐发"
+    ],
+    "time": 5,
+    "timeLabel": "00:05–00:10",
+    "imageTime": 5,
+    "sections": [
+      {
+        "heading": "只记画面上点名的两张",
+        "text": "00:05 卡面是夺金：用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和移动速度。00:10 字幕是「靠着老练狙神无限万箭齐发」。封面也把这两张摆在一起，封面美术不代替技能说明。"
+      },
+      {
+        "heading": "没有备选清单",
+        "text": "原片没有再给出棱彩、黄金或白银的推荐表。老练狙神的完整卡面数值没有清楚定格。不另补推荐，也不把同屏没看清的卡写成备选。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:05 · 夺金卡面",
+        "time": 5,
+        "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/?t=5"
+      },
+      {
+        "label": "00:10 · 老练狙神无限万箭齐发",
+        "time": 10,
+        "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/?t=10"
+      }
+    ],
+    "image": "assets/frames/bv1wckrzvezg-sniper-gold.webp",
+    "fullImage": "assets/frames/bv1wckrzvezg-sniper-gold.jpg"
+  },
+  {
+    "id": "bv1wckrzvezg-ap-aside",
+    "bvid": "BV1wCkrzVEzG",
+    "hero": "寒冰",
+    "title": "作者说还不如玩 AP 寒冰；只点名补了大面具",
+    "summary": "00:25 字幕是「你还不如玩AP寒冰呢」。这是体验判断。出装上作者只明确说补了「大面具」，其余成装不编。",
+    "category": "出装",
+    "tags": [
+      "寒冰",
+      "艾希",
+      "寒冰射手",
+      "Ashe",
+      "无限W寒冰",
+      "AP寒冰",
+      "大面具",
+      "出装"
+    ],
+    "time": 25,
+    "timeLabel": "00:25–00:50",
+    "imageTime": 25,
+    "sections": [
+      {
+        "heading": "原话是体验，不是强度结论",
+        "text": "00:25 烧录字幕是「你还不如玩AP寒冰呢」。作者是在说这套玩下来，还不如去玩 AP 寒冰。这句话按体验判断保留。"
+      },
+      {
+        "heading": "只点名一件",
+        "text": "00:50 字幕是「我补了个大面具」。大面具按作者原词记录。HUD 不足以单独定成某一件官方装备，官方译名待核。其余成装没有逐件点名，不根据模糊物品栏编造成装公式。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:25 · 你还不如玩 AP 寒冰呢",
+        "time": 25,
+        "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/?t=25"
+      },
+      {
+        "label": "00:50 · 我补了个大面具",
+        "time": 50,
+        "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/?t=50"
+      }
+    ],
+    "image": "assets/frames/bv1wckrzvezg-ap-aside.webp",
+    "fullImage": "assets/frames/bv1wckrzvezg-ap-aside.jpg"
   }
 ];
