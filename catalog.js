@@ -2075,5 +2075,59 @@ window.VIDEOS = [
     "publishedDisplay": "2026-12-01 14:57:24 北京时间",
     "dateEvidence": "B站 view 接口 pubdate",
     "dateVerifiedOn": "2026-12-02"
+  },
+  {
+    "bvid": "BV1TBk1zAES5",
+    "title": "派克大法师一定要EW和QW循环使用!!!",
+    "published": "2026-12-04T00:38:56+08:00",
+    "duration": 110,
+    "thumbnail": "assets/thumbs/BV1TBk1zAES5.jpg",
+    "thumbnailSource": "http://i1.hdslb.com/bfs/archive/df8ee88365829cad0fc2f1c72c313b14d9a86221.jpg",
+    "status": "已整理",
+    "hero": "派克",
+    "aliases": [
+      "派克",
+      "湮灭者",
+      "Pyke",
+      "法派克",
+      "派克大法师"
+    ],
+    "url": "https://www.bilibili.com/video/BV1TBk1zAES5/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "太农712",
+    "versionNote": "按 2026-12-04 原片配音、烧录字幕与画面整理。循环门槛和出装口径属于作者当期语境，未做当前版本实机验证。饭盒和除无穷饥渴以外的成装只保留原片叫法，官方译名待核。面包和黄油、循环往复是同屏备选，不是已证实的必拿核心。技能中文全名以原片浮窗为准。未能核对是否已同步小红书。",
+    "ideaCount": 4,
+    "addedOn": "2026-12-04",
+    "publishedDisplay": "2026-12-04 00:38:56 北京时间",
+    "dateEvidence": "B站 view 接口 pubdate 与 ctime 几乎同时（00:38:56 / 00:38:57），按原始发布时间计入",
+    "dateVerifiedOn": "2026-12-04"
+  },
+  {
+    "bvid": "BV1wCkrzVEzG",
+    "title": "无限W+夺金，这种寒冰简直不是人",
+    "published": "2026-12-03T18:30:00+08:00",
+    "duration": 91,
+    "thumbnail": "assets/thumbs/BV1wCkrzVEzG.jpg",
+    "thumbnailSource": "http://i1.hdslb.com/bfs/archive/cdd2597b671d8ea93446d74da3a427fd8de754fc.jpg",
+    "status": "已整理",
+    "hero": "寒冰",
+    "aliases": [
+      "寒冰",
+      "艾希",
+      "寒冰射手",
+      "Ashe",
+      "无限W寒冰"
+    ],
+    "url": "https://www.bilibili.com/video/BV1wCkrzVEzG/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "基兰打雷",
+    "versionNote": "按 2026-12-03 原片配音、烧录字幕与画面整理。B 站 ctime 为 15:52:44，按 pubdate 18:30:00 计入。作者原话「你还不如玩 AP 寒冰」按体验判断保留，不是强度结论。大面具只记原词，其余成装未写死。未做当前版本实机验证。未能核对是否已同步小红书。与已有秒杀流寒冰（xhs-6ae9969c）不是同一条，未并入该组。",
+    "ideaCount": 3,
+    "addedOn": "2026-12-04",
+    "publishedDisplay": "2026-12-03 18:30:00 北京时间",
+    "dateEvidence": "B站 view 接口 pubdate 为 18:30:00，ctime 为 15:52:44，应为定时发布；按 pubdate 计入",
+    "dateVerifiedOn": "2026-12-04"
   }
 ];
