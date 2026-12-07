@@ -2129,5 +2129,32 @@ window.VIDEOS = [
     "publishedDisplay": "2026-12-03 18:30:00 北京时间",
     "dateEvidence": "B站 view 接口 pubdate 为 18:30:00，ctime 为 15:52:44，应为定时发布；按 pubdate 计入",
     "dateVerifiedOn": "2026-12-04"
+  },
+  {
+    "bvid": "BV17QCPzKE9t",
+    "title": "海斗玩青钢影还是老老实实赌大法师吧，扫堂腿谁玩不笑",
+    "published": "2026-12-06T01:45:57+08:00",
+    "duration": 88,
+    "thumbnail": "assets/thumbs/BV17QCPzKE9t.jpg",
+    "thumbnailSource": "http://i2.hdslb.com/bfs/archive/7a048c4249a5a2d8b3be21ef8cc73f720467eae5.jpg",
+    "status": "已整理",
+    "hero": "青钢影",
+    "aliases": [
+      "青钢影",
+      "卡蜜尔",
+      "Camille",
+      "青钢",
+      "青刚影"
+    ],
+    "url": "https://www.bilibili.com/video/BV17QCPzKE9t/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "太农712",
+    "versionNote": "按 2026-12-06 原片配音、烧录字幕与画面整理。互刷门槛、190 急速和出装口径属于作者当期语境，未做当前版本实机验证。「饭盒」保留原片用词，官方全名待核。「扫堂腿」是作者用词，不写成已证实的官方技能名。利刃华尔兹、珠光护手、软弹啪叽抓、巨像的勇气是同屏备选，不是已证实的必拿核心。克格莫呀 12-05《三挡雨刮器》未完整对照，不并入 alsoSources。未能核对是否已同步小红书。",
+    "ideaCount": 4,
+    "addedOn": "2026-12-07",
+    "publishedDisplay": "2026-12-06 01:45:57 北京时间",
+    "dateEvidence": "B站 view 接口 pubdate 与 ctime 均为 2026-12-06 01:45:57，按原始发布时间计入",
+    "dateVerifiedOn": "2026-12-07"
   }
 ];
