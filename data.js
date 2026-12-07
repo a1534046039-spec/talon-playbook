@@ -17251,5 +17251,794 @@ window.IDEAS = [
     ],
     "image": "assets/frames/bv17qcpzke9t-ew-nowall.webp",
     "fullImage": "assets/frames/bv17qcpzke9t-ew-nowall.jpg"
+  },
+  {
+    "id": "bv1ucwc6kere-as-heal",
+    "bvid": "BV1uCWC6KEre",
+    "hero": "赛娜",
+    "title": "5.0 攻速激光奶：转攻速后高频普攻奶队友",
+    "summary": "烧录字幕写「来来！我给你奶满！」和「后期直接化身移动泉水」。00:15 大字是「快速拉满 5.0 攻速上限」，HUD 攻速可见 5.00。",
+    "category": "机制",
+    "tags": [
+      "赛娜",
+      "Senna",
+      "奶枪",
+      "激光奶枪",
+      "攻速",
+      "5.0",
+      "花晓之剑",
+      "嗡嗡怪兽",
+      "移动泉水",
+      "治疗"
+    ],
+    "time": 1,
+    "timeLabel": "00:01–00:15",
+    "imageTime": 15,
+    "sections": [
+      {
+        "heading": "高频普攻把队友奶满",
+        "text": "00:01 烧录字幕是「来来！我给你奶满！」。画面是赛娜，普攻拖出激光，队友头上跳出治疗数字。00:07 字幕是「后期直接化身移动泉水！」。作者把拉满之后的治疗形容成移动泉水，这是这一段的说法。"
+      },
+      {
+        "heading": "攻速拉到 5.0 上限",
+        "text": "00:15 大字幕是「快速拉满 5.0 攻速上限」。同段 HUD 攻速读到 5.00。拆解所记 00:14–00:16 还有「转攻速的特性」「高频普攻疯狂给队友回血」；本导出帧的大字锁在 5.0 上限。转攻速来自后面的嗡嗡怪兽和花晓之剑，数值以对应卡面为准。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:01 · 来来！我给你奶满",
+        "time": 1,
+        "url": "https://www.bilibili.com/video/BV1uCWC6KEre/?t=1"
+      },
+      {
+        "label": "00:07 · 后期直接化身移动泉水",
+        "time": 7,
+        "url": "https://www.bilibili.com/video/BV1uCWC6KEre/?t=7"
+      },
+      {
+        "label": "00:15 · 快速拉满 5.0 攻速上限",
+        "time": 15,
+        "url": "https://www.bilibili.com/video/BV1uCWC6KEre/?t=15"
+      }
+    ],
+    "image": "assets/frames/bv1ucwc6kere-as-heal.webp",
+    "fullImage": "assets/frames/bv1ucwc6kere-as-heal.jpg"
+  },
+  {
+    "id": "bv1ucwc6kere-hexes",
+    "bvid": "BV1uCWC6KEre",
+    "hero": "赛娜",
+    "title": "核心与备选：物法双修口径，加上蛋白质奶昔",
+    "summary": "00:23 大字幕把核心海克斯写成「物法双修」。00:56 同屏列出蛋白质奶昔，字幕还点到双刀流。是否即图鉴「物法皆修」仍待核。",
+    "category": "海克斯",
+    "tags": [
+      "赛娜",
+      "Senna",
+      "奶枪",
+      "物法双修",
+      "蛋白质奶昔",
+      "双刀流",
+      "嗡嗡怪兽",
+      "花晓之剑"
+    ],
+    "time": 23,
+    "timeLabel": "00:23–00:56",
+    "imageTime": 56,
+    "sections": [
+      {
+        "heading": "核心口径保留「物法双修」",
+        "text": "00:23 大字幕是「这套玩法最舒服的核心海克斯就是：物法双修」。原片用的是「物法双修」。它和图鉴里已有的「物法皆修」是不是同一张卡，这一帧没有把官方全名锁死，这里保留原片用词。"
+      },
+      {
+        "heading": "同屏点名蛋白质奶昔和双刀流",
+        "text": "00:56 标题是「嗡嗡奶枪核心海克斯」，大字幕列出「物法双修、蛋白质奶昔、双刀流」。同屏三张卡里，左侧标题是「嗡嗡怪兽」，右侧标题是「蛋白质奶昔」；中间那张对上字幕里的「物法双修」，卡面全名仍按原片用词保留。双刀流出现在这行字幕里。狂热者、将他们放倒、火上浇油、台风等没有在这两帧逐张截全，不补成必拿清单。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:23 · 核心海克斯就是物法双修",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV1uCWC6KEre/?t=23"
+      },
+      {
+        "label": "00:56 · 物法双修、蛋白质奶昔、双刀流",
+        "time": 56,
+        "url": "https://www.bilibili.com/video/BV1uCWC6KEre/?t=56"
+      }
+    ],
+    "image": "assets/frames/bv1ucwc6kere-hexes.webp",
+    "fullImage": "assets/frames/bv1ucwc6kere-hexes.jpg"
+  },
+  {
+    "id": "bv1ucwc6kere-build",
+    "bvid": "BV1uCWC6KEre",
+    "hero": "赛娜",
+    "title": "电刀开门，花晓之剑接到饮血破败",
+    "summary": "花晓之剑浮窗把治疗和护盾强度转成攻击速度。字幕出装顺序是电刀、花晓之剑、守护者、饮血剑、破败、吸血鞋。封面六件是另一套后期演示。",
+    "category": "出装",
+    "tags": [
+      "赛娜",
+      "Senna",
+      "奶枪",
+      "电刀",
+      "花晓之剑",
+      "守护者",
+      "饮血剑",
+      "破败",
+      "吸血鞋",
+      "智慧末刃",
+      "纳什之牙",
+      "盾弓"
+    ],
+    "time": 25,
+    "timeLabel": "00:25–00:37",
+    "imageTime": 25,
+    "sections": [
+      {
+        "heading": "花晓之剑吃治疗和护盾强度",
+        "text": "00:25 浮窗标题是「花晓之剑」，副标题读到「治疗攻击速度」。大字幕是「花晓之剑吃双属性加成」。被动一行写每拥有治疗和护盾强度就会获得攻击速度。系数小字被字幕挡住一部分，这一帧读数不稳定，不写成已经复核的固定百分比。属性行能看清法术强度、生命值和治疗护盾强度，其余小字不补全。"
+      },
+      {
+        "heading": "字幕顺序和封面六件是两套",
+        "text": "约 00:35–00:37 的烧录字幕给出购买顺序：电刀 → 花晓之剑 → 守护者 → 饮血剑 → 破败 → 吸血鞋。导出静帧 00:34 的大字是「奶量越离谱」，顺序句在相邻字幕上。守护者、吸血鞋、电刀、破败按字幕用词保留，不另补官方全名。封面底部另放大六件图标，按画面辨认为电刀、智慧末刃、纳什之牙、饮血、破败、盾弓；图标没有逐件打开全名，和字幕顺序不是同一套，按后期演示分支保留。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:25 · 花晓之剑吃双属性加成",
+        "time": 25,
+        "url": "https://www.bilibili.com/video/BV1uCWC6KEre/?t=25"
+      },
+      {
+        "label": "00:34 · 奶量越离谱",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV1uCWC6KEre/?t=34"
+      },
+      {
+        "label": "00:35 · 字幕出装顺序",
+        "time": 35,
+        "url": "https://www.bilibili.com/video/BV1uCWC6KEre/?t=35"
+      }
+    ],
+    "image": "assets/frames/bv1ucwc6kere-build.webp",
+    "fullImage": "assets/frames/bv1ucwc6kere-build.jpg"
+  },
+  {
+    "id": "bv1mb1dzxedq-hurdle-loop",
+    "bvid": "BV1Mb1DzxEdq",
+    "hero": "茂凯",
+    "title": "跨栏流：高频 W 与无限大招的急速门槛",
+    "summary": "标题是「无限跨栏大树」。进阶版写成居家捆绑在线跨栏。00:74 大字是「350CD以上」，放大面板技能急速读到约 355。",
+    "category": "机制",
+    "tags": [
+      "茂凯",
+      "大树",
+      "Maokai",
+      "扭曲树精",
+      "跨栏大树",
+      "W",
+      "扭根缠绕",
+      "技能急速",
+      "无限大招",
+      "居家捆绑"
+    ],
+    "time": 0,
+    "timeLabel": "00:00–01:14",
+    "imageTime": 74,
+    "sections": [
+      {
+        "heading": "跨栏是玩法名，无限排卵是标题梗",
+        "text": "00:00 标题区是「无限跨栏大树」，下面写「低阶版：无限排卵」和「进阶版：居家捆绑在线跨栏」，口播是「能让对手居家办公」。无限排卵只出现在这个标题梗里，不当作机制名。跨栏指的是高频 W（扭根缠绕）把人按在原地。"
+      },
+      {
+        "heading": "350 以上是作者这局的无限大招口径",
+        "text": "00:74 大字幕是「350CD以上」。放大面板的技能急速读到约 355，R 图标旁显示 0.6。原片称技能急速到 200 多就已很高，350 以上基本能无限大招。这两档都是作者本局口径，原片把急速叫成 CD。未做当前版本实机验证。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:00 · 无限跨栏大树，居家捆绑在线跨栏",
+        "time": 0,
+        "url": "https://www.bilibili.com/video/BV1Mb1DzxEdq/?t=0"
+      },
+      {
+        "label": "00:74 · 350CD 以上",
+        "time": 74,
+        "url": "https://www.bilibili.com/video/BV1Mb1DzxEdq/?t=74"
+      }
+    ],
+    "image": "assets/frames/bv1mb1dzxedq-hurdle-loop.webp",
+    "fullImage": "assets/frames/bv1mb1dzxedq-hurdle-loop.jpg"
+  },
+  {
+    "id": "bv1mb1dzxedq-hexes",
+    "bvid": "BV1Mb1DzxEdq",
+    "hero": "茂凯",
+    "title": "大法师加纯粹主义者的术士，缩小引擎等 CD 向",
+    "summary": "00:41 字幕是「就是大法师和纯粹主义术士」，同屏卡面是大法师。缩小引擎等 CD 向海克斯按同屏备选保留。",
+    "category": "海克斯",
+    "tags": [
+      "茂凯",
+      "大树",
+      "Maokai",
+      "大法师",
+      "纯粹主义者的术士",
+      "纯粹主义术士",
+      "缩小引擎",
+      "技能急速",
+      "CD"
+    ],
+    "time": 41,
+    "timeLabel": "00:34–00:41",
+    "imageTime": 41,
+    "sections": [
+      {
+        "heading": "口播是大法师和纯粹主义术士",
+        "text": "00:41 大字幕是「就是大法师和纯粹主义术士」，画面下方的卡标题是「大法师」。原片口播停在「纯粹主义术士」。图鉴按国服译名记作「纯粹主义者的术士」，这一帧没有再把带「的」的全名单独截出。作者接着说互刷怎么刷才是最优解，最优顺序原片没有写成一张表。"
+      },
+      {
+        "heading": "缩小引擎和其他 CD 卡是同屏备选",
+        "text": "00:34 字幕是「CD又占大多数」。拆解所记同屏还有缩小引擎，以及银、金、彩里适配 CD 的卡。缩小引擎没有打在本导出帧的大字幕上，按 CD 向同屏备选保留。钢化你心、豪猪、心之钢一类同屏卡同样不写成必拿核心。银、金、彩的完整适配表没有逐张锁死。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:34 · CD 又占大多数",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV1Mb1DzxEdq/?t=34"
+      },
+      {
+        "label": "00:41 · 大法师和纯粹主义术士",
+        "time": 41,
+        "url": "https://www.bilibili.com/video/BV1Mb1DzxEdq/?t=41"
+      }
+    ],
+    "image": "assets/frames/bv1mb1dzxedq-hexes.webp",
+    "fullImage": "assets/frames/bv1mb1dzxedq-hexes.jpg"
+  },
+  {
+    "id": "bv1mb1dzxedq-build-skill",
+    "bvid": "BV1Mb1DzxEdq",
+    "hero": "茂凯",
+    "title": "火炬或大天使；加点只学一级 E",
+    "summary": "00:47 字幕是「核心在于只学一级E」。00:69 字幕是「火炬或者大天使」，同屏能读清纳什之牙和大天使之杖。",
+    "category": "出装",
+    "tags": [
+      "茂凯",
+      "大树",
+      "Maokai",
+      "火炬",
+      "大天使之杖",
+      "纳什之牙",
+      "加点",
+      "Q",
+      "W",
+      "E",
+      "技能急速"
+    ],
+    "time": 47,
+    "timeLabel": "00:47–01:10",
+    "imageTime": 69,
+    "sections": [
+      {
+        "heading": "E 停在一级，主点 Q",
+        "text": "00:47 大字幕是「核心在于只学一级E」。这一帧技能点上 Q 的点数明显多于 E，W 也有多点，E 停在一级。拆解另记前期加点主 Q 副 W，以及前期把 E 点满性价比不高、E 基础冷却更长。完整逐级顺序没有在这一帧逐字打出。"
+      },
+      {
+        "heading": "火炬或者大天使",
+        "text": "00:69 大字幕是「火炬或者大天使」。同屏装备卡能读清的有纳什之牙、大天使之杖，另外还摆着狂徒、帝国指令和一张火炬卡。火炬按原片用词保留，卡面全名这一帧不改写成另一件已经复核的官方全名。这些是同屏摆出的图标，原片没有规定固定购买顺序。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:47 · 核心在于只学一级 E",
+        "time": 47,
+        "url": "https://www.bilibili.com/video/BV1Mb1DzxEdq/?t=47"
+      },
+      {
+        "label": "00:69 · 火炬或者大天使",
+        "time": 69,
+        "url": "https://www.bilibili.com/video/BV1Mb1DzxEdq/?t=69"
+      }
+    ],
+    "image": "assets/frames/bv1mb1dzxedq-build-skill.webp",
+    "fullImage": "assets/frames/bv1mb1dzxedq-build-skill.jpg"
+  },
+  {
+    "id": "bv1rak4zwel7-home-ult",
+    "bvid": "BV1Rak4zWEL7",
+    "hero": "德莱文",
+    "title": "居家五杀：登峰造极境让冷血追命可以再放",
+    "summary": "00:18 拿下登峰造极境。浮窗写使用冷血追命击杀后可以再次施放。00:96 字幕是「达成成就居家五杀」。",
+    "category": "机制",
+    "tags": [
+      "德莱文",
+      "德子",
+      "荣耀行刑官",
+      "Draven",
+      "居家德莱文",
+      "登峰造极境",
+      "冷血追命",
+      "大招",
+      "居家五杀"
+    ],
+    "time": 18,
+    "timeLabel": "00:18–01:36",
+    "imageTime": 18,
+    "sections": [
+      {
+        "heading": "登峰造极境绑在冷血追命上",
+        "text": "00:18 大字幕是「拿下登峰造极境」，浮窗打开的就是这张卡。卡面写：使用【冷血追命】击杀敌方英雄后可以再次施放。后续再次施放有次数，额外伤害会比上一次更高。小字读到至多额外两次、每次约提高 25%，被大字幕挡住的部分不补全。同屏还有「你摸不到」，按备选保留。"
+      },
+      {
+        "heading": "结果是居家五杀",
+        "text": "00:96 大字幕是「达成成就居家五杀」，斧头从泉水方向打出来。拆解所记开头还有「对面永久丧失复活权利」「这把德莱文全部拿到了」。往返处决的操作落在单独的操作卡。原片另有胜率和大招面板口播，导出帧没有把 42% 或攻击力加成百分比打成可复核字幕，这两项不写进推荐，也不补成技能说明。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:18 · 拿下登峰造极境",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=18"
+      },
+      {
+        "label": "01:36 · 达成成就居家五杀",
+        "time": 96,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=96"
+      }
+    ],
+    "image": "assets/frames/bv1rak4zwel7-home-ult.webp",
+    "fullImage": "assets/frames/bv1rak4zwel7-home-ult.jpg"
+  },
+  {
+    "id": "bv1rak4zwel7-hexes",
+    "bvid": "BV1Rak4zWEL7",
+    "hero": "德莱文",
+    "title": "大腕、登峰造极境、旋转至胜，末段可接厄运",
+    "summary": "开局棱彩卡面是大腕：75% 攻击速度转化为暴击伤害。第三个海克斯是旋转至胜。厄运卡面强化冷血追命。神之一手仍待核。",
+    "category": "海克斯",
+    "tags": [
+      "德莱文",
+      "Draven",
+      "大腕",
+      "登峰造极境",
+      "旋转至胜",
+      "厄运",
+      "面包和黄油",
+      "冷血追命",
+      "神之一手"
+    ],
+    "time": 6,
+    "timeLabel": "00:06–01:08",
+    "imageTime": 6,
+    "sections": [
+      {
+        "heading": "开局棱彩是大腕",
+        "text": "00:06 大字幕是「开局棱彩小D一手」。中间卡标题是「大腕」，卡面写「你的75%攻击速度转化为暴击伤害」，并写有暴击伤害和额外攻击力。同屏左右是科学狂人、弹跳蜜蜂，是这一轮的备选。00:58 标注从攻速指向大腕，字幕是「通过大腕提供爆伤」。"
+      },
+      {
+        "heading": "第三个是旋转至胜",
+        "text": "00:33 中间卡是「旋转至胜」，大字幕是「第三个海克斯」。浮窗写旋转类技能获得技能急速并造成额外伤害，终极技能的额外伤害更高。卡面读到约 30 技能急速、30% 额外伤害，终极技能那档约 50%。左右的炼狱龙魂、狂热者是同屏备选。作者称 Q、E、R 都算旋转技能；这一帧卡面只写「旋转类技能」和「终极技能」，三个技能字母没有同时打出。"
+      },
+      {
+        "heading": "厄运强化冷血追命；神之一手未锁死",
+        "text": "00:48 同屏是星界躯体、关键暴击、面包和黄油，大字幕是「好在最后一个海克斯」，浮窗打开的是关键暴击（读到获得暴击几率）。面包和黄油在右侧，卡面写【旋转飞斧】获得技能急速。00:68 三张卡是力量、鞭挞、厄运，浮窗打开厄运：强化版【冷血追命】获得技能急速、额外伤害，以及治疗和护盾。读到约 20 技能急速、10% 额外伤害、10% 治疗和护盾。力量、鞭挞、星界躯体、关键暴击都是同屏备选。拆解提到同屏还有「神之一手」，这两帧的卡标题里没有打出这四个字，不写成独立核心。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:06 · 开局棱彩，大腕",
+        "time": 6,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=6"
+      },
+      {
+        "label": "00:33 · 第三个海克斯，旋转至胜",
+        "time": 33,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=33"
+      },
+      {
+        "label": "00:48 · 面包和黄油与关键暴击同屏",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=48"
+      },
+      {
+        "label": "00:58 · 通过大腕提供爆伤",
+        "time": 58,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=58"
+      },
+      {
+        "label": "01:08 · 厄运强化冷血追命",
+        "time": 68,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=68"
+      }
+    ],
+    "image": "assets/frames/bv1rak4zwel7-hexes.webp",
+    "fullImage": "assets/frames/bv1rak4zwel7-hexes.jpg"
+  },
+  {
+    "id": "bv1rak4zwel7-build",
+    "bvid": "BV1Rak4zWEL7",
+    "hero": "德莱文",
+    "title": "大招流装备：再次增幅大招冷却和伤害",
+    "summary": "00:72 字幕是「再次增幅大招CD和伤害」。商店点开一件 750 金小件。收集者、饮血、无尽等图标未逐件打开浮窗。",
+    "category": "出装",
+    "tags": [
+      "德莱文",
+      "Draven",
+      "大招",
+      "收集者",
+      "饮血剑",
+      "无尽之刃",
+      "穿甲",
+      "公理圆弧",
+      "出装"
+    ],
+    "time": 72,
+    "timeLabel": "01:12",
+    "imageTime": 72,
+    "sections": [
+      {
+        "heading": "这一帧在增幅大招",
+        "text": "00:72 大字幕是「再次增幅大招CD和伤害」。商店里点开一件标价 750 的绿色小件，浮窗下半被字幕挡住，官方全名这一帧没有锁死。"
+      },
+      {
+        "heading": "成装按画面辨认，不补购买顺序",
+        "text": "拆解所记大招流 HUD 能看到收集者、饮血、无尽、穿甲、公理圆弧一类图标。本批导出帧没有逐件打开这些成装的全名浮窗，不写成固定六件套，也不规定购买先后。原片称出装可以照抄，指的是跟着演示看，不是一份已核对的胜率出装。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:12 · 再次增幅大招 CD 和伤害",
+        "time": 72,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=72"
+      }
+    ],
+    "image": "assets/frames/bv1rak4zwel7-build.webp",
+    "fullImage": "assets/frames/bv1rak4zwel7-build.jpg"
+  },
+  {
+    "id": "bv1rak4zwel7-spawn-r",
+    "bvid": "BV1Rak4zWEL7",
+    "hero": "德莱文",
+    "title": "大招打中即返回，卡复活倒计时",
+    "summary": "拆解所记操作是大招打到人立刻返回，卡复活倒计时。00:89 字幕是「三个人永远失去复活权利」。",
+    "category": "操作",
+    "tags": [
+      "德莱文",
+      "Draven",
+      "冷血追命",
+      "大招",
+      "复活",
+      "居家五杀",
+      "泉水"
+    ],
+    "time": 89,
+    "timeLabel": "00:53–01:36",
+    "imageTime": 89,
+    "sections": [
+      {
+        "heading": "打中就返回，卡倒计时",
+        "text": "拆解所记约 00:53–01:00 的口播是「直接居家办公」：大招快打到人时出手，R 打到人立刻返回，卡在对方复活倒计时上。返回那句没有打在下面两张导出静帧的大字幕上，按原片口播保留。"
+      },
+      {
+        "heading": "导出帧上的结果",
+        "text": "00:89 大字幕是「三个人永远失去复活权利」，斧头打进泉水。00:96 大字幕是「达成成就居家五杀」。这是这一局的演示结果，不写成每局都能复现的斩杀线。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:53 · 居家办公与大招返回",
+        "time": 53,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=53"
+      },
+      {
+        "label": "01:29 · 三个人永远失去复活权利",
+        "time": 89,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=89"
+      },
+      {
+        "label": "01:36 · 达成成就居家五杀",
+        "time": 96,
+        "url": "https://www.bilibili.com/video/BV1Rak4zWEL7/?t=96"
+      }
+    ],
+    "image": "assets/frames/bv1rak4zwel7-spawn-r.webp",
+    "fullImage": "assets/frames/bv1rak4zwel7-spawn-r.jpg"
+  },
+  {
+    "id": "bv1c5k6zve4s-buzz-sustain",
+    "bvid": "BV1C5k6zVE4S",
+    "hero": "赵信",
+    "title": "嗡嗡转攻速，第三次攻击回血",
+    "summary": "嗡嗡怪兽卡面写每 1 攻击力转为 1.8% 攻击速度，普攻附带额外魔法伤害和攻击特效。字幕写赵信被动每 3 次攻击回复生命值。",
+    "category": "机制",
+    "tags": [
+      "赵信",
+      "德邦总管",
+      "Xin Zhao",
+      "嗡嗡赵信",
+      "嗡嗡怪兽",
+      "攻速",
+      "风斩电刺",
+      "被动",
+      "回血"
+    ],
+    "time": 24,
+    "timeLabel": "00:24–00:28",
+    "imageTime": 24,
+    "sections": [
+      {
+        "heading": "嗡嗡怪兽把攻击力转成攻速",
+        "text": "00:24 浮窗标题是「嗡嗡怪兽」。卡面写攻击力转化为攻击速度，括号里是每 1 攻击力转为 1.8% 攻击速度。下一行写普攻附带额外魔法伤害和攻击特效。大字幕是「嗡嗡怪兽：会把我们的攻击力直接转换成超高的攻速」。额外魔法伤害的具体公式小字不完全清晰，不补成固定数值。"
+      },
+      {
+        "heading": "第三次攻击回血",
+        "text": "00:28 大字幕是「赵信被动每3次攻击 都会回复生命值」。浮窗提到每第三次攻击或风斩电刺命中敌人时回复生命值。回血公式的小字被字幕挡住一部分，不补成固定百分比。作者把这套高频普攻续航说成死不掉；这是原片说法，未做当前版本实机验证。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:24 · 嗡嗡怪兽，每 1 攻击力 1.8% 攻速",
+        "time": 24,
+        "url": "https://www.bilibili.com/video/BV1C5k6zVE4S/?t=24"
+      },
+      {
+        "label": "00:28 · 被动每 3 次攻击回复生命值",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1C5k6zVE4S/?t=28"
+      }
+    ],
+    "image": "assets/frames/bv1c5k6zve4s-buzz-sustain.webp",
+    "fullImage": "assets/frames/bv1c5k6zve4s-buzz-sustain.jpg"
+  },
+  {
+    "id": "bv1c5k6zve4s-hexes",
+    "bvid": "BV1C5k6zVE4S",
+    "hero": "赵信",
+    "title": "核心与备选：韧性向，以及原片点名的攻速卡",
+    "summary": "00:84 开始讲完美海克斯推荐，这一帧没有打出六张卡名。00:99 字幕是「只要韧性够高」。",
+    "category": "海克斯",
+    "tags": [
+      "赵信",
+      "Xin Zhao",
+      "嗡嗡怪兽",
+      "韧性",
+      "攻速",
+      "无穷饥渴",
+      "海克斯"
+    ],
+    "time": 84,
+    "timeLabel": "01:24–01:39",
+    "imageTime": 99,
+    "sections": [
+      {
+        "heading": "推荐从这一句开始，卡名没有截全",
+        "text": "00:84 大字幕是「然后说一下完美海克斯推荐：」。这一帧没有把六张海克斯的官方全名打出来。拆解所记原片点过加攻速的卡，也点过无穷饥渴作为合适选择。这些名字没有在本导出帧的大字幕上逐字出现，不写成已经截全的必拿六件套。"
+      },
+      {
+        "heading": "韧性向是这一帧能锁住的句子",
+        "text": "00:99 大字幕是「只要韧性够高」。加攻速或加韧性，按原片的搭配方向保留。完整备选清单的官方译名没有逐张锁定。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:24 · 完美海克斯推荐",
+        "time": 84,
+        "url": "https://www.bilibili.com/video/BV1C5k6zVE4S/?t=84"
+      },
+      {
+        "label": "01:39 · 只要韧性够高",
+        "time": 99,
+        "url": "https://www.bilibili.com/video/BV1C5k6zVE4S/?t=99"
+      }
+    ],
+    "image": "assets/frames/bv1c5k6zve4s-hexes.webp",
+    "fullImage": "assets/frames/bv1c5k6zve4s-hexes.jpg"
+  },
+  {
+    "id": "bv1c5k6zve4s-build-tips",
+    "bvid": "BV1C5k6zVE4S",
+    "hero": "赵信",
+    "title": "后期续航；这一帧的字幕是无限 Q",
+    "summary": "00:54 字幕说普攻打兵线、打人伤害都不高。00:76 字幕是「可以直接无限Q 无限举高高」。少 E 和帽子按原片口播保留。",
+    "category": "出装",
+    "tags": [
+      "赵信",
+      "Xin Zhao",
+      "嗡嗡怪兽",
+      "Q",
+      "E",
+      "三项打击",
+      "帽子",
+      "攻速",
+      "法强"
+    ],
+    "time": 76,
+    "timeLabel": "00:54–01:16",
+    "imageTime": 76,
+    "sections": [
+      {
+        "heading": "普攻清线，伤害重心在别的地方",
+        "text": "00:54 大字幕是「导致我们普攻打兵线，打人伤害都不高」。这是作者对这套攻速转法的说明：普攻频率高，单次对英雄的伤害在这一句里被说成不高。"
+      },
+      {
+        "heading": "无限 Q；少 E 和帽子是口播",
+        "text": "00:76 大字幕是「可以直接无限Q 无限举高高」。赵信 Q 是三项打击。拆解所记约 00:77 还有「尽量少 E」，以及后期做法强、帽子站撸。少 E、帽子和科技枪没有打在这两帧的大字幕上，装备不补成六件套；少 E 只保留为原片口播要点。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:54 · 普攻打兵线，打人伤害都不高",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1C5k6zVE4S/?t=54"
+      },
+      {
+        "label": "01:16 · 可以直接无限 Q",
+        "time": 76,
+        "url": "https://www.bilibili.com/video/BV1C5k6zVE4S/?t=76"
+      }
+    ],
+    "image": "assets/frames/bv1c5k6zve4s-build-tips.webp",
+    "fullImage": "assets/frames/bv1c5k6zve4s-build-tips.jpg"
+  },
+  {
+    "id": "bv1ifymz9ekk-infinite-e",
+    "bvid": "BV1iFymz9EKK",
+    "hero": "蛮王",
+    "title": "无限 E 成型：一级 E 和满级 Q 冷却一样",
+    "summary": "00:22 字幕是「蛮王一级 E 和 满级Q的 CD 是一样的」。浮窗打开的是嗜血杀戮和旋风斩。加点按满级 Q、一级 E。",
+    "category": "机制",
+    "tags": [
+      "蛮王",
+      "蛮子",
+      "泰达米尔",
+      "Tryndamere",
+      "无限E蛮王",
+      "Q",
+      "嗜血杀戮",
+      "E",
+      "旋风斩",
+      "冷却",
+      "加点"
+    ],
+    "time": 22,
+    "timeLabel": "00:12–00:22",
+    "imageTime": 22,
+    "sections": [
+      {
+        "heading": "新版本之后先看成型前",
+        "text": "00:12 大字幕是「新版本更新之后」。拆解所记开头还有「无限 E」「还不掉血」，以及「无限 E 蛮王成型前」。本导出帧的大字停在版本更新这句。无限 E 是原片对这条路线的叫法。"
+      },
+      {
+        "heading": "一级 E 对齐满级 Q 的冷却",
+        "text": "00:22 大字幕是「蛮王一级 E 和 满级Q的 CD 是一样的！」。浮窗分别打开 Q「嗜血杀戮」和 E「旋风斩」。作者据此说加点非常关键：满级 Q、一级 E。技能说明里的伤害公式有一部分被字幕挡住，不把那些数字抄成固定面板。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:12 · 新版本更新之后",
+        "time": 12,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=12"
+      },
+      {
+        "label": "00:22 · 一级 E 和满级 Q 的 CD 一样",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=22"
+      }
+    ],
+    "image": "assets/frames/bv1ifymz9ekk-infinite-e.webp",
+    "fullImage": "assets/frames/bv1ifymz9ekk-infinite-e.jpg"
+  },
+  {
+    "id": "bv1ifymz9ekk-four-routes-hex",
+    "bvid": "BV1iFymz9EKK",
+    "hero": "蛮王",
+    "title": "四路线海克斯：大法师、低音共鸣，以及选不到 CD 的分支",
+    "summary": "00:54 标题是「大法师蛮王-核心海克斯」，同屏有大法师、纯粹主义者、低音共鸣和尤里卡。00:39 另起「如果选不到CD海克斯」。",
+    "category": "海克斯",
+    "tags": [
+      "蛮王",
+      "Tryndamere",
+      "无限E蛮王",
+      "大法师",
+      "纯粹主义者",
+      "低音共鸣",
+      "鼓声暴起",
+      "尤里卡",
+      "虚幻武器",
+      "回响",
+      "秘术冲拳"
+    ],
+    "time": 54,
+    "timeLabel": "00:39–01:30",
+    "imageTime": 54,
+    "sections": [
+      {
+        "heading": "大法师蛮王这组核心",
+        "text": "00:54 标题是「大法师蛮王-核心海克斯：」。四张卡从左到右读到：大法师；纯粹主义者（后缀小字不够清晰，不把「术士 / 术师」写成已经对上的全名）；第三张读到「低音共鸣」，旁边有「鼓声暴起」字样；第四张是尤里卡。图鉴里已有「低音轰鸣」「鼓声暴起·低音轰鸣」。原片这一帧的用词按「低音共鸣」保留，不改写成那两条已有词条。"
+      },
+      {
+        "heading": "另外能对上的分支",
+        "text": "00:39 大字幕是「如果选不到CD海克斯！」，这是拿不到冷却海克斯时的另一支，具体替卡没有打在这一帧上。00:69 字幕是「虚幻武器可以直接触发闪光」。00:85 字幕是「完美适配：回响释放W」。00:90 两张卡读到秘术冲拳和虚幻武器。原片标题是四条路线。上面这些是导出帧能对上的分支，第四条的官方全名没有在这些帧上锁死。闪光标记返还约 65% 冷却是拆解所记的原片口径，本帧大字只写到触发闪光，65% 不写成已复核数值。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:39 · 如果选不到 CD 海克斯",
+        "time": 39,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=39"
+      },
+      {
+        "label": "00:54 · 大法师蛮王核心海克斯",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=54"
+      },
+      {
+        "label": "01:09 · 虚幻武器可以直接触发闪光",
+        "time": 69,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=69"
+      },
+      {
+        "label": "01:25 · 回响释放 W",
+        "time": 85,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=85"
+      },
+      {
+        "label": "01:30 · 秘术冲拳与虚幻武器",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=90"
+      }
+    ],
+    "image": "assets/frames/bv1ifymz9ekk-four-routes-hex.webp",
+    "fullImage": "assets/frames/bv1ifymz9ekk-four-routes-hex.jpg"
+  },
+  {
+    "id": "bv1ifymz9ekk-four-routes-build",
+    "bvid": "BV1iFymz9EKK",
+    "hero": "蛮王",
+    "title": "四路线出装：常规套、尤里卡套，以及另一套直接来",
+    "summary": "00:54 把出装分成「常规套」和「尤里卡套」，字幕是「出装直接按来这2套」。00:90 另有一句「出装直接来这套」。图标没有逐件打出全名。",
+    "category": "出装",
+    "tags": [
+      "蛮王",
+      "Tryndamere",
+      "无限E蛮王",
+      "常规套",
+      "尤里卡",
+      "虚幻武器",
+      "秘术冲拳",
+      "无尽之刃",
+      "迅刃",
+      "纳什之牙",
+      "巫妖之祸",
+      "灭世者的死亡之帽"
+    ],
+    "time": 54,
+    "timeLabel": "00:54–01:30",
+    "imageTime": 90,
+    "sections": [
+      {
+        "heading": "两套按原片标注的名字",
+        "text": "00:54 海克斯下面分成「常规套」和「尤里卡套」两组图标，大字幕是「出装直接按来这2套」。图标没有逐件打出全名。拆解另记暴击向演示里出现无尽、迅刃，AP 向出现纳什、巫妖、帽子。这些名字没有印在本组图标上，只作原片演示分支，不写成必买顺序。"
+      },
+      {
+        "heading": "另一套跟着秘术冲拳和虚幻武器",
+        "text": "00:90 大字幕是「出装直接来这套」，旁边两张卡是秘术冲拳和虚幻武器。下方装备图标同样没有逐件打开全名。原片还说稍微搭配一点 CD 装备，以及命中 2 个目标的口径；具体装备全名和那个数值没有在本帧锁死。四条路线的出装因此按作者演示的分支记，缺名字的不硬凑成六件套。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:54 · 常规套、尤里卡套，出装直接按来这 2 套",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=54"
+      },
+      {
+        "label": "01:30 · 出装直接来这套",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1iFymz9EKK/?t=90"
+      }
+    ],
+    "image": "assets/frames/bv1ifymz9ekk-four-routes-build.webp",
+    "fullImage": "assets/frames/bv1ifymz9ekk-four-routes-build.jpg"
   }
 ];
