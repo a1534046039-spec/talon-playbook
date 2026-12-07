@@ -16972,5 +16972,284 @@ window.IDEAS = [
     ],
     "image": "assets/frames/bv1wckrzvezg-ap-aside.webp",
     "fullImage": "assets/frames/bv1wckrzvezg-ap-aside.jpg"
+  },
+  {
+    "id": "bv17qcpzke9t-e-refresh",
+    "bvid": "BV17QCPzKE9t",
+    "hero": "青钢影",
+    "title": "E 按出去就进冷却，压到 3.6 秒就能互刷",
+    "summary": "00:23 字幕是「不管你勾没勾到墙」，00:25 是「都会立马进入CD」。有大法师后用其他技能刷新 E。字幕写 12×0.3=3.6，二者都到 3.6 秒以下就可以无限互刷。",
+    "category": "机制",
+    "tags": [
+      "青钢影",
+      "卡蜜尔",
+      "Camille",
+      "青钢",
+      "青刚影",
+      "E",
+      "钩索",
+      "扫堂腿",
+      "大法师",
+      "互刷",
+      "技能急速",
+      "冷却"
+    ],
+    "time": 23,
+    "timeLabel": "00:23–00:36",
+    "imageTime": 34,
+    "sections": [
+      {
+        "heading": "E 按出就进冷却",
+        "text": "00:23 烧录字幕是「不管你勾没勾到墙」，技能栏点亮的是 E。00:25 字幕是「都会立马进入CD」。E 为钩索：只要按出去就会进入冷却，不必勾到墙。作者口播「扫堂腿」。这个叫法更接近 Q「精准礼仪」，原片没有打出 Q 的官方名，名称对应未证实。"
+      },
+      {
+        "heading": "有大法师就能刷新 E",
+        "text": "00:28 字幕是「刷新E的冷却」。作者说有大法师的情况下，可以用其他技能刷新 E 的冷却。"
+      },
+      {
+        "heading": "3.6 秒是互刷门槛",
+        "text": "00:34 字幕写「12x0.3=3.6」和「都到3.6秒以下」。00:35 两个技能图标来回切换，字幕是「就可以实现无限互刷」。图标一侧对应已由字幕证实的 E 钩索，另一侧原片没有打出官方名，互刷双方不补成官方全名配对。00:36 字幕是「实测是190左右的CD」，画面是 190 和沙漏。原片把 190 称作 CD，整理时按技能急速阈值理解，需按当前版本再复核。算式里的 12 是否就是某一技能的基础冷却，原片只写出算式，没有逐字解释。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:23 · 不管你勾没勾到墙",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=23"
+      },
+      {
+        "label": "00:25 · 都会立马进入 CD",
+        "time": 25,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=25"
+      },
+      {
+        "label": "00:28 · 刷新 E 的冷却",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=28"
+      },
+      {
+        "label": "00:34 · 12×0.3=3.6，都到 3.6 秒以下",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=34"
+      },
+      {
+        "label": "00:35 · 就可以实现无限互刷",
+        "time": 35,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=35"
+      },
+      {
+        "label": "00:36 · 实测是 190 左右的 CD",
+        "time": 36,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=36"
+      }
+    ],
+    "image": "assets/frames/bv17qcpzke9t-e-refresh.webp",
+    "fullImage": "assets/frames/bv17qcpzke9t-e-refresh.jpg"
+  },
+  {
+    "id": "bv17qcpzke9t-hexes",
+    "bvid": "BV17QCPzKE9t",
+    "hero": "青钢影",
+    "title": "核心是大法师和缩小引擎，后面拿回归基本功和泰坦",
+    "summary": "00:20 字幕是「大法师加缩小引擎」。第三个演示拿回归基本功，最后一个拿泰坦的坚决。同屏其余卡是备选。",
+    "category": "海克斯",
+    "tags": [
+      "青钢影",
+      "卡蜜尔",
+      "Camille",
+      "青钢",
+      "青刚影",
+      "大法师",
+      "缩小引擎",
+      "回归基本功",
+      "泰坦的坚决",
+      "利刃华尔兹",
+      "珠光护手",
+      "软弹啪叽抓",
+      "巨像的勇气"
+    ],
+    "time": 20,
+    "timeLabel": "00:20–00:56",
+    "imageTime": 20,
+    "sections": [
+      {
+        "heading": "前两张是大法师和缩小引擎",
+        "text": "00:20 同屏两张卡的标题是「大法师」和「缩小引擎」，大字幕是「大法师加缩小引擎」。后面用其他技能刷新 E，用的就是大法师。"
+      },
+      {
+        "heading": "第三个演示拿回归基本功",
+        "text": "00:39 字幕是「我们拿下回归基本功」，同屏还看得到利刃华尔兹。珠光护手是这一轮的另一张备选，按同屏备选保留，未当作已证实的必拿核心。00:40 浮窗写「你的终极技能已被封印。获得35%技能伤害、治疗效果、护盾和70技能急速。」大字幕是「提供35%技能伤害」。作者称这张完美适配封大。画面上的伤害数字是这一局的演示。"
+      },
+      {
+        "heading": "最后一个演示拿泰坦的坚决",
+        "text": "00:52 同屏三张是软弹啪叽抓、巨像的勇气、泰坦的坚决，字幕是「最后一个海克斯还拿下」，浮窗打开的是泰坦的坚决。软弹啪叽抓和巨像的勇气按同屏备选保留。00:56 字幕是「攻击力双抗还会无限上升」，标注分别指向攻击力、魔抗、护甲。浮窗下半被烧录字幕挡住，层数和每层数值未补全。攻击力、魔抗、护甲还会无限上升，是作者这一帧的说法，未做当前版本实机验证。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:20 · 大法师加缩小引擎",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=20"
+      },
+      {
+        "label": "00:39 · 我们拿下回归基本功",
+        "time": 39,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=39"
+      },
+      {
+        "label": "00:40 · 提供 35% 技能伤害",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=40"
+      },
+      {
+        "label": "00:52 · 最后一个海克斯还拿下泰坦的坚决",
+        "time": 52,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=52"
+      },
+      {
+        "label": "00:56 · 攻击力双抗还会无限上升",
+        "time": 56,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=56"
+      }
+    ],
+    "image": "assets/frames/bv17qcpzke9t-hexes.webp",
+    "fullImage": "assets/frames/bv17qcpzke9t-hexes.jpg"
+  },
+  {
+    "id": "bv17qcpzke9t-archmage-build",
+    "bvid": "BV17QCPzKE9t",
+    "hero": "青钢影",
+    "title": "经典大法师套：死舞出门，振奋加饭盒",
+    "summary": "作者称这是经典大法师套装。死舞出门；狂妄、无穷饥渴把攻击力转成技能急速；振奋加「饭盒」。「饭盒」只保留原片用词。",
+    "category": "出装",
+    "tags": [
+      "青钢影",
+      "卡蜜尔",
+      "Camille",
+      "青钢",
+      "青刚影",
+      "大法师",
+      "死舞",
+      "狂妄",
+      "无穷饥渴",
+      "振奋",
+      "饭盒",
+      "技能急速",
+      "蓝量"
+    ],
+    "time": 60,
+    "timeLabel": "01:00–01:06",
+    "imageTime": 64,
+    "sections": [
+      {
+        "heading": "死舞出门，狂妄和无穷饥渴按原片用词",
+        "text": "作者称出装是经典的大法师套装。01:00 字幕是「死舞出门装」。狂妄、无穷饥渴按原片用词收录，官方全名若版本更名需再对。01:03 标注从「攻击力」指向装备图标，再到「技能急速」，字幕是「饥渴转化为CD」。攻击力经无穷饥渴转成技能急速，是作者这一段的口径。"
+      },
+      {
+        "heading": "振奋加饭盒",
+        "text": "01:01 字幕是「振奋加饭盒」。01:04 晶体图标指向蓝色水滴，字幕是「饭盒提供无限蓝量」。「饭盒」保留原片用词。结合图标和「无限蓝量」，可以判断为女神之泪、大天使之杖、炽天使之拥这一线，官方全名待核。"
+      },
+      {
+        "heading": "死舞和振奋提供基础冷却",
+        "text": "01:06 字幕是「死舞振奋提供基础CD的同时」，箭头指向「技能急速」。死舞与振奋在提供基础冷却的同时转成技能急速。购买顺序只记原片演示顺序。这套出装口径未做当前版本实机验证。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:00 · 死舞出门装",
+        "time": 60,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=60"
+      },
+      {
+        "label": "01:01 · 振奋加饭盒",
+        "time": 61,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=61"
+      },
+      {
+        "label": "01:03 · 饥渴转化为 CD",
+        "time": 63,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=63"
+      },
+      {
+        "label": "01:04 · 饭盒提供无限蓝量",
+        "time": 64,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=64"
+      },
+      {
+        "label": "01:06 · 死舞振奋提供基础 CD",
+        "time": 66,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=66"
+      }
+    ],
+    "image": "assets/frames/bv17qcpzke9t-archmage-build.webp",
+    "fullImage": "assets/frames/bv17qcpzke9t-archmage-build.jpg"
+  },
+  {
+    "id": "bv17qcpzke9t-ew-nowall",
+    "bvid": "BV17QCPzKE9t",
+    "hero": "青钢影",
+    "title": "EW 进场，对着没有墙的地方放 E",
+    "summary": "01:13 字幕是「EW进场」，01:14 是「对着没有墙体的地方」。空放 E 也会进冷却。W 战术横扫卡面有外沿减速和回复。演示伤害不作为斩杀线。",
+    "category": "操作",
+    "tags": [
+      "青钢影",
+      "卡蜜尔",
+      "Camille",
+      "青钢",
+      "青刚影",
+      "E",
+      "W",
+      "战术横扫",
+      "EW",
+      "钩索",
+      "扫堂腿",
+      "幻影腿法"
+    ],
+    "time": 73,
+    "timeLabel": "00:44–01:22",
+    "imageTime": 74,
+    "sections": [
+      {
+        "heading": "EW 进场，空放也进冷却",
+        "text": "01:13 字幕是「EW进场」。01:14 字幕是「对着没有墙体的地方」。E 只要按出去就会进入冷却，所以可以对着没有墙体的地方放，不必先勾到墙。"
+      },
+      {
+        "heading": "W 战术横扫的卡面",
+        "text": "00:44 浮窗标题是「战术横扫」，右上角基础冷却 12 秒，大字幕是「属于百分比的物理伤害」。卡面写外沿减速 80%，并造成额外最大生命值物理伤害。00:46 大字幕是「并且还会回复100%」，卡面写对敌方英雄回复 100% 实际额外伤害值生命值。浮窗里的当场伤害是这一局结算。卡面其余公式有一部分被字幕挡住，未补全。"
+      },
+      {
+        "heading": "手速和幻影腿法是这一段的演示",
+        "text": "这一段作者的说法是手速越快，伤害越高、回血越多，打完还可以清空蓝量。01:22 字幕是「给对面展示一波幻影腿法」。演示里的伤害和结束画面不作为普遍斩杀线。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:44 · W 战术横扫，属于百分比的物理伤害",
+        "time": 44,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=44"
+      },
+      {
+        "label": "00:46 · 并且还会回复 100%",
+        "time": 46,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=46"
+      },
+      {
+        "label": "01:13 · EW 进场",
+        "time": 73,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=73"
+      },
+      {
+        "label": "01:14 · 对着没有墙体的地方",
+        "time": 74,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=74"
+      },
+      {
+        "label": "01:22 · 给对面展示一波幻影腿法",
+        "time": 82,
+        "url": "https://www.bilibili.com/video/BV17QCPzKE9t/?t=82"
+      }
+    ],
+    "image": "assets/frames/bv17qcpzke9t-ew-nowall.webp",
+    "fullImage": "assets/frames/bv17qcpzke9t-ew-nowall.jpg"
   }
 ];
