@@ -17839,7 +17839,7 @@ window.IDEAS = [
     "id": "bv1c5k6zve4s-build-tips",
     "bvid": "BV1C5k6zVE4S",
     "hero": "赵信",
-    "title": "后期续航；这一帧的字幕是无限 Q",
+    "title": "后期续航，少 E，可以直接无限 Q",
     "summary": "00:54 字幕说普攻打兵线、打人伤害都不高。00:76 字幕是「可以直接无限Q 无限举高高」。少 E 和帽子按原片口播保留。",
     "category": "出装",
     "tags": [
