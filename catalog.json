@@ -2289,5 +2289,40 @@
     "publishedDisplay": "2026-11-26 11:43:50 北京时间",
     "dateEvidence": "B站 view 接口 pubdate=2026-11-26 11:43:50 Asia/Shanghai；ctime=11:40:37",
     "dateVerifiedOn": "2026-12-07"
+  },
+  {
+    "bvid": "BV1g9CazBEZ6",
+    "title": "海斗4.0比大法师寒冰更折磨的玩法来了",
+    "published": "2026-12-09T09:34:15+08:00",
+    "duration": 101,
+    "thumbnail": "assets/thumbs/BV1g9CazBEZ6.jpg",
+    "thumbnailSource": "http://i0.hdslb.com/bfs/archive/b57d84975dc074e54d361dc35be5dd63fa10b01f.jpg",
+    "status": "已整理",
+    "hero": "综合",
+    "aliases": [
+      "综合",
+      "梅尔",
+      "Mel",
+      "烈娜塔",
+      "Renata",
+      "戈拉斯克",
+      "男枪",
+      "格雷福斯",
+      "Graves",
+      "萨勒芬妮",
+      "Seraphine",
+      "大法师",
+      "无限RW"
+    ],
+    "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "无敌北勺",
+    "versionNote": "按 2026-12-09 原片烧录字幕与画面整理。B 站标题里的寒冰、画面里的无限大死歌都是对照，不是本片主英雄。成型演示是梅尔和烈娜塔；后段点名无限发烟流男枪、无限传菜流萨勒芬妮，归入综合。字幕「纯粹主义者术士」与卡面「纯粹主义者 - 术师」分开保留；字幕「无限循环」与卡面「无限循环往复」分开保留。两件蓝量装没有点名。五张装备卡是同屏备选，不写成购买顺序，价格小字不入库。450+、300+ 技能急速和返还 10 秒按字幕。未编造胜率或小红书来源。无软字幕。未做当前版本实机验证。",
+    "ideaCount": 4,
+    "addedOn": "2026-12-09",
+    "publishedDisplay": "2026-12-09 09:34:15 北京时间",
+    "dateEvidence": "B站 view 接口 pubdate=2026-12-09 09:34:15 Asia/Shanghai；ctime=09:33:49",
+    "dateVerifiedOn": "2026-12-09"
   }
 ]
