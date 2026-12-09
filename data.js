@@ -18040,5 +18040,251 @@ window.IDEAS = [
     ],
     "image": "assets/frames/bv1ifymz9ekk-four-routes-build.webp",
     "fullImage": "assets/frames/bv1ifymz9ekk-four-routes-build.jpg"
+  },
+  {
+    "id": "bv1g9cazbez6-rw-conditions",
+    "bvid": "BV1g9CazBEZ6",
+    "hero": "综合",
+    "title": "大法师无限 RW：拿到大法师，且 W 基础冷却够长",
+    "summary": "寒冰和无限大死歌是对照。成型条件是拿到大法师，并且 W 基础 CD 够长。梅尔灵魂虹吸、烈娜塔及时救难的冷却行从 30 秒和 28 秒起。后段把无限发烟流男枪、无限传菜流萨勒芬妮也算进同一套大法师 WR。",
+    "category": "机制",
+    "tags": [
+      "综合",
+      "梅尔",
+      "Mel",
+      "烈娜塔",
+      "Renata",
+      "男枪",
+      "Graves",
+      "萨勒芬妮",
+      "Seraphine",
+      "大法师",
+      "灵魂虹吸",
+      "及时救难",
+      "无限RW",
+      "W"
+    ],
+    "time": 32,
+    "timeLabel": "00:32–01:36",
+    "imageTime": 39,
+    "sections": [
+      {
+        "heading": "寒冰和死歌是对照",
+        "text": "00:00 起画面大标题是「海斗4.0比寒冰还折磨的大法师玩法 无限RW互刷」，下一行是「纯折磨 比无限大死歌更折磨的死法 居然还有两种」。高亮字幕先写「比大法师寒冰」。00:23–00:25 字幕是「大法师无限大招的死歌」「已经是过去式了」。B 站标题是《海斗4.0比大法师寒冰更折磨的玩法来了》。寒冰和死歌都是拿来比较的对象，不是这条的主英雄。"
+      },
+      {
+        "heading": "两个成型条件",
+        "text": "00:21 起章节是「成型原理&条件」。00:32 字幕是「1、拿到大法师」。00:34 字幕是「2、W CD够长」。00:35–00:37 字幕是「梅尔和烈娜塔的W都完美符合要求」。00:38 字幕是「基础CD够长」。"
+      },
+      {
+        "heading": "30 秒和 28 秒，以及一级 W",
+        "text": "00:39 两张技能说明并排。左边「灵魂虹吸」，冷却行是 30/28.5/27/25.5/24。右边「及时救难」，冷却行是 28/27/26/25/24。同帧字幕是「分别有30秒和28秒」，对上两行冷却的第一段。00:45 起章节换成「具体细节」。00:50–00:55 字幕是「首先只能学1级W」「一级W接近30S的CD」「经过大法师能返还10S的大招CD」。一级 W 和这 10 秒按字幕保留，原片没有把换算过程写成公式。"
+      },
+      {
+        "heading": "男枪和萨勒芬妮也走这套 WR",
+        "text": "00:90 章节换成「适配性」，字幕是「适配的英雄也不少」。00:92「无限发烟流男枪」。00:93–00:94「无限传菜流萨勒芬妮」。00:95–00:96「都可以通过大法师WR来实现」。发烟、传菜按原片用词保留，这两条没有再展开技能说明。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:00 · 比寒冰还折磨的大法师玩法，无限 RW 互刷",
+        "time": 0,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=0"
+      },
+      {
+        "label": "00:32 · 1、拿到大法师",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=32"
+      },
+      {
+        "label": "00:35 · 梅尔和烈娜塔的 W 都完美符合要求",
+        "time": 35,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=35"
+      },
+      {
+        "label": "00:39 · 分别有 30 秒和 28 秒",
+        "time": 39,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=39"
+      },
+      {
+        "label": "00:50 · 首先只能学 1 级 W",
+        "time": 50,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=50"
+      },
+      {
+        "label": "00:53 · 大法师返还 10 秒大招 CD",
+        "time": 53,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=53"
+      },
+      {
+        "label": "01:32 · 无限发烟流男枪",
+        "time": 92,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=92"
+      },
+      {
+        "label": "01:35 · 都可以通过大法师 WR 来实现",
+        "time": 95,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=95"
+      }
+    ],
+    "image": "assets/frames/bv1g9cazbez6-rw-conditions.webp",
+    "fullImage": "assets/frames/bv1g9cazbez6-rw-conditions.jpg"
+  },
+  {
+    "id": "bv1g9cazbez6-alt-w",
+    "bvid": "BV1g9CazBEZ6",
+    "hero": "综合",
+    "title": "烈娜塔先瞄准 R，再用 Alt+W 放 W",
+    "summary": "烈娜塔 R 需要瞄准方向，W 又要选定目标。设置页「自我施法」里技能 2 是 Alt W。烈娜塔 WR 互刷要 450+ 技能急速，梅尔要 300+。",
+    "category": "操作",
+    "tags": [
+      "综合",
+      "梅尔",
+      "烈娜塔",
+      "Renata",
+      "Alt+W",
+      "自我施法",
+      "技能急速",
+      "450",
+      "300",
+      "大法师",
+      "W",
+      "R"
+    ],
+    "time": 57,
+    "timeLabel": "00:56–01:14",
+    "imageTime": 62,
+    "sections": [
+      {
+        "heading": "不卡手靠 Alt+W",
+        "text": "00:46–00:47 字幕把这段细节归到「皇帝电竞的小蛇仙老师」。00:56 字幕是「其次考验手速」。00:57–00:58「烈娜塔R需要瞄准方向」。00:59–01:00「W又需要选定目标」。00:61「如果想要不卡手」。01:02 设置页标题是「自我施法」，技能 2 一行被红线标出，右侧写着 Alt W。01:02–01:03 字幕是「Alt+W的快捷释放才最丝滑」。"
+      },
+      {
+        "heading": "急速按英雄分开",
+        "text": "01:04–01:05 字幕是「最后CD得够」。01:06「烈娜塔WR互刷」。01:07–01:08「需要450+的技能急速」。01:09–01:11「梅尔则需要300+的技能急速」。这两档是字幕给出的门槛，同屏没有再放大一张成型急速面板。01:12 字幕是「这一套下来」。01:13 字幕是「接下来体验感将会达到巅峰」，按作者体感保留，不当成已复核的强度结论。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:46 · 皇帝电竞的小蛇仙老师",
+        "time": 46,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=46"
+      },
+      {
+        "label": "00:57 · 烈娜塔 R 需要瞄准方向",
+        "time": 57,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=57"
+      },
+      {
+        "label": "01:02 · Alt+W 的快捷释放",
+        "time": 62,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=62"
+      },
+      {
+        "label": "01:07 · 烈娜塔需要 450+ 技能急速",
+        "time": 67,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=67"
+      },
+      {
+        "label": "01:09 · 梅尔则需要 300+ 技能急速",
+        "time": 69,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=69"
+      }
+    ],
+    "image": "assets/frames/bv1g9cazbez6-alt-w.webp",
+    "fullImage": "assets/frames/bv1g9cazbez6-alt-w.jpg"
+  },
+  {
+    "id": "bv1g9cazbez6-cd-hexes",
+    "bvid": "BV1g9CazBEZ6",
+    "hero": "综合",
+    "title": "比较吃 CD 海克斯：字幕写术士，卡面写术师",
+    "summary": "字幕是「依旧比较吃纯粹主义者术士和其他CD海克斯」，举例「无限循环、尤里卡」。浮窗三张卡是「纯粹主义者 - 术师」「无限循环往复」「尤里卡」。",
+    "category": "海克斯",
+    "tags": [
+      "综合",
+      "梅尔",
+      "烈娜塔",
+      "大法师",
+      "纯粹主义者术士",
+      "纯粹主义者 - 术师",
+      "无限循环",
+      "无限循环往复",
+      "尤里卡",
+      "CD",
+      "技能急速"
+    ],
+    "time": 79,
+    "timeLabel": "01:19–01:23",
+    "imageTime": 83,
+    "sections": [
+      {
+        "heading": "字幕和卡面各留各的名字",
+        "text": "01:19 章节是「装备&海克斯」。01:19–01:22 字幕是「依旧比较吃纯粹主义者术士和其他CD海克斯」：没有「的」，没有连字符，写的是术士。01:23 字幕举例「比如无限循环、尤里卡」，这里的无限循环没有「往复」。同一帧三张浮窗：上面「纯粹主义者 - 术师」，下面「无限循环往复」和「尤里卡」。术士 / 术师、无限循环 / 无限循环往复按字幕和卡面分开保留，不并成一个名字。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:19 · 依旧比较吃纯粹主义者术士和其他 CD 海克斯",
+        "time": 79,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=79"
+      },
+      {
+        "label": "01:23 · 比如无限循环、尤里卡；卡面是无限循环往复",
+        "time": 83,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=83"
+      }
+    ],
+    "image": "assets/frames/bv1g9cazbez6-cd-hexes.webp",
+    "fullImage": "assets/frames/bv1g9cazbez6-cd-hexes.jpg"
+  },
+  {
+    "id": "bv1g9cazbez6-mana-choices",
+    "bvid": "BV1g9CazBEZ6",
+    "hero": "综合",
+    "title": "两件蓝量装打底，再从五张卡里选",
+    "summary": "字幕说装备依旧两件蓝量装打底，其他的再从同屏五张卡里选。能读清的是残响、黯炎火炬、灭世者的死亡之帽、纳什之牙、巫妖之祸。没有购买顺序。",
+    "category": "出装",
+    "tags": [
+      "综合",
+      "梅尔",
+      "烈娜塔",
+      "男枪",
+      "萨勒芬妮",
+      "蓝量装",
+      "残响",
+      "黯炎火炬",
+      "灭世者的死亡之帽",
+      "纳什之牙",
+      "巫妖之祸",
+      "大法师"
+    ],
+    "time": 84,
+    "timeLabel": "01:24–01:28",
+    "imageTime": 87,
+    "sections": [
+      {
+        "heading": "两件蓝量装没有点名",
+        "text": "01:24–01:25 字幕是「装备依旧两件蓝量装打底」。01:26「其他的」。01:27–01:28「再从这些里面选」。两件蓝量装没有在这几帧打开名字，不补成具体装备。"
+      },
+      {
+        "heading": "五张卡是备选，不是先后",
+        "text": "01:27 同屏五张装备卡，从左到右是残响、黯炎火炬、灭世者的死亡之帽、纳什之牙、巫妖之祸。排列位置不改成购买先后。卡上的价格小字这一帧不稳定，不写进推荐。原片没有给出胜率或当前版本结论。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:24 · 装备依旧两件蓝量装打底",
+        "time": 84,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=84"
+      },
+      {
+        "label": "01:27 · 再从这些里面选",
+        "time": 87,
+        "url": "https://www.bilibili.com/video/BV1g9CazBEZ6/?t=87"
+      }
+    ],
+    "image": "assets/frames/bv1g9cazbez6-mana-choices.webp",
+    "fullImage": "assets/frames/bv1g9cazbez6-mana-choices.jpg"
   }
 ];
