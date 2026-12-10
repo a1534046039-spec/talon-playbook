@@ -2324,5 +2324,34 @@
     "publishedDisplay": "2026-12-09 09:34:15 北京时间",
     "dateEvidence": "B站 view 接口 pubdate=2026-12-09 09:34:15 Asia/Shanghai；ctime=09:33:49",
     "dateVerifiedOn": "2026-12-09"
+  },
+  {
+    "bvid": "xhs-6b1a172800000000280107a9",
+    "title": "大招六种玩法-寒冰",
+    "published": "2026-12-10T11:06:16+08:00",
+    "duration": 184,
+    "thumbnail": "assets/frames/xhs-6b1a1728-cover.webp",
+    "thumbnailSource": "对应原视频实际截图",
+    "status": "已整理",
+    "hero": "寒冰",
+    "aliases": [
+      "寒冰",
+      "艾希",
+      "寒冰射手",
+      "Ashe",
+      "大法师寒冰",
+      "无限大招"
+    ],
+    "url": "https://www.xiaohongshu.com/explore/6b1a172800000000280107a9",
+    "mode": "海克斯大乱斗",
+    "platform": "小红书",
+    "author": "乱斗螃蟹",
+    "versionNote": "按 2026-12-10 原片烧录字幕与画面整理。作者乱斗螃蟹。字幕「术士」与卡面「纯粹主义者 - 术师」分开保留。第六种底部标题字幕写「秘书冲拳」，同屏卡面写「秘术冲拳」，分开保留。第五种字幕与卡面都是「秘术冲拳」。各套「出装直接来这套」的装备图标没有装备名，不补全装备名。数值按原片字幕，未做当前版本实机验证。小红书打开原笔记后，请按标注时间定位。描述只有话题标签。",
+    "ideaCount": 6,
+    "addedOn": "2026-12-10",
+    "noteId": "6b1a172800000000280107a9",
+    "publishedDisplay": "2026-12-10 11:06:16 北京时间",
+    "dateEvidence": "小红书笔记页 time 与 lastUpdateTime 均为 2026-12-10 11:06:16 Asia/Shanghai",
+    "dateVerifiedOn": "2026-12-10"
   }
 ]
