@@ -2600,5 +2600,33 @@ window.VIDEOS = [
     "publishedDisplay": "2026-11-25 19:30:00 北京时间",
     "dateEvidence": "B站 m 站 viewInfo pubdate=2026-11-25 19:30:00 Asia/Shanghai；ctime=15:22:49。应为定时发布，按 pubdate 计入",
     "dateVerifiedOn": "2026-12-16"
+  },
+  {
+    "bvid": "BV1VummzbE3f",
+    "title": "全员居家波比",
+    "published": "2026-12-16T11:50:06+08:00",
+    "duration": 131,
+    "thumbnail": "assets/thumbs/BV1VummzbE3f.jpg",
+    "thumbnailSource": "http://i2.hdslb.com/bfs/archive/49ce6e2461ac6acc27b30c3d040fa3f46365fc36.jpg",
+    "status": "已整理",
+    "hero": "波比",
+    "aliases": [
+      "波比",
+      "圣锤之毅",
+      "Poppy",
+      "全员居家",
+      "全员居家波比",
+      "大法师波比"
+    ],
+    "url": "https://www.bilibili.com/video/BV1VummzbE3f/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "乱斗螃蟹",
+    "versionNote": "按 2026-12-16 原片烧录字幕与画面整理。作者乱斗螃蟹。与已有无限针灸波比 BV1McCvzrEfF 不是同一条，未替换、未删除。三套出装图只有图标，除字幕点名的心之钢、霸王血铠、无穷饥渴、冰甲外不补装备全名。结尾汇总从左到右是伤害套、半肉套、CD套。伤害套的 00:54 字幕加点「满级EW 一级q」与汇总「一级Q 满级W 满级E」不完全一致，两处都保留。完美海克斯字幕写「术士」，画面第二张卡名是「纯粹主义者 - 术师」，两处都保留。无软字幕。数值按字幕，未做当前版本实机验证。",
+    "ideaCount": 4,
+    "addedOn": "2026-12-16",
+    "publishedDisplay": "2026-12-16 11:50:06 北京时间",
+    "dateEvidence": "B站 wbi/view pubdate=2026-12-16 11:50:06 Asia/Shanghai；ctime=2026-12-16 11:45:37。按 pubdate 计入",
+    "dateVerifiedOn": "2026-12-16"
   }
 ];
