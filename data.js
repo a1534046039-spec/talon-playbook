@@ -20408,5 +20408,309 @@ window.IDEAS = [
     "bvid": "BV1KTyrzREuH",
     "hero": "杰斯",
     "imageTime": 94
+  },
+  {
+    "id": "bv1vummzbe3f-bruiser",
+    "title": "半肉套：单大法师，180CD 后 EW 互刷撞墙",
+    "summary": "第一种是只拿到单大法师时的半肉套。成型条件是把 CD 堆到 180 左右，随后 EW 互刷，配合肉装无限撞墙。前期叠心之钢，再靠霸王血铠把血量转成攻击力，并搭配无穷饥渴转 CD。",
+    "category": "机制",
+    "tags": [
+      "波比",
+      "Poppy",
+      "全员居家",
+      "大法师",
+      "半肉",
+      "180CD",
+      "EW",
+      "心之钢",
+      "霸王血铠",
+      "无穷饥渴",
+      "无限循环往复",
+      "钢化你心",
+      "术士",
+      "歌利亚巨人",
+      "科学狂人"
+    ],
+    "time": 24,
+    "timeLabel": "00:24–00:50",
+    "image": "assets/frames/bv1vummzbe3f-bruiser.webp",
+    "fullImage": "assets/frames/bv1vummzbe3f-bruiser.jpg",
+    "sections": [
+      {
+        "heading": "什么时候走半肉",
+        "text": "00:21 字幕是「波比直接拉满，成型一共3套玩法」。00:24「第一种：当拿到单大法师的情况下」。00:26「出装直接来这套」。"
+      },
+      {
+        "heading": "成型和打法",
+        "text": "00:27 画面写「成型条件：1.把CD堆叠到180左右」「2.加点核心：满级W 3级E」。结尾汇总图的半肉套同样写成「成型条件：180CD」「满级W 3级E」。00:32「此时直接EW互刷」。00:33「搭配我们的肉装，无限撞墙」。00:34「把敌人直接控到死」。00:36「只要蓝量足够」。00:37–00:38「我们可以直接把敌人从家里一直推到泉水斩杀」。00:39「非常的快乐！」。"
+      },
+      {
+        "heading": "过渡和点名装备",
+        "text": "00:40「前期正常叠心之钢过渡」。00:41「通过霸王血铠：后期把血量转化成攻击力」。00:44「搭配无穷饥渴转CD」。00:45「过渡比较平滑！正常对局都可以玩」。出装图只有图标，除字幕点名的心之钢、霸王血铠、无穷饥渴外，不补其余装备全名。"
+      },
+      {
+        "heading": "这套推荐海克斯",
+        "text": "00:47「推荐海克斯」。00:48 字幕是「无限循环往复 钢化你心 术士 歌利亚巨人 科学狂人」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:24 · 第一种：当拿到单大法师的情况下",
+        "time": 24,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=24"
+      },
+      {
+        "label": "00:27 · CD 堆到 180 左右，加点核心满级 W 3 级 E",
+        "time": 27,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=27"
+      },
+      {
+        "label": "00:32 · 此时直接 EW 互刷",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=32"
+      },
+      {
+        "label": "00:40 · 前期正常叠心之钢过渡",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=40"
+      },
+      {
+        "label": "00:44 · 搭配无穷饥渴转 CD",
+        "time": 44,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=44"
+      },
+      {
+        "label": "00:48 · 无限循环往复、钢化你心、术士、歌利亚巨人、科学狂人",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=48"
+      }
+    ],
+    "bvid": "BV1VummzbE3f",
+    "hero": "波比",
+    "imageTime": 27
+  },
+  {
+    "id": "bv1vummzbe3f-damage",
+    "title": "伤害套：无限 EQ、WQ，靠 Q 的百分比物理伤害",
+    "summary": "第二种给喜欢玩输出的人。成型条件同样是 CD 180 左右。后期无限 EQ、WQ，靠波比 Q 附带的高额百分比物理伤害秒人。可联动单曲红人Q、术士、无限循环往复，CD 类海克斯都可以搭配。",
+    "category": "操作",
+    "tags": [
+      "波比",
+      "Poppy",
+      "全员居家",
+      "伤害",
+      "180CD",
+      "EQ",
+      "WQ",
+      "Q",
+      "单曲红人Q",
+      "术士",
+      "无限循环往复"
+    ],
+    "time": 51,
+    "timeLabel": "00:51–01:08",
+    "image": "assets/frames/bv1vummzbe3f-damage.webp",
+    "fullImage": "assets/frames/bv1vummzbe3f-damage.jpg",
+    "sections": [
+      {
+        "heading": "输出向的第二套",
+        "text": "00:51 字幕是「第二种：如果喜欢玩输出的」。00:52「出装直接来这套」。00:54「这套加点：满级EW 一级q」。00:55「成型条件：CD也是180左右」。结尾汇总图把这套标成「伤害套」，并写「成型条件：180CD」「一级Q 满级W 满级E」。字幕的「满级EW 一级q」和汇总图的「一级Q 满级W 满级E」不完全一样，两处都按原样保留。"
+      },
+      {
+        "heading": "连招和伤害",
+        "text": "00:58「后期直接无限EQ WQ」。00:59「通过波比Q技能」。01:00「附带高额的百分比物理伤害 疯狂秒人」。01:06「后期一个Q 就是一个脆皮！伤害非常的夸张」。"
+      },
+      {
+        "heading": "可联动海克斯",
+        "text": "01:02「可以联动的海克斯推荐有」。01:04 字幕是「单曲红人Q 术士 无限循环往复」。01:05「CD海克斯都可以搭配」。出装图只有图标，没有逐件打出全名，不补。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:51 · 第二种：如果喜欢玩输出的",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=51"
+      },
+      {
+        "label": "00:54 · 这套加点：满级 EW 一级 Q",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=54"
+      },
+      {
+        "label": "00:55 · 成型条件：CD 也是 180 左右",
+        "time": 55,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=55"
+      },
+      {
+        "label": "00:58 · 后期直接无限 EQ WQ",
+        "time": 58,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=58"
+      },
+      {
+        "label": "01:04 · 单曲红人Q、术士、无限循环往复",
+        "time": 64,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=64"
+      }
+    ],
+    "bvid": "BV1VummzbE3f",
+    "hero": "波比",
+    "imageTime": 53
+  },
+  {
+    "id": "bv1vummzbe3f-ult",
+    "title": "CD套：大法师加术士，400CD 无限大招，全员居家",
+    "summary": "第三种最阴，刷到大法师加术士。成型条件是把 CD 堆到 400 左右，用来无限 R。CD 在 300 左右时，差不多两个 W 就刷新大招。可以瞬发 R 不蓄力，直接 WR 无限举高高。因为成型要的 CD 偏多，一般推荐开黑才玩。",
+    "category": "操作",
+    "tags": [
+      "波比",
+      "Poppy",
+      "全员居家",
+      "大法师",
+      "术士",
+      "400CD",
+      "300",
+      "无限R",
+      "低音轰鸣",
+      "屹立不倒",
+      "WR",
+      "开黑"
+    ],
+    "time": 69,
+    "timeLabel": "01:09–01:46",
+    "image": "assets/frames/bv1vummzbe3f-ult.webp",
+    "fullImage": "assets/frames/bv1vummzbe3f-ult.jpg",
+    "sections": [
+      {
+        "heading": "成型条件",
+        "text": "01:09「第三种：最阴的来了」。01:10「如果刷到了：大法师+术士」。01:12「出装直接来这套」。01:13 画面写「成型条件：把CD堆叠到400左右」「加点推荐：满级Q 一级W 一级E」。结尾汇总把这套标成「CD套」，同样是「成型条件：400CD」「满级Q 一级W 一级E」。"
+      },
+      {
+        "heading": "怎么堆到无限 R",
+        "text": "01:17「前期我们可以正常玩，无限推墙波比」。01:19「如果对局时间偏长」。01:21「天胡联动到了，低音轰鸣 屹立不倒」。01:23「或者其他攻速类目海克斯」。01:24「再搭配我们这套廉价的出装」。01:25「就能快速到400CD」。01:27「快速实现无限R」。出装图只有图标，没有逐件全名，不补。"
+      },
+      {
+        "heading": "300CD 和全员居家",
+        "text": "01:28「当我们CD在300左右」。01:29「差不多两个W就直接刷新大招」。01:31「此时我们直接让对面全员居家」。01:33「只要敌方英雄和兵线过来」。01:36「我们就通通击飞！对面根本过不来」。随后有一句「除非投降」。01:39「这里我们还可以瞬发R 不蓄力」。01:40「直接WR无限举高高」。"
+      },
+      {
+        "heading": "更适合开黑",
+        "text": "01:42「因为成型所需要的CD偏多」。01:44「所以一般推荐开黑才玩」。01:45「常规对局，可以正常玩前两种玩法」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:10 · 如果刷到了大法师+术士",
+        "time": 70,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=70"
+      },
+      {
+        "label": "01:13 · 把 CD 堆叠到 400 左右，满级 Q 一级 W 一级 E",
+        "time": 73,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=73"
+      },
+      {
+        "label": "01:21 · 低音轰鸣、屹立不倒",
+        "time": 81,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=81"
+      },
+      {
+        "label": "01:29 · CD 在 300 左右，差不多两个 W 刷新大招",
+        "time": 89,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=89"
+      },
+      {
+        "label": "01:36 · 通通击飞，对面根本过不来",
+        "time": 96,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=96"
+      },
+      {
+        "label": "01:44 · 一般推荐开黑才玩",
+        "time": 104,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=104"
+      }
+    ],
+    "bvid": "BV1VummzbE3f",
+    "hero": "波比",
+    "imageTime": 73
+  },
+  {
+    "id": "bv1vummzbe3f-hexes",
+    "title": "完美海克斯与备选，命运之武器可直接出无穷饥渴",
+    "summary": "完美海克斯字幕是大法师、术士、低音轰鸣、无限循环往复。画面完美推荐里第二张是「纯粹主义者 - 术师」。备选是命运之武器、回归基本功、科学狂人、扇巴掌、巨像的勇气。拿到命运之武器可以直接出无穷饥渴，玩肉可以直接出冰甲。",
+    "category": "海克斯",
+    "tags": [
+      "波比",
+      "Poppy",
+      "全员居家",
+      "大法师",
+      "术士",
+      "低音轰鸣",
+      "无限循环往复",
+      "纯粹主义者 - 术师",
+      "命运之武器",
+      "回归基本功",
+      "科学狂人",
+      "扇巴掌",
+      "巨像的勇气",
+      "无穷饥渴",
+      "冰甲"
+    ],
+    "time": 107,
+    "timeLabel": "01:47–02:05",
+    "image": "assets/frames/bv1vummzbe3f-hexes.webp",
+    "fullImage": "assets/frames/bv1vummzbe3f-hexes.jpg",
+    "sections": [
+      {
+        "heading": "完美推荐",
+        "text": "01:47「然后说一下完美海克斯推荐」。01:49 字幕是「大法师 术士 低音轰鸣 无限循环往复」。画面标题「大法师波比完美海克斯」，上排卡面依次是大法师、纯粹主义者 - 术师、混声叠起 低音轰鸣、无限循环往复。字幕写的是「术士」，卡面第二张写的是「纯粹主义者 - 术师」，两处都按原文保留。"
+      },
+      {
+        "heading": "备选",
+        "text": "01:51「备选海克斯推荐」。01:52 字幕「命运之武器 回归基本功」。01:54 画面下排还有科学狂人、扇巴掌、巨像的勇气，字幕写「科学狂人 扇巴掌 巨像的勇气」。"
+      },
+      {
+        "heading": "命运之武器之后",
+        "text": "01:59「拿到命运之武器」。02:01「可以直接出无穷饥渴！」。02:02「玩肉可以直接出冰甲」。02:04「蓝量 生命 CD 都是后期需要的属性」。结尾「学会了直接冲！」。"
+      },
+      {
+        "heading": "三套汇总",
+        "text": "结尾汇总把三套从左到右标成伤害套、半肉套、CD套。伤害套：成型条件 180CD，一级Q 满级W 满级E。半肉套：成型条件 180CD，满级W 3级E。CD套：成型条件 400CD，满级Q 一级W 一级E。伤害套汇总加点与 00:54 字幕「这套加点：满级EW 一级q」不完全一样，两处都保留。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:49 · 大法师、术士、低音轰鸣、无限循环往复",
+        "time": 109,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=109"
+      },
+      {
+        "label": "01:52 · 备选：命运之武器、回归基本功",
+        "time": 112,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=112"
+      },
+      {
+        "label": "01:54 · 科学狂人、扇巴掌、巨像的勇气",
+        "time": 114,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=114"
+      },
+      {
+        "label": "01:56 · 三套出装汇总",
+        "time": 116,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=116"
+      },
+      {
+        "label": "02:01 · 拿到命运之武器可以直接出无穷饥渴",
+        "time": 121,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=121"
+      },
+      {
+        "label": "02:02 · 玩肉可以直接出冰甲",
+        "time": 122,
+        "url": "https://www.bilibili.com/video/BV1VummzbE3f/?t=122"
+      }
+    ],
+    "bvid": "BV1VummzbE3f",
+    "hero": "波比",
+    "imageTime": 116
   }
 ];
