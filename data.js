@@ -18629,5 +18629,1784 @@ window.IDEAS = [
     ],
     "image": "assets/frames/xhs-6b1a1728-s6.webp",
     "fullImage": "assets/frames/xhs-6b1a1728-s6.jpg"
+  },
+  {
+    "id": "bv1anuazke8t-w-mark",
+    "title": "闪光 W 挂 4 秒标记，范围内有人就自动打",
+    "summary": "第一套是深红钴蓝闪光 W 加虚幻武器。W 命中挂 4 秒标记，范围内有敌人就自动打，只要同时打中两个人。W 有高额 80% AP 加成。",
+    "category": "机制",
+    "tags": [
+      "蝎子",
+      "斯卡纳",
+      "Skarner",
+      "无限W",
+      "深红钴蓝闪光W",
+      "虚幻武器",
+      "80%AP",
+      "W"
+    ],
+    "time": 16,
+    "timeLabel": "00:16–00:48",
+    "image": "assets/frames/bv1anuazke8t-w-mark.webp",
+    "fullImage": "assets/frames/bv1anuazke8t-w-mark.jpg",
+    "sections": [
+      {
+        "heading": "第一套",
+        "text": "00:16 字幕是「第一套天花板：深红钴蓝闪光W + 虚幻武器」。这是两套里的第一套，不替换已经入库的旧蝎子卡。"
+      },
+      {
+        "heading": "标记怎么触发",
+        "text": "00:20 字幕是「闪光效果：W 命中敌人挂上 4 秒标记」。00:28「范围内有敌人就自动打伤害」。00:32「不用手动普攻」。搭配虚幻武器后，技能直接触发标记。00:36「只要 W 同时打中两个人」。"
+      },
+      {
+        "heading": "AP 和坦度",
+        "text": "00:40 字幕是「而且 W 有高额 80% AP 加成」。00:42「常规堆 AP 出装，伤害爆炸」。00:44 还提到蝎子 W 自带护盾。00:46「出 AP 也有一定的坦度」。这些是原片字幕，未做当前版本实测。"
+      },
+      {
+        "heading": "大招",
+        "text": "00:48 字幕是「最赖的一点：大招拉到两个及以上敌人」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 第一套天花板：深红钴蓝闪光 W + 虚幻武器",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=16"
+      },
+      {
+        "label": "00:20 · 闪光效果：W 命中敌人挂上 4 秒标记",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=20"
+      },
+      {
+        "label": "00:36 · 只要 W 同时打中两个人",
+        "time": 36,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=36"
+      },
+      {
+        "label": "00:40 · W 有高额 80% AP 加成",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=40"
+      },
+      {
+        "label": "00:48 · 大招拉到两个及以上敌人",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=48"
+      }
+    ],
+    "bvid": "BV1anUAzKE8T",
+    "hero": "蝎子",
+    "imageTime": 40
+  },
+  {
+    "id": "bv1anuazke8t-hexes",
+    "title": "完美四张，备选里的大帅铸就按字幕保留",
+    "summary": "完美海克斯是钴蓝闪光 W、虚幻武器、回归基本功、秘术冲拳。备选字幕原样是低音轰鸣、大帅铸就、巨人杀手、命运之武器。",
+    "category": "海克斯",
+    "tags": [
+      "蝎子",
+      "钴蓝闪光W",
+      "虚幻武器",
+      "回归基本功",
+      "秘术冲拳",
+      "低音轰鸣",
+      "大帅铸就",
+      "巨人杀手",
+      "命运之武器"
+    ],
+    "time": 82,
+    "timeLabel": "01:22–01:26",
+    "image": "assets/frames/bv1anuazke8t-hexes.webp",
+    "fullImage": "assets/frames/bv1anuazke8t-hexes.jpg",
+    "sections": [
+      {
+        "heading": "完美海克斯",
+        "text": "01:22 字幕列出钴蓝闪光 W、虚幻武器、回归基本功、秘术冲拳。"
+      },
+      {
+        "heading": "备选按原样",
+        "text": "01:26 备选字幕是低音轰鸣、大帅铸就、巨人杀手、命运之武器。「大帅铸就」按字幕原样保留，不改成别的卡名。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:22 · 钴蓝闪光 W、虚幻武器、回归基本功、秘术冲拳",
+        "time": 82,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=82"
+      },
+      {
+        "label": "01:26 · 备选：低音轰鸣、大帅铸就、巨人杀手、命运之武器",
+        "time": 86,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=86"
+      }
+    ],
+    "bvid": "BV1anUAzKE8T",
+    "hero": "蝎子",
+    "imageTime": 82
+  },
+  {
+    "id": "bv1anuazke8t-fight",
+    "title": "E 进人群无限 W，第二套等兵线再上",
+    "summary": "第一套 E 到人群中间无限 W，配合斩杀；每波团原片说可以打出上万伤害。第二套靠秘术冲拳和虚幻武器刷新，打团要等对面兵线。",
+    "category": "操作",
+    "tags": [
+      "蝎子",
+      "无限W",
+      "秘术冲拳",
+      "虚幻武器",
+      "死之舞",
+      "兵线",
+      "E"
+    ],
+    "time": 48,
+    "timeLabel": "00:48–01:16",
+    "image": "assets/frames/bv1anuazke8t-fight.webp",
+    "fullImage": "assets/frames/bv1anuazke8t-fight.jpg",
+    "sections": [
+      {
+        "heading": "第一套怎么进场",
+        "text": "00:52 演示局还搭配了死之舞。00:54 字幕是「E 到人群中间 无限 W」。00:58「配合我们无限 W 的伤害 轻松斩杀敌人」。01:00「每波团都可以轻松打出上万的伤害」。上万是原片说法，未做当前版本实测。"
+      },
+      {
+        "heading": "第二套等兵线",
+        "text": "01:02「第二套：秘术冲拳 + 虚幻武器」。01:06「这套是依赖：秘术冲拳搭配虚幻武器的刷新机制」。01:10「成型非常简单」。01:14「稍微搭配一个 CD 装备就可以成型」。01:16「打团的时候一定要等对面兵线来的时候才上」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:52 · 演示局搭配死之舞",
+        "time": 52,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=52"
+      },
+      {
+        "label": "00:54 · E 到人群中间无限 W",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=54"
+      },
+      {
+        "label": "01:00 · 每波团打出上万的伤害",
+        "time": 60,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=60"
+      },
+      {
+        "label": "01:02 · 第二套：秘术冲拳 + 虚幻武器",
+        "time": 62,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=62"
+      },
+      {
+        "label": "01:16 · 等对面兵线来的时候才上",
+        "time": 76,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=76"
+      }
+    ],
+    "bvid": "BV1anUAzKE8T",
+    "hero": "蝎子",
+    "imageTime": 54
+  },
+  {
+    "id": "bv1anuazke8t-build",
+    "title": "出装图标不补全名，命运之武器升级面具",
+    "summary": "「出装直接来这套」只有图标。点了名的是死之舞和面具。有虚幻武器可以免费叠刚，搭配肉装也猛。",
+    "category": "出装",
+    "tags": [
+      "蝎子",
+      "死之舞",
+      "面具",
+      "虚幻武器",
+      "命运之武器",
+      "肉装",
+      "免费叠刚"
+    ],
+    "time": 64,
+    "timeLabel": "01:04–01:42",
+    "image": "assets/frames/bv1anuazke8t-build.webp",
+    "fullImage": "assets/frames/bv1anuazke8t-build.jpg",
+    "sections": [
+      {
+        "heading": "图标不补名",
+        "text": "01:04 字幕是「出装直接来这套」，装备只有图标。01:28 另有一句「出装直接来这三套」。除死之舞和面具外，不按图标补装备名。"
+      },
+      {
+        "heading": "肉装和面具",
+        "text": "01:30「这套玩法 搭配肉装也超级的猛」。01:32「因为有虚幻武器的存在，可以免费叠刚」。01:36「如果是命运之武器推荐升级面具」。已核对口径：生命值可以增加 W 的护盾强度。01:38 字幕把法强和生命值放在一起说适配，01:40「法强直接增加 W 的伤害」。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:04 · 出装直接来这套",
+        "time": 64,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=64"
+      },
+      {
+        "label": "01:30 · 搭配肉装也超级的猛",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=90"
+      },
+      {
+        "label": "01:32 · 虚幻武器可以免费叠刚",
+        "time": 92,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=92"
+      },
+      {
+        "label": "01:36 · 命运之武器推荐升级面具",
+        "time": 96,
+        "url": "https://www.bilibili.com/video/BV1anUAzKE8T/?t=96"
+      }
+    ],
+    "bvid": "BV1anUAzKE8T",
+    "hero": "蝎子",
+    "imageTime": 96
+  },
+  {
+    "id": "bv1nacmzzeft-rank2",
+    "title": "有大法师时，二级 E 和二级大招更好",
+    "summary": "寒冰二级 E、二级大招，比四级 E 和三级大招更好。让 E 和 R 的冷却到 27 秒以下，实测精准 CD 是 234。",
+    "category": "机制",
+    "tags": [
+      "寒冰",
+      "艾希",
+      "Ashe",
+      "大法师",
+      "二级E",
+      "二级大招",
+      "234",
+      "27秒"
+    ],
+    "time": 14,
+    "timeLabel": "00:14–00:20",
+    "image": "assets/frames/bv1nacmzzeft-rank2.webp",
+    "fullImage": "assets/frames/bv1nacmzzeft-rank2.jpg",
+    "sections": [
+      {
+        "heading": "二级比更高等级更好",
+        "text": "00:14 字幕是「寒冰二级 E 和二级大招」。00:16「有大法师的情况下」。这套说的是有大法师时，二级 E 和二级大招比四级 E 和三级大招更好。与已上线「大招六种玩法-寒冰」不是同一条。"
+      },
+      {
+        "heading": "27 秒和 234",
+        "text": "00:18「让 E 和 R 的冷却到 27 秒以下」。00:20「实测精准 CD 是 234」。精准 CD、27 秒都按原片字幕，未做当前版本实测。后段没有单独列出完整海克斯清单和装备全名，这里不补。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:14 · 寒冰二级 E 和二级大招",
+        "time": 14,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=14"
+      },
+      {
+        "label": "00:16 · 有大法师的情况下",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=16"
+      },
+      {
+        "label": "00:18 · 让 E 和 R 的冷却到 27 秒以下",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=18"
+      },
+      {
+        "label": "00:20 · 实测精准 CD 是 234",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=20"
+      }
+    ],
+    "bvid": "BV1nACmzZEFt",
+    "hero": "寒冰",
+    "imageTime": 20
+  },
+  {
+    "id": "bv1nacmzzeft-charges",
+    "title": "两层 E 用完再 ER 互刷，小于 24 秒会卡手",
+    "summary": "必须把 E 的两层充能用完，再 ER 互刷，否则要等约 1.5 秒。每多一点 CD、小于 24 秒，会改变第二层 E 的充能时间。",
+    "category": "操作",
+    "tags": [
+      "寒冰",
+      "艾希",
+      "E充能",
+      "ER互刷",
+      "1.5秒",
+      "24秒",
+      "大法师"
+    ],
+    "time": 24,
+    "timeLabel": "00:22–00:42",
+    "image": "assets/frames/bv1nacmzzeft-charges.webp",
+    "fullImage": "assets/frames/bv1nacmzzeft-charges.jpg",
+    "sections": [
+      {
+        "heading": "先用完两层",
+        "text": "00:22 起讲怎么才能互刷。00:24「必须把 E 的两层充能用完」。00:26「再 ER 互刷才会」。00:30「就要等个 1.5 秒」。"
+      },
+      {
+        "heading": "小于 24 秒会卡手",
+        "text": "00:32 起解释为什么要说精准 CD。00:34「是因为每多一点 CD」。00:36「小于 24 秒」。00:38「第二层 E 的充能时间」。00:40「导致互刷放几次大招之后」。00:42「卡一下手」。数值按字幕，未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:24 · 必须把 E 的两层充能用完",
+        "time": 24,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=24"
+      },
+      {
+        "label": "00:30 · 就要等个 1.5 秒",
+        "time": 30,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=30"
+      },
+      {
+        "label": "00:36 · 小于 24 秒",
+        "time": 36,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=36"
+      },
+      {
+        "label": "00:42 · 卡一下手",
+        "time": 42,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=42"
+      }
+    ],
+    "bvid": "BV1nACmzZEFt",
+    "hero": "寒冰",
+    "imageTime": 24
+  },
+  {
+    "id": "bv1nacmzzeft-stay-rank2",
+    "title": "停在二级；CD 280 时 ER 只互刷了四次",
+    "summary": "都停在二级 E 和二级大招。15 级之后可以提升，但会变成四级 E 和三级大招。CD 在 280 时仅仅互刷四次，中间还有一秒间隔。",
+    "category": "操作",
+    "tags": [
+      "寒冰",
+      "艾希",
+      "二级E",
+      "二级大招",
+      "280",
+      "234",
+      "四级E"
+    ],
+    "time": 44,
+    "timeLabel": "00:44–01:10",
+    "image": "assets/frames/bv1nacmzzeft-stay-rank2.webp",
+    "fullImage": "assets/frames/bv1nacmzzeft-stay-rank2.jpg",
+    "sections": [
+      {
+        "heading": "不要升成四级 E",
+        "text": "00:44「都是二级 E 和二级大招」。00:46「虽然 15 级之后可以提升」。00:48「但是会导致」。00:50「这里四级 E 和三级大招」。"
+      },
+      {
+        "heading": "280 的例子",
+        "text": "00:52「CD 在 280 时」。00:54「仅仅 ER 互刷了四次」。00:56「导致 ER 之间又有一秒间隔」。00:58「又要重新用完 E 的充能」。01:00「才能完全互刷」。01:02「让 CD 离 234 近一点」。"
+      },
+      {
+        "heading": "二级时充能更长",
+        "text": "01:06「第二层 E 的充能才好」。01:08「如果是二级 E 二级大招」。01:10「就会长一点」。说的是第二层 E 的充能时间。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:44 · 都是二级 E 和二级大招",
+        "time": 44,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=44"
+      },
+      {
+        "label": "00:50 · 这里四级 E 和三级大招",
+        "time": 50,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=50"
+      },
+      {
+        "label": "00:52 · CD 在 280 时",
+        "time": 52,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=52"
+      },
+      {
+        "label": "00:54 · 仅仅 ER 互刷了四次",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=54"
+      },
+      {
+        "label": "01:02 · 让 CD 离 234 近一点",
+        "time": 62,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=62"
+      },
+      {
+        "label": "01:10 · 二级 E 二级大招，充能就会长一点",
+        "time": 70,
+        "url": "https://www.bilibili.com/video/BV1nACmzZEFt/?t=70"
+      }
+    ],
+    "bvid": "BV1nACmzZEFt",
+    "hero": "寒冰",
+    "imageTime": 52
+  },
+  {
+    "id": "bv1rfkbzces7-q-lock",
+    "title": "前期单术士把 Q 压到 2 秒以下",
+    "summary": "前期单术士，Q 冷却可压到 2 秒以下，拴住敌人就是无限 Q。联动大法师后，后期大约 10 秒一个大招，大招强制控制 2.5 秒。",
+    "category": "机制",
+    "tags": [
+      "巴德",
+      "Bard",
+      "术士",
+      "大法师",
+      "Q",
+      "2秒",
+      "2.5秒",
+      "无限Q"
+    ],
+    "time": 24,
+    "timeLabel": "00:24–00:42",
+    "image": "assets/frames/bv1rfkbzces7-q-lock.webp",
+    "fullImage": "assets/frames/bv1rfkbzces7-q-lock.jpg",
+    "sections": [
+      {
+        "heading": "前期无限 Q",
+        "text": "00:24 字幕是「前期可以轻松把 Q 技能 CD 压到 2S 以下」。00:26「只要被拴住敌人 就是无限 Q 连环控制」。单术士是这段的前提。未做当前版本实测。"
+      },
+      {
+        "heading": "后期大招",
+        "text": "00:34 起是第二种。00:38「后期轻松做到 10S 左右一个大招」。00:40「无限刷新大招」。00:42「加上大招强制控 2.5 秒」。10 秒左右、2.5 秒都按字幕。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:24 · Q 技能 CD 压到 2 秒以下",
+        "time": 24,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=24"
+      },
+      {
+        "label": "00:26 · 拴住敌人就是无限 Q 连环控制",
+        "time": 26,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=26"
+      },
+      {
+        "label": "00:38 · 后期轻松做到 10 秒左右一个大招",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=38"
+      },
+      {
+        "label": "00:42 · 大招强制控 2.5 秒",
+        "time": 42,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=42"
+      }
+    ],
+    "bvid": "BV1rfkbzCES7",
+    "hero": "巴德",
+    "imageTime": 24
+  },
+  {
+    "id": "bv1rfkbzces7-zhonya-tower",
+    "title": "中娅沙漏点在对面防御塔上",
+    "summary": "拿到术士后，把中娅沙漏点在对面防御塔上，防御塔凝滞刚好 2.5 秒。再搭配大法师，解锁无限大招。口播是「金身对面的防御塔，无限控温」。",
+    "category": "操作",
+    "tags": [
+      "巴德",
+      "Bard",
+      "中娅沙漏",
+      "金身",
+      "防御塔",
+      "大法师",
+      "术士",
+      "2.5秒"
+    ],
+    "time": 48,
+    "timeLabel": "00:48–01:26",
+    "image": "assets/frames/bv1rfkbzces7-zhonya-tower.webp",
+    "fullImage": "assets/frames/bv1rfkbzces7-zhonya-tower.jpg",
+    "sections": [
+      {
+        "heading": "点塔",
+        "text": "00:48 字幕是「第三种玩法：最阴的来了，拿到术士之后」。00:54「防御塔凝滞刚好 2.5 秒」。金身点在对面防御塔上，凝滞刚好对上大招那 2.5 秒，再搭配大法师，解锁无限大招。"
+      },
+      {
+        "heading": "口播用词",
+        "text": "01:26 口播字幕是「金身对面的防御塔，无限控温」。这里的金身是中娅沙漏。01:20「搭配我们廉价出装 成型非常的快」。除中娅沙漏外，没有成装全名，不按图标补。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:48 · 第三种：拿到术士之后",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=48"
+      },
+      {
+        "label": "00:54 · 防御塔凝滞刚好 2.5 秒",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=54"
+      },
+      {
+        "label": "01:20 · 廉价出装",
+        "time": 80,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=80"
+      },
+      {
+        "label": "01:26 · 金身对面的防御塔，无限控温",
+        "time": 86,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=86"
+      }
+    ],
+    "bvid": "BV1rfkbzCES7",
+    "hero": "巴德",
+    "imageTime": 86
+  },
+  {
+    "id": "bv1rfkbzces7-hexes",
+    "title": "术士、低音轰鸣、大法师、狂热者",
+    "summary": "字幕核心是术士、低音轰鸣、大法师、狂热者。术士对应纯粹主义者-术师，低音轰鸣即鼓声暴起。备选是灵巧、仁慈打击、缩小引擎、嗡嗡怪兽。",
+    "category": "海克斯",
+    "tags": [
+      "巴德",
+      "纯粹主义者-术师",
+      "术士",
+      "鼓声暴起",
+      "低音轰鸣",
+      "大法师",
+      "狂热者",
+      "灵巧",
+      "仁慈打击",
+      "缩小引擎",
+      "嗡嗡怪兽"
+    ],
+    "time": 90,
+    "timeLabel": "01:28–01:36",
+    "image": "assets/frames/bv1rfkbzces7-hexes.webp",
+    "fullImage": "assets/frames/bv1rfkbzces7-hexes.jpg",
+    "sections": [
+      {
+        "heading": "核心四张",
+        "text": "01:28 先说完美海克斯推荐。01:30 字幕是「术士、低音轰鸣、大法师、狂热者」。字幕「术士」和卡面「纯粹主义者-术师」分开保留；低音轰鸣按已核对口径记鼓声暴起这一张，不合成一个新名字。"
+      },
+      {
+        "heading": "备选",
+        "text": "01:32 备选字幕是「灵巧、仁慈打击、缩小引擎、嗡嗡怪兽」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:28 · 完美海克斯推荐",
+        "time": 88,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=88"
+      },
+      {
+        "label": "01:30 · 术士、低音轰鸣、大法师、狂热者",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=90"
+      },
+      {
+        "label": "01:32 · 灵巧、仁慈打击、缩小引擎、嗡嗡怪兽",
+        "time": 92,
+        "url": "https://www.bilibili.com/video/BV1rfkbzCES7/?t=92"
+      }
+    ],
+    "bvid": "BV1rfkbzCES7",
+    "hero": "巴德",
+    "imageTime": 90
+  },
+  {
+    "id": "bv1h6cwzlene-cd",
+    "title": "满级 E 和 W 约 10 秒，大法师返还 30%",
+    "summary": "满级 E 和 W 基础 CD 都是 10 秒左右。放任意技能，返还另一个技能 30% 基础 CD。单大法师要 180 技能急速，术士加大法师只要 140。W 吃 +200% 攻击力和 +150% AP。",
+    "category": "机制",
+    "tags": [
+      "飞机",
+      "库奇",
+      "Corki",
+      "大法师",
+      "术士",
+      "180",
+      "140",
+      "W",
+      "E",
+      "30%"
+    ],
+    "time": 18,
+    "timeLabel": "00:18–00:46",
+    "image": "assets/frames/bv1h6cwzlene-cd.webp",
+    "fullImage": "assets/frames/bv1h6cwzlene-cd.jpg",
+    "sections": [
+      {
+        "heading": "基础冷却和返还",
+        "text": "00:18 字幕是「飞机的 满级 E 和 W 基础 CD 都是 10S 左右」。00:22「放任意技能，返还另一个技能 30% 基础 CD」。"
+      },
+      {
+        "heading": "两档急速",
+        "text": "00:26「单大法师的情况下：只需要 180CD 就能成型」。00:28「如果是术士+大法师 只需要 140CD 就可以成型」。180、140 按字幕，未做当前版本实测。"
+      },
+      {
+        "heading": "W 的加成",
+        "text": "00:40「因为 W 吃 +200% 攻击力加成」。00:42「+150% AP 加成的魔法伤害」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:18 · 满级 E 和 W 基础 CD 都是 10 秒左右",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=18"
+      },
+      {
+        "label": "00:22 · 返还另一个技能 30% 基础 CD",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=22"
+      },
+      {
+        "label": "00:26 · 单大法师只需要 180CD",
+        "time": 26,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=26"
+      },
+      {
+        "label": "00:28 · 术士加大法师只需要 140CD",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=28"
+      },
+      {
+        "label": "00:40 · W 吃 +200% 攻击力加成",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=40"
+      },
+      {
+        "label": "00:42 · +150% AP 加成的魔法伤害",
+        "time": 42,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=42"
+      }
+    ],
+    "bvid": "BV1h6CWzLENE",
+    "hero": "飞机",
+    "imageTime": 40
+  },
+  {
+    "id": "bv1h6cwzlene-build",
+    "title": "先 AD 过渡，三件蓝量装不补未打出的全名",
+    "summary": "前期可尝试守护者之刃、魔切、无穷饥渴，正常玩 AD 飞机。随后补大天使、蜕生、青龙刀。蜕生可以直接增加 W 的伤害。后期可以把守护者换成面具。",
+    "category": "出装",
+    "tags": [
+      "飞机",
+      "库奇",
+      "守护者之刃",
+      "魔切",
+      "无穷饥渴",
+      "大天使",
+      "蜕生",
+      "青龙刀",
+      "面具",
+      "饭盒",
+      "清晰术"
+    ],
+    "time": 34,
+    "timeLabel": "00:34–01:06",
+    "image": "assets/frames/bv1h6cwzlene-build.webp",
+    "fullImage": "assets/frames/bv1h6cwzlene-build.jpg",
+    "sections": [
+      {
+        "heading": "过渡和补装",
+        "text": "00:34 字幕点名守护者之刃、魔切、无穷饥渴。00:36「正常玩 AD 飞机过渡」。00:38「直接补出 大天使、蜕生、青龙刀」。00:48「蜕生可以直接增加 W 的伤害」。00:50「后期 CD 够了 可以把守护者 换成面具」。"
+      },
+      {
+        "heading": "大法师拿得早",
+        "text": "00:56「大法师拿得早，直接堆三件蓝量装备」。三件蓝量装没有逐件打出全名，不补。01:00「再接无穷饥渴、青龙刀、饭盒」。01:06 字幕还提醒召唤师技能记得带清晰术。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:34 · 守护者之刃、魔切、无穷饥渴",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=34"
+      },
+      {
+        "label": "00:38 · 大天使、蜕生、青龙刀",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=38"
+      },
+      {
+        "label": "00:48 · 蜕生可以直接增加 W 的伤害",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=48"
+      },
+      {
+        "label": "00:50 · 守护者换成面具",
+        "time": 50,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=50"
+      },
+      {
+        "label": "00:56 · 直接堆三件蓝量装备",
+        "time": 56,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=56"
+      },
+      {
+        "label": "01:00 · 再接无穷饥渴、青龙刀、饭盒",
+        "time": 60,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=60"
+      }
+    ],
+    "bvid": "BV1h6CWzLENE",
+    "hero": "飞机",
+    "imageTime": 38
+  },
+  {
+    "id": "bv1h6cwzlene-hexes",
+    "title": "大法师、术士、低音轰鸣、回归基本功",
+    "summary": "核心是这四张。备选是王冠之重、缩小引擎、无限循环往复、亮剑。所有 CD 类海克斯都可以搭配。可以联动星蚀，后期靠无穷饥渴转 CD。",
+    "category": "海克斯",
+    "tags": [
+      "飞机",
+      "大法师",
+      "术士",
+      "低音轰鸣",
+      "回归基本功",
+      "王冠之重",
+      "缩小引擎",
+      "无限循环往复",
+      "亮剑",
+      "星蚀",
+      "无穷饥渴"
+    ],
+    "time": 68,
+    "timeLabel": "01:08–01:22",
+    "image": "assets/frames/bv1h6cwzlene-hexes.webp",
+    "fullImage": "assets/frames/bv1h6cwzlene-hexes.jpg",
+    "sections": [
+      {
+        "heading": "核心和备选",
+        "text": "01:08 字幕是「大法师、术士、低音轰鸣、回归基本功」。01:12「王冠之重、缩小引擎、无限循环往复、亮剑」。01:14「所有 CD 类海克斯都可以搭配」。"
+      },
+      {
+        "heading": "星蚀和转 CD",
+        "text": "01:20「可以联动星蚀」。01:22「后期靠无穷饥渴转 CD」。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:08 · 大法师、术士、低音轰鸣、回归基本功",
+        "time": 68,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=68"
+      },
+      {
+        "label": "01:12 · 王冠之重、缩小引擎、无限循环往复、亮剑",
+        "time": 72,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=72"
+      },
+      {
+        "label": "01:14 · 所有 CD 类海克斯都可以搭配",
+        "time": 74,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=74"
+      },
+      {
+        "label": "01:20 · 可以联动星蚀",
+        "time": 80,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=80"
+      },
+      {
+        "label": "01:22 · 后期靠无穷饥渴转 CD",
+        "time": 82,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=82"
+      }
+    ],
+    "bvid": "BV1h6CWzLENE",
+    "hero": "飞机",
+    "imageTime": 68
+  },
+  {
+    "id": "bv1h6cwzlene-pace",
+    "title": "火要铺得又多又长就慢按 EW",
+    "summary": "想要火铺得多而且长，就慢按 EW 互刷。只想无脑飞，就一直按。一直按的时候，字幕后句提到小飞，火的面积会少很多。",
+    "category": "操作",
+    "tags": [
+      "飞机",
+      "库奇",
+      "EW",
+      "慢按",
+      "小飞",
+      "大法师"
+    ],
+    "time": 88,
+    "timeLabel": "01:28–01:34",
+    "image": "assets/frames/bv1h6cwzlene-pace.webp",
+    "fullImage": "assets/frames/bv1h6cwzlene-pace.jpg",
+    "sections": [
+      {
+        "heading": "两种按法",
+        "text": "01:28「如果想要火铺的多而且长」。01:30「我们就可以通过慢按 EW 互刷」。01:32「如果只想无脑飞 就一直按」。01:34 字幕后句提到小飞，火的面积会少很多。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:28 · 如果想要火铺的多而且长",
+        "time": 88,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=88"
+      },
+      {
+        "label": "01:30 · 慢按 EW 互刷",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=90"
+      },
+      {
+        "label": "01:32 · 只想无脑飞就一直按",
+        "time": 92,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=92"
+      },
+      {
+        "label": "01:34 · 小飞，火的面积会少很多",
+        "time": 94,
+        "url": "https://www.bilibili.com/video/BV1h6CWzLENE/?t=94"
+      }
+    ],
+    "bvid": "BV1h6CWzLENE",
+    "hero": "飞机",
+    "imageTime": 90
+  },
+  {
+    "id": "bv15kcczgeyf-mini-w",
+    "title": "小纳尔满级 W 每三下打 14% 最大生命",
+    "summary": "满级 W 自带目标 14% 最大生命值的魔法伤害，每 3 下触发。肉纳尔配霸王血铠，中期冲到 5.0 攻速。变回小纳尔的一刻打团，疲劳期用嗡嗡怪兽，并可联动伤不过三。",
+    "category": "机制",
+    "tags": [
+      "纳尔",
+      "Gnar",
+      "小纳尔",
+      "嗡嗡怪兽",
+      "伤不过三",
+      "霸王血铠",
+      "14%",
+      "5.0攻速",
+      "W"
+    ],
+    "time": 4,
+    "timeLabel": "00:04–00:46",
+    "image": "assets/frames/bv15kcczgeyf-mini-w.webp",
+    "fullImage": "assets/frames/bv15kcczgeyf-mini-w.jpg",
+    "sections": [
+      {
+        "heading": "W 和攻速",
+        "text": "00:04「14 分钟 3 件套」。00:06、00:20 都在说轻松接近或冲到 5.0 攻速。00:14「小纳尔的满级 W 自带目标 14% 最大生命值的魔法伤害」。00:16「每 3 下触发」。00:18「此时我们玩肉纳尔，配上霸王血铠」。"
+      },
+      {
+        "heading": "变大再变小",
+        "text": "00:22「我们先主动快速变大」。00:24「等大纳尔持续时间结束」。00:26「变回小纳尔的一刻直接打团」。00:28「纳尔大变小之后有一段疲劳期」。00:30「这段时间是拿不到怒气的」。00:32「此时我们搭配嗡嗡怪兽」。"
+      },
+      {
+        "heading": "伤不过三",
+        "text": "00:40「如果在此时还能联动到 伤不过三」。00:46「第三下打出真伤，还能永久叠加真伤层数」。同一个英雄连续普攻按已核对口径保留。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:04 · 14 分钟 3 件套",
+        "time": 4,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=4"
+      },
+      {
+        "label": "00:14 · 满级 W 自带 14% 最大生命值的魔法伤害",
+        "time": 14,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=14"
+      },
+      {
+        "label": "00:16 · 每 3 下触发",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=16"
+      },
+      {
+        "label": "00:26 · 变回小纳尔的一刻直接打团",
+        "time": 26,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=26"
+      },
+      {
+        "label": "00:32 · 疲劳期搭配嗡嗡怪兽",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=32"
+      },
+      {
+        "label": "00:46 · 第三下真伤，永久叠加",
+        "time": 46,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=46"
+      }
+    ],
+    "bvid": "BV15KCCzgEYF",
+    "hero": "纳尔",
+    "imageTime": 14
+  },
+  {
+    "id": "bv15kcczgeyf-hexes",
+    "title": "嗡嗡怪兽、伤不过三、钢化你心、歌利亚巨人",
+    "summary": "完美海克斯是这四张。备选是科学狂人、小蜜蜂、重量级打手。只要是坦克类都可以搭配。",
+    "category": "海克斯",
+    "tags": [
+      "纳尔",
+      "嗡嗡怪兽",
+      "伤不过三",
+      "钢化你心",
+      "歌利亚巨人",
+      "科学狂人",
+      "小蜜蜂",
+      "重量级打手"
+    ],
+    "time": 62,
+    "timeLabel": "01:00–01:08",
+    "image": "assets/frames/bv15kcczgeyf-hexes.webp",
+    "fullImage": "assets/frames/bv15kcczgeyf-hexes.jpg",
+    "sections": [
+      {
+        "heading": "完美和备选",
+        "text": "01:00「完美海克斯推荐」。01:02「嗡嗡怪兽、伤不过三、钢化你心、歌利亚巨人」。01:04「备选海克斯」。01:06「科学狂人、小蜜蜂、重量级打手」。01:08「只要是坦克类 都可以搭配」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:02 · 嗡嗡怪兽、伤不过三、钢化你心、歌利亚巨人",
+        "time": 62,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=62"
+      },
+      {
+        "label": "01:06 · 科学狂人、小蜜蜂、重量级打手",
+        "time": 66,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=66"
+      },
+      {
+        "label": "01:08 · 坦克类都可以搭配",
+        "time": 68,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=68"
+      }
+    ],
+    "bvid": "BV15KCCzgEYF",
+    "hero": "纳尔",
+    "imageTime": 62
+  },
+  {
+    "id": "bv15kcczgeyf-build",
+    "title": "两套图标不补全名，坦克升级心之钢",
+    "summary": "「出装直接来这两套」没有打出全名。坦克多就升级心之钢，脆皮多就升级无穷饥渴。",
+    "category": "出装",
+    "tags": [
+      "纳尔",
+      "心之钢",
+      "无穷饥渴",
+      "霸王血铠",
+      "嗡嗡怪兽"
+    ],
+    "time": 70,
+    "timeLabel": "01:10–01:16",
+    "image": "assets/frames/bv15kcczgeyf-build.webp",
+    "fullImage": "assets/frames/bv15kcczgeyf-build.jpg",
+    "sections": [
+      {
+        "heading": "按对面选升级",
+        "text": "01:10「出装直接来这两套」，图标没有全名，不补。01:12「坦克多 就升级心之钢」。01:14「脆皮多我们就升级无穷饥渴」。霸王血铠是前面点过名的肉纳尔装备，不从这两套图标再猜其他成装。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:10 · 出装直接来这两套",
+        "time": 70,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=70"
+      },
+      {
+        "label": "01:12 · 坦克多就升级心之钢",
+        "time": 72,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=72"
+      },
+      {
+        "label": "01:14 · 脆皮多就升级无穷饥渴",
+        "time": 74,
+        "url": "https://www.bilibili.com/video/BV15KCCzgEYF/?t=74"
+      }
+    ],
+    "bvid": "BV15KCCzgEYF",
+    "hero": "纳尔",
+    "imageTime": 72
+  },
+  {
+    "id": "bv1mccvzreff-resist",
+    "title": "豪猪吃 125% 额外双抗，低血翻倍到 32%",
+    "summary": "豪猪吃 125% 额外双抗。波比 W 被动获得 16% 百分比双抗，生命值低于 40% 时翻倍到 32%。W 加速并限制位移，E 贴脸，Q 减速。",
+    "category": "机制",
+    "tags": [
+      "波比",
+      "Poppy",
+      "豪猪",
+      "125%",
+      "16%",
+      "32%",
+      "40%",
+      "W",
+      "E",
+      "Q"
+    ],
+    "time": 16,
+    "timeLabel": "00:16–00:48",
+    "image": "assets/frames/bv1mccvzreff-resist.webp",
+    "fullImage": "assets/frames/bv1mccvzreff-resist.jpg",
+    "sections": [
+      {
+        "heading": "双抗数字",
+        "text": "00:16 字幕是「豪猪：吃 125% 额外双抗加成」。00:26 起讲波比 W 被动。00:28「获得 16% 的双抗加成」。00:30「生命值低于 40%，加成翻倍」。00:32「直接拿到 32% 的双抗加成」。数字按字幕，未做当前版本实测。"
+      },
+      {
+        "heading": "三个技能怎么配合",
+        "text": "00:46「波比的 W 加速+限制位移」。00:48「和 E 技能贴脸，Q 技能减速」。用来贴着出豪猪的范围伤害。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 豪猪吃 125% 额外双抗加成",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=16"
+      },
+      {
+        "label": "00:28 · 获得 16% 的双抗加成",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=28"
+      },
+      {
+        "label": "00:30 · 生命值低于 40%，加成翻倍",
+        "time": 30,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=30"
+      },
+      {
+        "label": "00:32 · 32% 的双抗加成",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=32"
+      },
+      {
+        "label": "00:48 · E 贴脸，Q 减速",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=48"
+      }
+    ],
+    "bvid": "BV1McCvzrEfF",
+    "hero": "波比",
+    "imageTime": 28
+  },
+  {
+    "id": "bv1mccvzreff-hexes",
+    "title": "坚定风采、坚不可破、秘术卫士",
+    "summary": "补强是这三张。推荐列表还有泰坦的坚决、大师铸就、巨人杀手，以及小丑学院、俯冲轰炸、装甲冲击。双抗类都可以搭配。",
+    "category": "海克斯",
+    "tags": [
+      "波比",
+      "豪猪",
+      "坚定风采",
+      "坚不可破",
+      "秘术卫士",
+      "泰坦的坚决",
+      "大师铸就",
+      "巨人杀手",
+      "小丑学院",
+      "俯冲轰炸",
+      "装甲冲击"
+    ],
+    "time": 22,
+    "timeLabel": "00:22–01:28",
+    "image": "assets/frames/bv1mccvzreff-hexes.webp",
+    "fullImage": "assets/frames/bv1mccvzreff-hexes.jpg",
+    "sections": [
+      {
+        "heading": "补强和推荐",
+        "text": "00:22 字幕是「坚定风采、坚不可破、秘术卫士」。01:18 完美推荐把豪猪和这三张放在一起。01:22「泰坦的坚决、大师铸就、巨人杀手」。01:24「小丑学院、俯冲轰炸、装甲冲击」。01:28「所有加双抗的海克斯都可以搭配」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:22 · 坚定风采、坚不可破、秘术卫士",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=22"
+      },
+      {
+        "label": "01:22 · 泰坦的坚决、大师铸就、巨人杀手",
+        "time": 82,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=82"
+      },
+      {
+        "label": "01:24 · 小丑学院、俯冲轰炸、装甲冲击",
+        "time": 84,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=84"
+      },
+      {
+        "label": "01:28 · 双抗类海克斯都可以搭配",
+        "time": 88,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=88"
+      }
+    ],
+    "bvid": "BV1McCvzrEfF",
+    "hero": "波比",
+    "imageTime": 22
+  },
+  {
+    "id": "bv1mccvzreff-build",
+    "title": "不需要心之钢，无脑堆双抗",
+    "summary": "出装图没有逐件全名。不需要出心之钢。命运之武器联动秘术卫士走魔抗，联动坚不可破升级反甲。",
+    "category": "出装",
+    "tags": [
+      "波比",
+      "心之钢",
+      "命运之武器",
+      "秘术卫士",
+      "坚不可破",
+      "反甲",
+      "双抗"
+    ],
+    "time": 90,
+    "timeLabel": "01:30–01:46",
+    "image": "assets/frames/bv1mccvzreff-build.webp",
+    "fullImage": "assets/frames/bv1mccvzreff-build.jpg",
+    "sections": [
+      {
+        "heading": "不补六件全名",
+        "text": "01:30 字幕是「出装直接来这套」。图标没有逐件打出全名，不补。01:44「这套玩法不需要出心之钢」。01:46「无脑堆双抗就行」。"
+      },
+      {
+        "heading": "命运之武器两条",
+        "text": "01:32「如果拿到命运之武器」。01:36「联动秘术卫士，升级魔抗」。01:38「联动坚不可破，升级反甲」。魔抗装只记到这个方向，不把没打出的成装名补上。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:30 · 出装直接来这套",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=90"
+      },
+      {
+        "label": "01:36 · 联动秘术卫士升级魔抗",
+        "time": 96,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=96"
+      },
+      {
+        "label": "01:38 · 联动坚不可破升级反甲",
+        "time": 98,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=98"
+      },
+      {
+        "label": "01:44 · 不需要出心之钢",
+        "time": 104,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=104"
+      },
+      {
+        "label": "01:46 · 无脑堆双抗",
+        "time": 106,
+        "url": "https://www.bilibili.com/video/BV1McCvzrEfF/?t=106"
+      }
+    ],
+    "bvid": "BV1McCvzrEfF",
+    "hero": "波比",
+    "imageTime": 96
+  },
+  {
+    "id": "bv1r9kfzbenx-haste",
+    "title": "振刀瑞文：术士后约 140，单大法师约 190",
+    "summary": "片内自称振刀瑞文，不是已上线的无限放屁瑞雯。大法师返还另一个技能 30% 基础 CD。拿到术士后成型 CD 约 140；单大法师的字幕是堆到 190 左右。",
+    "category": "机制",
+    "tags": [
+      "锐雯",
+      "瑞雯",
+      "Riven",
+      "振刀瑞文",
+      "大法师",
+      "术士",
+      "140",
+      "190",
+      "30%"
+    ],
+    "time": 16,
+    "timeLabel": "00:16–00:34",
+    "image": "assets/frames/bv1r9kfzbenx-haste.webp",
+    "fullImage": "assets/frames/bv1r9kfzbenx-haste.jpg",
+    "sections": [
+      {
+        "heading": "不是旧的那套瑞雯",
+        "text": "00:16 字幕是「今天给大家分享如何快速成型振刀瑞文」。与已上线「无限放屁瑞雯」BV1EiJo6CEfT 不是同一套，这里单独新增。"
+      },
+      {
+        "heading": "两档 CD",
+        "text": "00:24「释放任意技能，返还另一个技能 30% 基础 CD」。00:28「成型条件：把 CD 堆积到 190 左右」，下一句是可以稳定无限 EW。00:32「如果拿到了：术士」。00:34「只需要 CD 来到 140 左右」。190 和 140 按各自那句字幕，未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 快速成型振刀瑞文",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=16"
+      },
+      {
+        "label": "00:24 · 返还另一个技能 30% 基础 CD",
+        "time": 24,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=24"
+      },
+      {
+        "label": "00:28 · 把 CD 堆积到 190 左右",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=28"
+      },
+      {
+        "label": "00:34 · 拿到术士后 CD 来到 140 左右",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=34"
+      }
+    ],
+    "bvid": "BV1r9kfzbEnX",
+    "hero": "锐雯",
+    "imageTime": 34
+  },
+  {
+    "id": "bv1r9kfzbenx-hexes",
+    "title": "E 触发大地苏醒，W 控住后吃满地裂",
+    "summary": "核心是大法师、术士、低音轰鸣、大地苏醒。E 位移触发大地苏醒，W 控住敌人后吃满地裂。备选是巨像的勇气、扇巴掌、无限循环往复、回归基本功。",
+    "category": "海克斯",
+    "tags": [
+      "锐雯",
+      "振刀瑞文",
+      "大法师",
+      "术士",
+      "低音轰鸣",
+      "大地苏醒",
+      "巨像的勇气",
+      "扇巴掌",
+      "无限循环往复",
+      "回归基本功",
+      "地裂"
+    ],
+    "time": 66,
+    "timeLabel": "01:06–01:20",
+    "image": "assets/frames/bv1r9kfzbenx-hexes.webp",
+    "fullImage": "assets/frames/bv1r9kfzbenx-hexes.jpg",
+    "sections": [
+      {
+        "heading": "大地苏醒和地裂",
+        "text": "01:06「像我们这把天胡搭配到了 大地苏醒」。E 位移触发大地苏醒。01:10「W 控住敌人，直接吃满 地裂的伤害」。"
+      },
+      {
+        "heading": "清单",
+        "text": "01:16「大法师 + 术士 + 低音轰鸣 + 大地苏醒」。01:18 备选是「巨像的勇气、扇巴掌、无限循环往复、回归基本功」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:06 · 大地苏醒",
+        "time": 66,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=66"
+      },
+      {
+        "label": "01:10 · W 控住敌人，吃满地裂的伤害",
+        "time": 70,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=70"
+      },
+      {
+        "label": "01:16 · 大法师、术士、低音轰鸣、大地苏醒",
+        "time": 76,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=76"
+      },
+      {
+        "label": "01:18 · 巨像的勇气、扇巴掌、无限循环往复、回归基本功",
+        "time": 78,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=78"
+      }
+    ],
+    "bvid": "BV1r9kfzbEnX",
+    "hero": "锐雯",
+    "imageTime": 76
+  },
+  {
+    "id": "bv1r9kfzbenx-build",
+    "title": "守护者之刃、狂妄、死亡之舞，后期可换红穿",
+    "summary": "前期这三件，后续无穷饥渴、青龙刀，最后水银鞋。后期可以把守护者换成红穿。续航靠死舞流血和无限刷盾。",
+    "category": "出装",
+    "tags": [
+      "锐雯",
+      "振刀瑞文",
+      "守护者之刃",
+      "狂妄",
+      "死亡之舞",
+      "无穷饥渴",
+      "青龙刀",
+      "水银鞋",
+      "红穿",
+      "星蚀"
+    ],
+    "time": 38,
+    "timeLabel": "00:38–01:28",
+    "image": "assets/frames/bv1r9kfzbenx-build.webp",
+    "fullImage": "assets/frames/bv1r9kfzbenx-build.jpg",
+    "sections": [
+      {
+        "heading": "点了名的装备",
+        "text": "00:38「前期三件套：守护者之刃 + 狂妄 + 死亡之舞」。00:42「后续补上无穷饥渴、青龙刀」。00:58「最后补出一件水银鞋」。01:02「后期可以把守护者换成红穿就行」。"
+      },
+      {
+        "heading": "续航和星蚀",
+        "text": "00:50「靠着死舞流血效果+自己无限刷盾」。01:24 如果拿到命运之武器，字幕说可以直接升级星蚀。01:28「后面攻击力还能被无穷饥渴转化成 CD」。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:38 · 守护者之刃 + 狂妄 + 死亡之舞",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=38"
+      },
+      {
+        "label": "00:42 · 无穷饥渴、青龙刀",
+        "time": 42,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=42"
+      },
+      {
+        "label": "00:50 · 死舞流血和无限刷盾",
+        "time": 50,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=50"
+      },
+      {
+        "label": "00:58 · 水银鞋",
+        "time": 58,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=58"
+      },
+      {
+        "label": "01:02 · 守护者换成红穿",
+        "time": 62,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=62"
+      },
+      {
+        "label": "01:26 · 命运之武器升级星蚀",
+        "time": 86,
+        "url": "https://www.bilibili.com/video/BV1r9kfzbEnX/?t=86"
+      }
+    ],
+    "bvid": "BV1r9kfzbEnX",
+    "hero": "锐雯",
+    "imageTime": 38
+  },
+  {
+    "id": "bv17vywzaegq-ew",
+    "title": "满级 E、一级 W，术士加大法师约 130 急速",
+    "summary": "加点满级 E、一级 W。满级 E 原始 CD 约 14 秒，一级 W 约 13 秒。单大法师堆到 180 左右，术士加大法师只要 130 左右。W 是混伤，AD 和法强都能吃。",
+    "category": "机制",
+    "tags": [
+      "斯莫德",
+      "小火龙",
+      "Smolder",
+      "大法师",
+      "术士",
+      "E",
+      "W",
+      "180",
+      "130",
+      "14秒",
+      "13秒"
+    ],
+    "time": 16,
+    "timeLabel": "00:16–00:42",
+    "image": "assets/frames/bv17vywzaegq-ew.webp",
+    "fullImage": "assets/frames/bv17vywzaegq-ew.jpg",
+    "sections": [
+      {
+        "heading": "加点和原始 CD",
+        "text": "00:16「最重要的加点：满级 E 一级 W」。00:20「原始 CD 是：14S 左右」，说的是满级 E。00:22「一级 W：13S 左右 两个技能 CD 接近」。"
+      },
+      {
+        "heading": "两档成型",
+        "text": "00:24「单大法师的情况下」。00:26「成型条件：把 CD 堆叠到 180 左右就可以成型」。00:28「如果是术士+大法师的情况下」。00:30「成型条件：CD 只需要 130 左右」。00:40「因为本身 W 是混伤」。00:42「AD、法强 全部都能吃到」。数值按字幕，未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 满级 E，一级 W",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=16"
+      },
+      {
+        "label": "00:20 · 满级 E 原始 CD 约 14 秒",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=20"
+      },
+      {
+        "label": "00:22 · 一级 W 约 13 秒",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=22"
+      },
+      {
+        "label": "00:26 · 单大法师 180 左右",
+        "time": 26,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=26"
+      },
+      {
+        "label": "00:30 · 术士加大法师 130 左右",
+        "time": 30,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=30"
+      },
+      {
+        "label": "00:42 · W 是混伤，AD 和法强都能吃",
+        "time": 42,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=42"
+      }
+    ],
+    "bvid": "BV17vywzAEGQ",
+    "hero": "斯莫德",
+    "imageTime": 20
+  },
+  {
+    "id": "bv17vywzaegq-build",
+    "title": "守护者之刃、魔切、青龙刀，成型早可换冰甲",
+    "summary": "前期这三件，再补大天使、无穷饥渴、蜕生。CD 成型早可以把守护者换成冰甲，继续叠蓝，也可以带清晰术。",
+    "category": "出装",
+    "tags": [
+      "斯莫德",
+      "小火龙",
+      "守护者之刃",
+      "魔切",
+      "青龙刀",
+      "大天使",
+      "无穷饥渴",
+      "蜕生",
+      "冰甲",
+      "清晰术"
+    ],
+    "time": 34,
+    "timeLabel": "00:32–00:54",
+    "image": "assets/frames/bv17vywzaegq-build.webp",
+    "fullImage": "assets/frames/bv17vywzaegq-build.jpg",
+    "sections": [
+      {
+        "heading": "顺序",
+        "text": "00:32 起讲前期出装。00:34「守护者之刃 + 魔切 + 青龙刀」。00:36「正常玩 AD 小火龙稳定叠成」。00:38「我们开始补：大天使、无穷饥渴、蜕生」。"
+      },
+      {
+        "heading": "换冰甲",
+        "text": "00:48「可以把 守护者 换成 冰甲 继续叠蓝」。00:54「也可以直接带清晰术进游戏」。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:34 · 守护者之刃 + 魔切 + 青龙刀",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=34"
+      },
+      {
+        "label": "00:38 · 大天使、无穷饥渴、蜕生",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=38"
+      },
+      {
+        "label": "00:48 · 守护者换成冰甲",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=48"
+      },
+      {
+        "label": "00:54 · 也可以带清晰术",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=54"
+      }
+    ],
+    "bvid": "BV17vywzAEGQ",
+    "hero": "斯莫德",
+    "imageTime": 34
+  },
+  {
+    "id": "bv17vywzaegq-turret",
+    "title": "反冲无限开炮，找墙或塔当炮台",
+    "summary": "联动 W 的反冲时，无限开炮同时可以无限位移。找墙体或者防御塔，化身无限炮台。EW 没有延迟，镜头跟不上就按 Y 锁定。",
+    "category": "操作",
+    "tags": [
+      "斯莫德",
+      "小火龙",
+      "反冲",
+      "无限位移",
+      "炮台",
+      "Y键",
+      "EW",
+      "防御塔"
+    ],
+    "time": 58,
+    "timeLabel": "00:58–01:16",
+    "image": "assets/frames/bv17vywzaegq-turret.webp",
+    "fullImage": "assets/frames/bv17vywzaegq-turret.jpg",
+    "sections": [
+      {
+        "heading": "开炮和位移",
+        "text": "00:58「如果联动到 W 的反冲」。01:00「无限开炮的同时，还可以无限位移」。01:04「这里可以找一个墙体或者防御塔」。01:08「直接化身无限炮台」。01:10「而且 小火龙的 EW 没有延迟」。"
+      },
+      {
+        "heading": "镜头",
+        "text": "01:14「如果喜欢到处飞，但是镜头跟不上」。01:16「我们可以按 Y 把镜头锁定」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:58 · 联动 W 的反冲",
+        "time": 58,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=58"
+      },
+      {
+        "label": "01:00 · 无限开炮，同时无限位移",
+        "time": 60,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=60"
+      },
+      {
+        "label": "01:04 · 找墙体或者防御塔",
+        "time": 64,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=64"
+      },
+      {
+        "label": "01:10 · EW 没有延迟",
+        "time": 70,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=70"
+      },
+      {
+        "label": "01:16 · 按 Y 把镜头锁定",
+        "time": 76,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=76"
+      }
+    ],
+    "bvid": "BV17vywzAEGQ",
+    "hero": "斯莫德",
+    "imageTime": 76
+  },
+  {
+    "id": "bv17vywzaegq-hexes",
+    "title": "大法师、术士、多重射击、反冲",
+    "summary": "核心是这四张。备选是狙神飞星、缩小引擎、无限循环往复、回归基本功。命运之武器可以升级星蚀。后期无穷饥渴转 CD，也可以把大招压到 7 秒一个。",
+    "category": "海克斯",
+    "tags": [
+      "斯莫德",
+      "小火龙",
+      "大法师",
+      "术士",
+      "多重射击",
+      "反冲",
+      "狙神飞星",
+      "缩小引擎",
+      "无限循环往复",
+      "回归基本功",
+      "星蚀",
+      "低音轰鸣"
+    ],
+    "time": 86,
+    "timeLabel": "01:24–01:46",
+    "image": "assets/frames/bv17vywzaegq-hexes.webp",
+    "fullImage": "assets/frames/bv17vywzaegq-hexes.jpg",
+    "sections": [
+      {
+        "heading": "核心和备选",
+        "text": "01:24「完美海克斯推荐」。01:26「大法师、术士、多重射击、反冲」。01:28 备选是「狙神飞星、缩小引擎、无限循环往复、回归基本功」。"
+      },
+      {
+        "heading": "星蚀、转 CD、大招",
+        "text": "01:34「如果刷到命运之武器，可以直接升级星蚀」。01:38「后期通过 无穷饥渴转 CD」。01:42「后期也可以玩无限大招」。01:44「我们可以联动 低音轰鸣」。01:46「后期可以把大招弄到 7S 一个」。7 秒按字幕，未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:26 · 大法师、术士、多重射击、反冲",
+        "time": 86,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=86"
+      },
+      {
+        "label": "01:28 · 狙神飞星、缩小引擎、无限循环往复、回归基本功",
+        "time": 88,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=88"
+      },
+      {
+        "label": "01:34 · 命运之武器升级星蚀",
+        "time": 94,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=94"
+      },
+      {
+        "label": "01:38 · 无穷饥渴转 CD",
+        "time": 98,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=98"
+      },
+      {
+        "label": "01:46 · 大招弄到 7 秒一个",
+        "time": 106,
+        "url": "https://www.bilibili.com/video/BV17vywzAEGQ/?t=106"
+      }
+    ],
+    "bvid": "BV17vywzAEGQ",
+    "hero": "斯莫德",
+    "imageTime": 86
+  },
+  {
+    "id": "bv1ktyrzreuh-w-timer",
+    "title": "炮形态 W 期间切锤再切回，按下就读秒",
+    "summary": "炮形态开 W，要 A 完三下才会进入 CD，纯粹主义术士会有真空期。W 持续期间切锤再切回炮，W 按下就进入读秒，状态栏消失前要续上。",
+    "category": "操作",
+    "tags": [
+      "杰斯",
+      "Jayce",
+      "炮形态",
+      "锤形态",
+      "W",
+      "纯粹主义术士",
+      "读秒",
+      "真空期"
+    ],
+    "time": 2,
+    "timeLabel": "00:02–00:24",
+    "image": "assets/frames/bv1ktyrzreuh-w-timer.webp",
+    "fullImage": "assets/frames/bv1ktyrzreuh-w-timer.jpg",
+    "sections": [
+      {
+        "heading": "真空期",
+        "text": "00:02「杰斯炮形态开 W」。00:04「要 A 完三下才会进入 CD」。00:06「纯粹主义术士就会有真空期」。"
+      },
+      {
+        "heading": "切形态读秒",
+        "text": "00:16「只需要炮形态开 W」。00:18「在 W 持续期间」。00:20「切锤形态然后再切回炮形态」。00:22「这样 W 按下就进入读秒（记得在状态栏 W 消失前续上）」。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:04 · 要 A 完三下才会进入 CD",
+        "time": 4,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=4"
+      },
+      {
+        "label": "00:06 · 纯粹主义术士就会有真空期",
+        "time": 6,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=6"
+      },
+      {
+        "label": "00:20 · 切锤形态然后再切回炮形态",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=20"
+      },
+      {
+        "label": "00:22 · W 按下就进入读秒",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=22"
+      }
+    ],
+    "bvid": "BV1KTyrzREuH",
+    "hero": "杰斯",
+    "imageTime": 22
+  },
+  {
+    "id": "bv1ktyrzreuh-qw-loop",
+    "title": "术士加大法师后，炮形态 Q 和 W 对刷",
+    "summary": "两张都拿到以后，用切形态的读秒，炮形态 Q 和 W 对刷，做成无限冲击波。不建议用 Q 和 E 对刷，加速门太多，可能吃掉加强炮。",
+    "category": "机制",
+    "tags": [
+      "杰斯",
+      "Jayce",
+      "纯粹主义术士",
+      "大法师",
+      "Q",
+      "W",
+      "E",
+      "无限冲击波",
+      "加速门",
+      "加强炮"
+    ],
+    "time": 32,
+    "timeLabel": "00:32–00:44",
+    "image": "assets/frames/bv1ktyrzreuh-qw-loop.webp",
+    "fullImage": "assets/frames/bv1ktyrzreuh-qw-loop.jpg",
+    "sections": [
+      {
+        "heading": "Q 和 W",
+        "text": "00:32「纯粹主义术士和大法师」。00:34 用刚才说的技巧。00:36「就可以炮形态 Q 和 W 对刷」。00:38「实现无限冲击波」。"
+      },
+      {
+        "heading": "不要 QE",
+        "text": "00:40「不建议用 Q 和 E 对刷」。00:42「加速门太多」。00:44「有可能会吃掉加强炮」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:32 · 纯粹主义术士和大法师",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=32"
+      },
+      {
+        "label": "00:36 · 炮形态 Q 和 W 对刷",
+        "time": 36,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=36"
+      },
+      {
+        "label": "00:38 · 实现无限冲击波",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=38"
+      },
+      {
+        "label": "00:40 · 不建议用 Q 和 E 对刷",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=40"
+      },
+      {
+        "label": "00:44 · 有可能会吃掉加强炮",
+        "time": 44,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=44"
+      }
+    ],
+    "bvid": "BV1KTyrzREuH",
+    "hero": "杰斯",
+    "imageTime": 36
+  },
+  {
+    "id": "bv1ktyrzreuh-order",
+    "title": "先术士，再拿珠光护手和单曲红人",
+    "summary": "这个顺序可以一炮秒人。先拿单曲红人再拿纯粹主义的话，W 被转化的 CD 不能被单曲红人吃到，开 W 只会减技能 CD。锻体锻攻速不增加增伤，只有锻技能急速可以。",
+    "category": "海克斯",
+    "tags": [
+      "杰斯",
+      "Jayce",
+      "纯粹主义术士",
+      "珠光护手",
+      "单曲红人",
+      "一炮秒",
+      "锻体锻攻速",
+      "锻技能急速",
+      "Q"
+    ],
+    "time": 56,
+    "timeLabel": "00:56–01:50",
+    "image": "assets/frames/bv1ktyrzreuh-order.webp",
+    "fullImage": "assets/frames/bv1ktyrzreuh-order.jpg",
+    "sections": [
+      {
+        "heading": "一炮秒的顺序",
+        "text": "00:56「只需要先拿到纯粹主义术士」。00:58「再拿下珠光护手和单曲红人」。01:02「这样就可以一炮秒人啦」。与已上线 BV1pTyvzhEw2 都讲拿取顺序，这一支是本片单独写的一炮秒，不并进旧卡。"
+      },
+      {
+        "heading": "顺序反了",
+        "text": "01:32「拿到的先后顺序也有讲究」。01:34「如果先拿单曲红人再拿纯粹主义」。01:40「那 W 被纯粹主义转化的 CD 就不能被单曲红人吃到」。01:42「开启 W 只会减技能 CD」。01:44「而且你锻体锻攻速」。01:46「也不会增加单曲红人的增伤」。01:50「只有锻技能急速可以」。"
+      },
+      {
+        "heading": "单曲红人怎么记",
+        "text": "01:34 同屏有单曲红人卡面。卡面全文不另猜。对照已上线杰斯卡 BV1pTyvzhEw2 已核对的说明：单曲红人让 Q 每拥有 100 技能急速提高 75% 伤害，同时 Q 不再正常受益于技能急速的减冷却。这一句是旧卡的核对说明，不当作本片新读出的卡面全文。未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:56 · 先拿到纯粹主义术士",
+        "time": 56,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=56"
+      },
+      {
+        "label": "00:58 · 再拿珠光护手和单曲红人",
+        "time": 58,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=58"
+      },
+      {
+        "label": "01:02 · 这样就可以一炮秒",
+        "time": 62,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=62"
+      },
+      {
+        "label": "01:34 · 如果先拿单曲红人再拿纯粹主义",
+        "time": 94,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=94"
+      },
+      {
+        "label": "01:40 · 转化的 CD 不能被单曲红人吃到",
+        "time": 100,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=100"
+      },
+      {
+        "label": "01:42 · 开启 W 只会减技能 CD",
+        "time": 102,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=102"
+      },
+      {
+        "label": "01:50 · 只有锻技能急速可以",
+        "time": 110,
+        "url": "https://www.bilibili.com/video/BV1KTyrzREuH/?t=110"
+      },
+      {
+        "label": "对照 · 已上线杰斯对单曲红人的核对说明",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1pTyvzhEw2/?t=18"
+      }
+    ],
+    "bvid": "BV1KTyrzREuH",
+    "hero": "杰斯",
+    "imageTime": 94
   }
 ];
