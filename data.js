@@ -20712,5 +20712,684 @@ window.IDEAS = [
     "bvid": "BV1VummzbE3f",
     "hero": "波比",
     "imageTime": 116
+  },
+  {
+    "id": "bv1kwmxzwekg-wr-augment",
+    "title": "冷知识：旋转至胜能强化阿狸的 W 和 R，数值强化补足伤害",
+    "summary": "开场点出冷知识：白银海克斯「旋转至胜」能强化阿狸的 W 和 R。作者说现在版本海克斯池子干净很多，阿狸数值被弥补，定位是高机动、有真伤、有加速、有控制、有回复。",
+    "category": "机制",
+    "tags": [
+      "阿狸",
+      "九尾妖狐",
+      "Ahri",
+      "旋转至胜",
+      "W",
+      "R",
+      "数值",
+      "海斗小课堂"
+    ],
+    "time": 1,
+    "timeLabel": "00:00–00:17",
+    "image": "assets/frames/bv1kwmxzwekg-wr-augment.webp",
+    "fullImage": "assets/frames/bv1kwmxzwekg-wr-augment.jpg",
+    "sections": [
+      {
+        "heading": "开场冷知识",
+        "text": "00:00 标题字是「海斗小课堂之阿狸」。00:01–00:04 烧录字幕是「冷知识旋转至致胜能强化我狸的W和R」，画面上方是「旋转至胜」图标加 W、R 两个技能图标；00:58 白银推荐字幕和卡面都写「旋转至胜」。这里按卡面和图鉴已有写法记作「旋转至胜」，「致胜」视为字幕用词。对 W、R 的具体强化数值原片没有给出。"
+      },
+      {
+        "heading": "为什么说阿狸王朝了",
+        "items": [
+          "00:05–00:06「在海斗没出之前我狸数值不够」",
+          "00:07–00:08「有海斗后数值不是问题」",
+          "00:09–00:10「之前版本我狸海克斯池子很杂」",
+          "00:11–00:12「现版本海克斯池子干净很多」",
+          "00:13–00:14「我狸真王朝了，数值被弥补」",
+          "00:15–00:18「高机动性有真伤有加速有控制有回复还有颜值」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:01 · 冷知识：旋转至致胜（卡面为旋转至胜）能强化阿狸的 W 和 R",
+        "time": 1,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=1"
+      },
+      {
+        "label": "00:13 · 我狸真王朝了，数值被弥补",
+        "time": 13,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=13"
+      },
+      {
+        "label": "00:15 · 高机动性有真伤有加速有控制有回复还有颜值",
+        "time": 15,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=15"
+      }
+    ],
+    "bvid": "BV1kWmXzWEKG",
+    "hero": "阿狸",
+    "imageTime": 1
+  },
+  {
+    "id": "bv1kwmxzwekg-play",
+    "title": "玩法：E 闪是唯一有难度的操作，E 能打断位移",
+    "summary": "玩法上作者只强调 E 闪是唯一有难度的操作。技能稍微捏一下，别丢得太随意，注意走位拉 Q；平时用 Q 清线，E 命中敌人再打一套，并提醒 E 能打断位移。",
+    "category": "操作",
+    "tags": [
+      "阿狸",
+      "九尾妖狐",
+      "Ahri",
+      "E闪",
+      "E",
+      "Q",
+      "打断位移",
+      "清线"
+    ],
+    "time": 25,
+    "timeLabel": "00:19–00:28",
+    "image": "assets/frames/bv1kwmxzwekg-play.webp",
+    "fullImage": "assets/frames/bv1kwmxzwekg-play.jpg",
+    "sections": [
+      {
+        "heading": "操作要点",
+        "items": [
+          "00:19–00:21「玩法方面：E闪是唯一有难度的操作」",
+          "00:22–00:23「技能稍微捏一下，别丢的太随意」",
+          "00:24「一定要注意走位拉Q」",
+          "00:25–00:27「没事就Q清线，E中人就打一套」",
+          "00:28「E是能打断位移的要记住」"
+        ]
+      },
+      {
+        "heading": "核对说明",
+        "text": "早间待审稿把 00:28 的截图标成起步出装，实际画面字幕是「E是能打断位移的要记住」，出装从 00:29 才开始讲。"
+      },
+      {
+        "heading": "加点",
+        "text": "原片没有口述开局或完整加点顺序，这里不补。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:19 · 玩法方面：E闪是唯一有难度的操作",
+        "time": 19,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=19"
+      },
+      {
+        "label": "00:22 · 技能稍微捏一下，别丢的太随意",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=22"
+      },
+      {
+        "label": "00:24 · 一定要注意走位拉Q",
+        "time": 24,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=24"
+      },
+      {
+        "label": "00:25 · 没事就Q清线，E中人就打一套",
+        "time": 25,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=25"
+      },
+      {
+        "label": "00:28 · E是能打断位移的要记住",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=28"
+      }
+    ],
+    "bvid": "BV1kWmXzWEKG",
+    "hero": "阿狸",
+    "imageTime": 27
+  },
+  {
+    "id": "bv1kwmxzwekg-build",
+    "title": "出装：出门章节，火炬、影焰、法穿棒，帽子，金身或女妖",
+    "summary": "出门买章节，第一件火炬，觉得残疫更好可以换残疫，但别出卢登。第二件影焰，第三件法穿棒，真缺 CD 酌情换蜕生。第四件一般帽子，第五件金身、女妖二选一，生存压力大可以提前。鞋子法穿鞋，对面陀螺多换吸血鞋。",
+    "category": "出装",
+    "tags": [
+      "阿狸",
+      "九尾妖狐",
+      "Ahri",
+      "章节",
+      "火炬",
+      "残疫",
+      "卢登",
+      "影焰",
+      "法穿棒",
+      "蜕生",
+      "帽子",
+      "金身",
+      "女妖",
+      "法穿鞋",
+      "吸血鞋"
+    ],
+    "time": 29,
+    "timeLabel": "00:29–00:48",
+    "image": "assets/frames/bv1kwmxzwekg-build.webp",
+    "fullImage": "assets/frames/bv1kwmxzwekg-build.jpg",
+    "sections": [
+      {
+        "heading": "起步和第一件",
+        "items": [
+          "00:29–00:31「出装方面，出门买章节，第一件火炬」",
+          "00:32「火炬清线快」",
+          "00:33–00:34「阿狸很容易蹭满火炬被动的法强提升」",
+          "00:35–00:36「你认为残疫更好那就出残疫」",
+          "00:37「但是别出卢登」"
+        ]
+      },
+      {
+        "heading": "第二、三件和鞋子",
+        "items": [
+          "00:38–00:39「第二件影焰，第三件法穿棒」",
+          "00:40–00:41「真缺CD酌情蜕生」",
+          "00:42–00:43「鞋子法穿鞋，陀螺多吸血鞋」"
+        ]
+      },
+      {
+        "heading": "第四、五件",
+        "items": [
+          "00:44「第四件一般帽子」",
+          "00:45–00:46「第五件金身女妖二选一」",
+          "00:47–00:48「如果生存压力大，金身女妖可以提前」"
+        ]
+      },
+      {
+        "heading": "名称口径",
+        "text": "以上装备名都按原片字幕简称记录，例如「章节」「火炬」「法穿棒」「帽子」「金身」「女妖」「吸血鞋」。视频简介文字与这段字幕一致。「吸血鞋」的国服正式名原片没有写全，不另作推断。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:29 · 出门买章节，第一件火炬",
+        "time": 29,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=29"
+      },
+      {
+        "label": "00:32 · 火炬清线快",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=32"
+      },
+      {
+        "label": "00:35 · 你认为残疫更好那就出残疫",
+        "time": 35,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=35"
+      },
+      {
+        "label": "00:37 · 但是别出卢登",
+        "time": 37,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=37"
+      },
+      {
+        "label": "00:38 · 第二件影焰，第三件法穿棒",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=38"
+      },
+      {
+        "label": "00:40 · 真缺CD酌情蜕生",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=40"
+      },
+      {
+        "label": "00:42 · 鞋子法穿鞋，陀螺多吸血鞋",
+        "time": 42,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=42"
+      },
+      {
+        "label": "00:44 · 第四件一般帽子",
+        "time": 44,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=44"
+      },
+      {
+        "label": "00:45 · 第五件金身女妖二选一",
+        "time": 45,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=45"
+      },
+      {
+        "label": "00:47 · 生存压力大，金身女妖可以提前",
+        "time": 47,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=47"
+      }
+    ],
+    "bvid": "BV1kWmXzWEKG",
+    "hero": "阿狸",
+    "imageTime": 38
+  },
+  {
+    "id": "bv1kwmxzwekg-hexes",
+    "title": "海克斯：优先拿数值，棱彩、黄金、白银推荐",
+    "summary": "海克斯方面优先拿数值：数值够了拿 CD。棱彩有巫师帽、科学狂人、无限循环往复等；黄金有有始有终、小蜜蜂、超凡邪恶等；白银有旋转至胜、火狐、家园卫士等。",
+    "category": "海克斯",
+    "tags": [
+      "阿狸",
+      "九尾妖狐",
+      "Ahri",
+      "数值",
+      "巫师帽",
+      "科学狂人",
+      "无限循环往复",
+      "有始有终",
+      "小蜜蜂",
+      "超凡邪恶",
+      "旋转至胜",
+      "火狐",
+      "家园卫士"
+    ],
+    "time": 49,
+    "timeLabel": "00:49–00:59",
+    "image": "assets/frames/bv1kwmxzwekg-hexes.webp",
+    "fullImage": "assets/frames/bv1kwmxzwekg-hexes.jpg",
+    "sections": [
+      {
+        "heading": "先拿数值",
+        "items": [
+          "00:49–00:50「海克斯方面：优先拿数值」",
+          "00:51「数值够了拿CD」"
+        ]
+      },
+      {
+        "heading": "按品质推荐",
+        "items": [
+          "00:52–00:54 棱彩：「巫师帽 科学狂人，无限循环往复等」",
+          "00:55–00:57 黄金：「有始有终 小蜜蜂，超凡邪恶等」",
+          "00:58–00:59 白银：「旋转至胜 火狐，家园卫士等」"
+        ]
+      },
+      {
+        "heading": "定位",
+        "text": "01:00–01:01「小课堂内容较为基础」。01:02–01:03「适用于不太会玩但是想玩的友友们」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:49 · 海克斯方面：优先拿数值",
+        "time": 49,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=49"
+      },
+      {
+        "label": "00:51 · 数值够了拿CD",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=51"
+      },
+      {
+        "label": "00:52 · 棱彩：巫师帽、科学狂人、无限循环往复等",
+        "time": 52,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=52"
+      },
+      {
+        "label": "00:55 · 黄金：有始有终、小蜜蜂、超凡邪恶等",
+        "time": 55,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=55"
+      },
+      {
+        "label": "00:58 · 白银：旋转至胜、火狐、家园卫士等",
+        "time": 58,
+        "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/?t=58"
+      }
+    ],
+    "bvid": "BV1kWmXzWEKG",
+    "hero": "阿狸",
+    "imageTime": 52
+  },
+  {
+    "id": "bv1v9ykziepk-buzz",
+    "title": "嗡嗡怪兽肉大卑：把额外攻击力转化为攻速",
+    "summary": "作者称这套是最恐怖、可玩性很强的骚套路。大卑被动升级不会获得攻速，但同样没有攻速上限，极限可以到 9999.0。嗡嗡怪兽可以把额外攻击力转化为攻速；大卑被动参与击杀英雄和大型小兵都能获得永久攻速，大招变身还自带总攻速加成。",
+    "category": "机制",
+    "tags": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "嗡嗡怪兽",
+      "攻速上限",
+      "永久攻速",
+      "大招变身"
+    ],
+    "time": 31,
+    "timeLabel": "00:13–00:37",
+    "image": "assets/frames/bv1v9ykziepk-buzz.webp",
+    "fullImage": "assets/frames/bv1v9ykziepk-buzz.jpg",
+    "sections": [
+      {
+        "heading": "开头展示",
+        "text": "00:13「最恐怖的一集」。00:14「29层坦克引擎」。00:15「42.68攻速」。00:17「76000血量」。这些是片头展示局的画面数字，作者口径。"
+      },
+      {
+        "heading": "为什么大卑适合",
+        "items": [
+          "00:19–00:21「这期给大伙介绍一个可玩性很强的骚套路」",
+          "00:23–00:24「众所周知 大卑被动虽然升级不会获得攻速」",
+          "00:25–00:26「但是同样也没有攻速上限」",
+          "00:27–00:28「极限可以到9999.0的攻速」"
+        ]
+      },
+      {
+        "heading": "嗡嗡怪兽和被动",
+        "items": [
+          "00:29–00:32「嗡嗡怪兽这个海克斯可以将额外攻击力转化为攻速」",
+          "00:33–00:35「大卑被动参与击杀英雄和大型小兵都可以获得永久攻速」",
+          "00:36–00:37「大招变身还自带总攻速加成」"
+        ]
+      },
+      {
+        "heading": "卡面",
+        "text": "00:31 嗡嗡怪兽卡面为棱彩，文字大意是攻击力转化为攻击速度，普攻附带额外魔法伤害；转化比例卡面字太小，未核实，不写具体比例。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:14 · 29层坦克引擎",
+        "time": 14,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=14"
+      },
+      {
+        "label": "00:15 · 42.68攻速",
+        "time": 15,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=15"
+      },
+      {
+        "label": "00:17 · 76000血量",
+        "time": 17,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=17"
+      },
+      {
+        "label": "00:25 · 同样也没有攻速上限",
+        "time": 25,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=25"
+      },
+      {
+        "label": "00:27 · 极限可以到9999.0的攻速",
+        "time": 27,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=27"
+      },
+      {
+        "label": "00:31 · 嗡嗡怪兽将额外攻击力转化为攻速",
+        "time": 31,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=31"
+      },
+      {
+        "label": "00:35 · 参与击杀英雄和大型小兵获得永久攻速",
+        "time": 35,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=35"
+      },
+      {
+        "label": "00:36 · 大招变身还自带总攻速加成",
+        "time": 36,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=36"
+      }
+    ],
+    "bvid": "BV1V9yKziEPK",
+    "hero": "卑尔维斯",
+    "imageTime": 31
+  },
+  {
+    "id": "bv1v9ykziepk-build",
+    "title": "出装核心：心之钢狂徒霸王血铠，生命值转攻击力再转攻速",
+    "summary": "出装字幕是「心之钢狂徒霸王血铠为核心」。生命值通过霸王血铠转化为攻击力，再通过嗡嗡怪兽转化为攻速，层数越高、攻速越快。其余装备和先后顺序原片没有逐件说明。",
+    "category": "出装",
+    "tags": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "心之钢",
+      "狂徒",
+      "霸王血铠",
+      "嗡嗡怪兽",
+      "生命值",
+      "攻击力"
+    ],
+    "time": 38,
+    "timeLabel": "00:38–00:48",
+    "image": "assets/frames/bv1v9ykziepk-build.webp",
+    "fullImage": "assets/frames/bv1v9ykziepk-build.jpg",
+    "sections": [
+      {
+        "heading": "核心出装",
+        "items": [
+          "00:38「出装」",
+          "00:39–00:40「心之钢狂徒霸王血铠为核心」",
+          "00:41 画面大字「无限的叠刚」",
+          "00:42–00:44「生命值通过 霸王血铠转化为攻击力」",
+          "00:45–00:46「再通过嗡嗡怪兽转化为攻速」",
+          "00:47「层数越高」",
+          "00:48「攻速越快」"
+        ]
+      },
+      {
+        "heading": "核对说明",
+        "text": "早间待审稿只写了心之钢加霸王血铠，漏掉字幕里的「狂徒」。00:39 画面上方有三件装备图标；装备栏里也有其他图标，但原片没有逐件点名顺序，这里不按图标补装备全名或购买顺序。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:39 · 心之钢狂徒霸王血铠为核心",
+        "time": 39,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=39"
+      },
+      {
+        "label": "00:43 · 生命值通过霸王血铠转化为攻击力",
+        "time": 43,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=43"
+      },
+      {
+        "label": "00:45 · 再通过嗡嗡怪兽转化为攻速",
+        "time": 45,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=45"
+      },
+      {
+        "label": "00:47 · 层数越高",
+        "time": 47,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=47"
+      },
+      {
+        "label": "00:48 · 攻速越快",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=48"
+      }
+    ],
+    "bvid": "BV1V9yKziEPK",
+    "hero": "卑尔维斯",
+    "imageTime": 39
+  },
+  {
+    "id": "bv1v9ykziepk-attackspeed",
+    "title": "攻速收益：Q 吃攻速冷却，E 攻击次数也由攻速决定，别拿战争交响乐",
+    "summary": "攻速对大卑收益高：Q 是攻速加成的 CD，每 1% 攻速相当于 0.2 技能急速，攻速快了基本等于无限 Q。E 的攻击次数也由大招被动可以提供的攻速决定，无限叠加真实伤害，不怕打不动对面。但切记一定不要拿战争交响乐，它会把大卑的攻速上限锁定在 10.0，无法突破。",
+    "category": "操作",
+    "tags": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "攻速",
+      "Q",
+      "E",
+      "无限Q",
+      "战争交响乐",
+      "攻速上限"
+    ],
+    "time": 49,
+    "timeLabel": "00:49–01:09",
+    "image": "assets/frames/bv1v9ykziepk-attackspeed.webp",
+    "fullImage": "assets/frames/bv1v9ykziepk-attackspeed.jpg",
+    "sections": [
+      {
+        "heading": "Q 和 E 的攻速收益",
+        "items": [
+          "00:49–00:50「并且攻速对大卑的收益」",
+          "00:51–00:52「Q是攻速加成的CD」",
+          "00:53「每1%攻速」",
+          "00:54「相当于0.2技能急速」",
+          "00:55–00:56「攻速快了就基本等于无限Q」",
+          "00:57–00:58「E的攻击次数也是由」",
+          "00:59–01:01「大招被动可以提供」",
+          "01:01–01:02「无限叠加的真实伤害」",
+          "01:03「完全不怕打不动对面」",
+          "01:03「简直是完美适配」"
+        ]
+      },
+      {
+        "heading": "要避开的海克斯",
+        "items": [
+          "01:04–01:05「但切记一定不要拿」",
+          "01:06「战争交响乐这个海克斯」",
+          "01:07「会把大卑的攻速」",
+          "01:08「上限锁定在10.0」",
+          "01:09「无法突破」"
+        ]
+      },
+      {
+        "heading": "核对说明",
+        "text": "早间待审稿写「团战捡珊瑚开 R 变身」，逐秒字幕里没有找到这句，这里不收录。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:51 · Q是攻速加成的CD",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=51"
+      },
+      {
+        "label": "00:53 · 每1%攻速相当于0.2技能急速",
+        "time": 53,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=53"
+      },
+      {
+        "label": "00:55 · 攻速快了就基本等于无限Q",
+        "time": 55,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=55"
+      },
+      {
+        "label": "00:57 · E的攻击次数也是由…",
+        "time": 57,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=57"
+      },
+      {
+        "label": "01:04 · 切记一定不要拿战争交响乐",
+        "time": 64,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=64"
+      },
+      {
+        "label": "01:08 · 攻速上限锁定在10.0",
+        "time": 68,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=68"
+      }
+    ],
+    "bvid": "BV1V9yKziEPK",
+    "hero": "卑尔维斯",
+    "imageTime": 55
+  },
+  {
+    "id": "bv1v9ykziepk-hexes",
+    "title": "推荐海克斯：钢化你心、坦克引擎等六张，特殊海克斯王冠之重",
+    "summary": "最适配的海克斯字幕列了钢化你心、坦克引擎、双刀流、歌莉娅巨人、毋庸置疑、将他们放倒；01:18 画面「海克斯推荐」展示六张卡：任务：钢化你心、坦克引擎、双刀流、歌利亚巨人、伤不过三、将他们放倒倒倒。特殊海克斯是王冠之重，字幕说每层提供百分比攻击力以及百分比总攻击速度。",
+    "category": "海克斯",
+    "tags": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "钢化你心",
+      "坦克引擎",
+      "双刀流",
+      "歌利亚巨人",
+      "伤不过三",
+      "将他们放倒倒倒",
+      "王冠之重"
+    ],
+    "time": 70,
+    "timeLabel": "01:10–01:38",
+    "image": "assets/frames/bv1v9ykziepk-hexes.webp",
+    "fullImage": "assets/frames/bv1v9ykziepk-hexes.jpg",
+    "sections": [
+      {
+        "heading": "字幕推荐",
+        "items": [
+          "01:10–01:11「这里介绍一些 最为适配的海克斯」",
+          "01:12「钢化你心坦克引擎」",
+          "01:13–01:14「双刀流以及歌莉娅巨人这种」",
+          "01:15「毋庸置疑」",
+          "01:16「将他们放倒」",
+          "01:17–01:18「没人可以在你面前坚持1秒」"
+        ]
+      },
+      {
+        "heading": "01:18 推荐画面",
+        "text": "「海克斯推荐」六张卡依次是：任务：钢化你心、坦克引擎、双刀流、歌利亚巨人、伤不过三、将他们放倒倒倒。字幕里的「毋庸置疑」不是卡名；画面里的「伤不过三」字幕没有念到，两处都保留。"
+      },
+      {
+        "heading": "特殊海克斯：王冠之重",
+        "items": [
+          "01:19「特殊海克斯有」",
+          "01:20「王冠之重」",
+          "01:21「每层提供的百分比攻击力」",
+          "01:22–01:23「以及百分比总攻击速度」",
+          "01:24–01:25「对攻速的提升是指数级别的」",
+          "卡面文字：每次参与击杀后提供额外攻击力、法术强度和攻击速度，但极大降低你的移动速度；这个效果会在阵亡时降低。"
+        ]
+      },
+      {
+        "heading": "成型展示",
+        "items": [
+          "01:26–01:29「这把虽然是KDA城邦 给五个海克斯 但有用的海克斯 有且仅有」",
+          "01:30「坦克引擎和嗡嗡怪兽」",
+          "01:31–01:32「攻速就已经可以到40.0」",
+          "01:33–01:36「如果是钢化你心 王冠之重 坦克引擎加嗡嗡怪兽 突破100加的攻速」",
+          "01:37–01:38「都是喝水一样简单」",
+          "这些是作者口径，40.0 攻速是该局展示。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "01:12 · 钢化你心坦克引擎",
+        "time": 72,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=72"
+      },
+      {
+        "label": "01:13 · 双刀流以及歌莉娅巨人",
+        "time": 73,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=73"
+      },
+      {
+        "label": "01:15 · 毋庸置疑",
+        "time": 75,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=75"
+      },
+      {
+        "label": "01:16 · 将他们放倒",
+        "time": 76,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=76"
+      },
+      {
+        "label": "01:18 · 海克斯推荐六张卡",
+        "time": 78,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=78"
+      },
+      {
+        "label": "01:20 · 王冠之重",
+        "time": 80,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=80"
+      },
+      {
+        "label": "01:24 · 对攻速的提升是指数级别的",
+        "time": 84,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=84"
+      },
+      {
+        "label": "01:31 · 攻速就已经可以到40.0",
+        "time": 91,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=91"
+      },
+      {
+        "label": "01:36 · 突破100加的攻速",
+        "time": 96,
+        "url": "https://www.bilibili.com/video/BV1V9yKziEPK/?t=96"
+      }
+    ],
+    "bvid": "BV1V9yKziEPK",
+    "hero": "卑尔维斯",
+    "imageTime": 78
   }
 ];

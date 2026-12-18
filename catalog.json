@@ -2628,5 +2628,62 @@
     "publishedDisplay": "2026-12-16 11:50:06 北京时间",
     "dateEvidence": "B站 wbi/view pubdate=2026-12-16 11:50:06 Asia/Shanghai；ctime=2026-12-16 11:45:37。按 pubdate 计入",
     "dateVerifiedOn": "2026-12-16"
+  },
+  {
+    "bvid": "BV1kWmXzWEKG",
+    "title": "海斗小课堂：阿狸真王朝了",
+    "published": "2026-12-17T17:00:00+08:00",
+    "duration": 73,
+    "thumbnail": "assets/thumbs/BV1kWmXzWEKG.jpg",
+    "thumbnailSource": "http://i2.hdslb.com/bfs/archive/e4c99ac9b413e57fd2af1cceb1878867e1133410.jpg",
+    "status": "已整理",
+    "hero": "阿狸",
+    "aliases": [
+      "阿狸",
+      "九尾妖狐",
+      "Ahri",
+      "海斗小课堂",
+      "旋转至胜",
+      "旋转至致胜"
+    ],
+    "url": "https://www.bilibili.com/video/BV1kWmXzWEKG/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "晚风乱斗",
+    "versionNote": "按 2026-12-17 原片烧录字幕与画面整理。作者晚风乱斗。开场字幕写「旋转至致胜」，封面、00:01 图标和 00:58 白银推荐字幕及卡面写「旋转至胜」，按卡面记作旋转至胜。装备名按字幕简称保留（章节、火炬、法穿棒、帽子、金身、女妖、吸血鞋）。00:28 字幕是「E是能打断位移的要记住」，不是出装。原片未口述加点顺序。无软字幕。数值按字幕，未做当前版本实机验证。",
+    "ideaCount": 4,
+    "addedOn": "2026-12-18",
+    "publishedDisplay": "2026-12-17 17:00:00 北京时间",
+    "dateEvidence": "B站公开视频页与移动页内嵌 pubdate=2026-12-17 17:00:00 Asia/Shanghai；ctime=2026-12-17 09:35:26；pagelist 核对时长 73 秒。view 接口本次 HTTP 412。按 pubdate 计入",
+    "dateVerifiedOn": "2026-12-18"
+  },
+  {
+    "bvid": "BV1V9yKziEPK",
+    "title": "我命令你们都去玩一把嗡嗡怪兽肉大卑",
+    "published": "2026-12-13T02:19:28+08:00",
+    "duration": 103,
+    "thumbnail": "assets/thumbs/BV1V9yKziEPK.jpg",
+    "thumbnailSource": "http://i2.hdslb.com/bfs/archive/6613766f641582cad2ffaef0ba492222af8e2901.jpg",
+    "status": "已整理",
+    "hero": "卑尔维斯",
+    "aliases": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "Belveth",
+      "嗡嗡怪兽",
+      "嗡嗡怪兽肉大卑"
+    ],
+    "url": "https://www.bilibili.com/video/BV1V9yKziEPK/",
+    "mode": "海克斯大乱斗",
+    "platform": "B站",
+    "author": "太农712",
+    "versionNote": "按 2026-12-13 原片烧录字幕与画面整理。作者太农712。出装字幕为「心之钢狂徒霸王血铠为核心」，其余装备与顺序原片未逐件说明，不按图标补全。推荐海克斯字幕列钢化你心、坦克引擎、双刀流、歌莉娅巨人、毋庸置疑、将他们放倒；01:18「海克斯推荐」画面六张卡为任务：钢化你心、坦克引擎、双刀流、歌利亚巨人、伤不过三、将他们放倒倒倒，两处都保留。特殊海克斯王冠之重。切记不要拿战争交响乐。加点顺序原片未说明。无软字幕。数值按字幕与作者口径，未做当前版本实机验证。",
+    "ideaCount": 4,
+    "addedOn": "2026-12-18",
+    "publishedDisplay": "2026-12-13 02:19:28 北京时间",
+    "dateEvidence": "B站公开视频页与移动页内嵌 pubdate=2026-12-13 02:19:28 Asia/Shanghai；ctime 相同；pagelist 核对时长 103 秒。view 接口本次 HTTP 412。按 pubdate 计入",
+    "dateVerifiedOn": "2026-12-18"
   }
 ]
