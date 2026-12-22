@@ -21391,5 +21391,609 @@ window.IDEAS = [
     "bvid": "BV1V9yKziEPK",
     "hero": "卑尔维斯",
     "imageTime": 78
+  },
+  {
+    "id": "bv1ykmozhea9-loop",
+    "hero": "冰晶凤凰",
+    "bvid": "BV1YKmozHEa9",
+    "title": "无限长城冰鸟：大法师 Q/W 互刷，冰墙敌我不分",
+    "summary": "核心是「大法师」配合 Q/W 互刷。作者称冰鸟的 Q 技能可以触发两次大法师，所以需要的技能急速相对较少；冰墙一放，对手和队友都会被挡。",
+    "category": "机制",
+    "tags": [
+      "冰晶凤凰",
+      "冰鸟",
+      "艾尼维亚",
+      "Anivia",
+      "无限长城",
+      "大法师",
+      "Q",
+      "W",
+      "冰墙"
+    ],
+    "time": 16,
+    "timeLabel": "00:00–00:22",
+    "image": "assets/frames/bv1ykmozhea9-skills.webp",
+    "fullImage": "assets/frames/bv1ykmozhea9-skills.jpg",
+    "imageTime": 24,
+    "sections": [
+      {
+        "heading": "玩法定位",
+        "items": [
+          "00:00 字幕「无限长城冰鸟绝对是海斗最折磨的玩法」",
+          "00:02–00:06 作者对比：大法师寒冰只能折磨五个人，无限长城冰鸟可以折磨九个人",
+          "00:08–00:10 冰墙一放，不光对手被挡，队友也不能幸免"
+        ]
+      },
+      {
+        "heading": "循环怎么成立",
+        "text": "00:16 字幕「那就是大法师QW互刷」。00:18–00:22 字幕「冰鸟的Q技能可以触发两次大法师」「所以需要的技能急速相对较少」。Q 两次触发的具体判定原片没有展开，这里只按作者口径记录。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:00 · 无限长城冰鸟绝对是海斗最折磨的玩法",
+        "time": 0,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=0"
+      },
+      {
+        "label": "00:16 · 那就是大法师QW互刷",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=16"
+      },
+      {
+        "label": "00:18 · 冰鸟的Q技能可以触发两次大法师",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=18"
+      },
+      {
+        "label": "00:20 · 所以需要的技能急速相对较少",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=20"
+      }
+    ]
+  },
+  {
+    "id": "bv1ykmozhea9-skills",
+    "hero": "冰晶凤凰",
+    "bvid": "BV1YKmozHEa9",
+    "title": "加点与门槛：Q 只点一级、W 点满，技能急速约 140；有术师约 95",
+    "summary": "加点是关键：Q 技能只点一级，W 技能点满。技能急速在 140 点左右即可无限冰墙；如果有「纯粹主义者 - 术师」，约 95 点即可成型。",
+    "category": "操作",
+    "tags": [
+      "冰晶凤凰",
+      "冰鸟",
+      "艾尼维亚",
+      "Anivia",
+      "加点",
+      "Q",
+      "W",
+      "技能急速",
+      "纯粹主义者 - 术师",
+      "140",
+      "95"
+    ],
+    "time": 23,
+    "timeLabel": "00:22–00:33",
+    "image": "assets/frames/bv1ykmozhea9-skills.webp",
+    "fullImage": "assets/frames/bv1ykmozhea9-skills.jpg",
+    "imageTime": 24,
+    "sections": [
+      {
+        "heading": "加点",
+        "text": "00:22 字幕「加点方面很关键」，00:24–00:26「Q技能只点一级 W技能点满」。画面技能栏的等级点太小，无法逐格数清，加点只按字幕记录。"
+      },
+      {
+        "heading": "技能急速门槛",
+        "items": [
+          "00:26–00:28 技能急速在140点左右即可无限冰墙",
+          "00:29–00:31 如果有纯粹主义者 - 术师的情况下",
+          "00:31–00:32 技能急速在95点左右即可成型"
+        ]
+      },
+      {
+        "heading": "口径说明",
+        "text": "140 和 95 都是作者给出的大约数值，原片没有注明版本，也没有展示属性面板逐项核对。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:22 · 加点方面很关键",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=22"
+      },
+      {
+        "label": "00:24 · Q技能只点一级 W技能点满",
+        "time": 24,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=24"
+      },
+      {
+        "label": "00:26 · 技能急速在140点左右即可无限冰墙",
+        "time": 26,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=26"
+      },
+      {
+        "label": "00:31 · 技能急速在95点左右即可成型",
+        "time": 31,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=31"
+      }
+    ]
+  },
+  {
+    "id": "bv1ykmozhea9-hexes",
+    "hero": "冰晶凤凰",
+    "bvid": "BV1YKmozHEa9",
+    "title": "海克斯：核心大法师，术师降低急速门槛，地形专家让快乐翻倍",
+    "summary": "核心海克斯是「大法师」。「纯粹主义者 - 术师」把成型所需技能急速从约 140 降到约 95；如果能联动到「地形专家」，作者说快乐将直接翻倍。",
+    "category": "海克斯",
+    "tags": [
+      "冰晶凤凰",
+      "冰鸟",
+      "艾尼维亚",
+      "Anivia",
+      "大法师",
+      "纯粹主义者 - 术师",
+      "地形专家"
+    ],
+    "time": 29,
+    "timeLabel": "00:16–00:51",
+    "image": "assets/frames/bv1ykmozhea9-hexes.webp",
+    "fullImage": "assets/frames/bv1ykmozhea9-hexes.jpg",
+    "imageTime": 29,
+    "sections": [
+      {
+        "heading": "核心：大法师",
+        "text": "00:16 起口播以大法师 QW 互刷为核心；约 00:29–00:31 画面两侧出现「大法师」和「纯粹主义者 - 术师」卡面，卡片较小，正文细节看不清，名称按卡面标题记录。"
+      },
+      {
+        "heading": "术师：降低门槛",
+        "text": "有纯粹主义者 - 术师时，技能急速约 95 点即可成型；同时可以换一套更偏输出的装备（见出装卡）。"
+      },
+      {
+        "heading": "地形专家：条件联动",
+        "text": "00:49–00:51 字幕「如果能联动到地形专家」「快乐将直接翻倍」。地形专家的卡面说明文字较小，未逐字核对；联动后的出装见地形专家出装卡。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 那就是大法师QW互刷",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=16"
+      },
+      {
+        "label": "00:29 · 如果有纯粹主义者术师的情况下",
+        "time": 29,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=29"
+      },
+      {
+        "label": "00:49 · 如果能联动到地形专家",
+        "time": 49,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=49"
+      },
+      {
+        "label": "00:51 · 快乐将直接翻倍",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=51"
+      }
+    ]
+  },
+  {
+    "id": "bv1ykmozhea9-build",
+    "hero": "冰晶凤凰",
+    "bvid": "BV1YKmozHEa9",
+    "title": "基础出装：时光之杖、大天使之杖、帝国指令、凛冬之临、星界驱驰、冰霜之心；有术师换巫妖、纳什",
+    "summary": "出装推荐面板六件为时光之杖、大天使之杖、帝国指令、凛冬之临、星界驱驰、冰霜之心。有术师时，面板小贴士写明把星界驱驰、冰霜之心替换为巫妖之祸、纳什之牙。",
+    "category": "出装",
+    "tags": [
+      "冰晶凤凰",
+      "冰鸟",
+      "艾尼维亚",
+      "Anivia",
+      "时光之杖",
+      "大天使之杖",
+      "帝国指令",
+      "凛冬之临",
+      "星界驱驰",
+      "冰霜之心",
+      "巫妖之祸",
+      "纳什之牙",
+      "纯粹主义者 - 术师"
+    ],
+    "time": 37,
+    "timeLabel": "00:33–00:48",
+    "image": "assets/frames/bv1ykmozhea9-build.webp",
+    "fullImage": "assets/frames/bv1ykmozhea9-build.jpg",
+    "imageTime": 38,
+    "sections": [
+      {
+        "heading": "基础六件（约 00:36–00:39 面板）",
+        "text": "面板标签依次为：时光之杖、大天使之杖、帝国指令、凛冬之临、星界驱驰、冰霜之心。鞋子位标签较小，口播转写曾作「领动之灵」；对 00:36.5–00:38.5 多帧标签取平均放大后可读为「凛冬之临」，图标也与凛冬之临一致。"
+      },
+      {
+        "heading": "有术师时的替换（约 00:40–00:43）",
+        "text": "面板下方「备选替换」一行左侧是星界驱驰、冰霜之心，箭头右侧是巫妖之祸、纳什之牙；小贴士写「星界驱驰、冰霜之心 替换为 巫妖之祸、纳什之牙」。口播 00:38–00:43「如果有术师的情况下，也可将星界驱驰和冰霜之心换成巫妖之祸与纳什之牙，因为所需技能急速较少」。"
+      },
+      {
+        "heading": "按对局调整",
+        "text": "00:45–00:48 字幕「具体情况根据对局调整」「装备是补CD还是补蓝量」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:33 · 出装推荐",
+        "time": 33,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=33"
+      },
+      {
+        "label": "00:36 · 凛冬之临（口播转写为领动之灵，按画面标签）",
+        "time": 36,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=36"
+      },
+      {
+        "label": "00:38 · 如果有术师的情况下",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=38"
+      },
+      {
+        "label": "00:41 · 换成巫妖之祸与纳什之牙",
+        "time": 41,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=41"
+      },
+      {
+        "label": "00:46 · 具体情况根据对局调整",
+        "time": 46,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=46"
+      }
+    ]
+  },
+  {
+    "id": "bv1ykmozhea9-terrain",
+    "hero": "冰晶凤凰",
+    "bvid": "BV1YKmozHEa9",
+    "title": "地形专家出装：换成黯炎火炬和兰德里的折磨双灼烧，CD 不够靠锻体",
+    "summary": "联动到地形专家时，装备补出双灼烧组合：把星界驱驰和冰霜之心换成黯炎火炬和大面具。画面面板为时光之杖、大天使之杖、帝国指令、黯炎火炬、兰德里的折磨、凛冬之临；CD 不够的话通过锻体去找。",
+    "category": "出装",
+    "tags": [
+      "冰晶凤凰",
+      "冰鸟",
+      "艾尼维亚",
+      "Anivia",
+      "地形专家",
+      "双灼烧",
+      "黯炎火炬",
+      "兰德里的折磨",
+      "大面具",
+      "凛冬之临",
+      "锻体"
+    ],
+    "time": 56,
+    "timeLabel": "00:49–01:02",
+    "image": "assets/frames/bv1ykmozhea9-terrain.webp",
+    "fullImage": "assets/frames/bv1ykmozhea9-terrain.jpg",
+    "imageTime": 57,
+    "sections": [
+      {
+        "heading": "地形专家面板（约 00:55–00:57）",
+        "text": "「地形专家出装推荐」六件标签：时光之杖、大天使之杖、帝国指令、黯炎火炬、兰德里的折磨、凛冬之临。字幕 00:55–00:57「可以将星界驱驰和冰霜之心」「换成黯炎火炬和大面具」；口播「大面具」对应画面「兰德里的折磨」。"
+      },
+      {
+        "heading": "CD 不够时",
+        "text": "00:57–00:58 字幕「CD不够的话通过锻体去找」（口播转写曾作「断体」，00:57.5–00:58.5 多帧平均放大后为「锻体」）。锻体具体怎么补 CD，原片没有展开。"
+      },
+      {
+        "heading": "作者提醒",
+        "text": "00:58–01:02 作者说这套玩法的唯一弊端就是容易挨骂，成型之后切记屏蔽所有人。这是娱乐向提醒，不影响出装。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:51 · 装备方面补出双灼烧组合",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=51"
+      },
+      {
+        "label": "00:55 · 可以将星界驱驰和冰霜之心",
+        "time": 55,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=55"
+      },
+      {
+        "label": "00:56 · 换成黯炎火炬和大面具",
+        "time": 56,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=56"
+      },
+      {
+        "label": "00:57 · CD不够的话通过锻体去找",
+        "time": 57,
+        "url": "https://www.bilibili.com/video/BV1YKmozHEa9/?t=57"
+      }
+    ]
+  },
+  {
+    "id": "bv1zgycz8ers-mechanism",
+    "hero": "综合（沙漠皇帝 / 烬 / 萨科）",
+    "bvid": "BV1Zgycz8ERS",
+    "title": "鼓声暴起：施放技能后强化下一次普攻，附带魔法伤害并短时加攻速移速",
+    "summary": "游戏内提示框写「鼓声暴起 低音轰鸣」：施放技能后，你在 6 秒内的下一次普攻变得更快，附带魔法伤害，并在 2 秒里获得持续衰减的加成。本期分享沙皇、烬、小丑三种玩法。",
+    "category": "机制",
+    "tags": [
+      "鼓声暴起",
+      "鼓声暴起 低音轰鸣",
+      "沙漠皇帝",
+      "沙皇",
+      "烬",
+      "萨科",
+      "小丑",
+      "邪修"
+    ],
+    "time": 12,
+    "timeLabel": "00:00–00:13",
+    "image": "assets/frames/bv1zgycz8ers-mechanism.webp",
+    "fullImage": "assets/frames/bv1zgycz8ers-mechanism.jpg",
+    "imageTime": 13,
+    "sections": [
+      {
+        "heading": "提示框原文（约 00:12）",
+        "text": "「施放技能后，你在6秒内的下一次普攻变得更快，附带32（图标）（图标）魔法伤害（图标）攻击特效，并为你提供在2秒里持续衰减的84%（图标）移动速度。」32 后面的两个加成系数和 84% 后面的属性都以图标显示，具体数字和图标含义看不清，标待核。封面卡面只写「施放技能后，你的下一次攻击变得更快，造成额外魔法伤害并为你提供持续衰减的移动速度。」，没有数值。"
+      },
+      {
+        "heading": "本期内容",
+        "items": [
+          "00:04–00:07 今天就给兄弟们分享三个鼓声暴起的邪修玩法",
+          "第一个：鼓声沙皇",
+          "第二个：鼓声烬",
+          "第三个：鼓声小丑"
+        ]
+      },
+      {
+        "heading": "与已有卡的关系",
+        "text": "图鉴已有 BV1urxY6yECw 讲鼓声暴起配大腕（男枪）和配术师（安蓓萨）。本片补充沙皇、烬、小丑三个英雄各自的触发方式和出装。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:04 · 今天就给兄弟们分享三个鼓声暴起的邪修玩法",
+        "time": 4,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=4"
+      },
+      {
+        "label": "00:11 · 鼓声暴起的效果是",
+        "time": 11,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=11"
+      },
+      {
+        "label": "00:12 · 每一次释放技能之后才能增加攻速和移速",
+        "time": 12,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=12"
+      }
+    ]
+  },
+  {
+    "id": "bv1zgycz8ers-azir",
+    "hero": "沙漠皇帝",
+    "bvid": "BV1Zgycz8ERS",
+    "title": "鼓声沙皇：沙兵每次平A都算释放技能，攻速移速几乎常驻；别出卢登",
+    "summary": "鼓声暴起要释放技能后才加攻速和移速，但沙皇的沙兵每次平A都算释放技能，所以几乎一直在加攻速和移速。出装面板为守护者法球、纳什之牙、兰德里、影焰、帽子、虚空之杖；作者提醒沙皇出装只有一个陷阱，就是别出卢登。",
+    "category": "机制",
+    "tags": [
+      "沙漠皇帝",
+      "阿兹尔",
+      "沙皇",
+      "Azir",
+      "鼓声暴起",
+      "沙兵",
+      "守护者法球",
+      "纳什之牙",
+      "兰德里",
+      "影焰",
+      "帽子",
+      "虚空之杖",
+      "卢登的回声"
+    ],
+    "time": 23,
+    "timeLabel": "00:10–00:27",
+    "image": "assets/frames/bv1zgycz8ers-azir.webp",
+    "fullImage": "assets/frames/bv1zgycz8ers-azir.jpg",
+    "imageTime": 24,
+    "sections": [
+      {
+        "heading": "为什么能常驻",
+        "text": "00:11–00:15 鼓声暴起每次释放技能之后才能增加攻速和移速；00:15–00:20 但是沙兵的每次平A都算是释放技能，也就是说沙皇永远都在加攻速和移速，直接把被动干成常驻了。"
+      },
+      {
+        "heading": "出装（约 00:23–00:24 面板）",
+        "text": "面板标签依次为：守护者法球、纳什之牙、兰德里、影焰、帽子、虚空之杖。这套里没有鞋子。「兰德里」「帽子」是面板简称。"
+      },
+      {
+        "heading": "避坑：别出卢登",
+        "text": "00:23–00:26 字幕「沙皇出装只有一个陷阱」「那就是别出卢登」。画面统计「卢登的回声」胜率 44.5%、选取率 14.7%、样本场次 135,873，为片中展示口径。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:11 · 鼓声暴起的效果是",
+        "time": 11,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=11"
+      },
+      {
+        "label": "00:15 · 但是沙兵的每次平A",
+        "time": 15,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=15"
+      },
+      {
+        "label": "00:17 · 都算是释放技能",
+        "time": 17,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=17"
+      },
+      {
+        "label": "00:21 · 装备大家就来这套",
+        "time": 21,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=21"
+      },
+      {
+        "label": "00:25 · 沙皇出装只有一个陷阱",
+        "time": 25,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=25"
+      },
+      {
+        "label": "00:26 · 那就是别出卢登",
+        "time": 26,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=26"
+      }
+    ]
+  },
+  {
+    "id": "bv1zgycz8ers-jhin",
+    "hero": "烬",
+    "bvid": "BV1Zgycz8ERS",
+    "title": "鼓声烬：攻速转成巨额攻击力，移动开大；不要出火炮、不要拿大腕",
+    "summary": "鼓声暴起提供的攻击速度可以被烬的被动转换成巨额攻击力，后期轻松破千；作者还说移动释放大招是 BUG。出装面板为守护者之刃、收集者、大穿甲、无尽、海克斯镜片、公理圆弧；「亮剑」分支画面出装相同。不要出火炮，不要拿大腕。",
+    "category": "出装",
+    "tags": [
+      "烬",
+      "戏命师",
+      "Jhin",
+      "鼓声暴起",
+      "亮剑",
+      "大腕",
+      "火炮",
+      "守护者之刃",
+      "收集者",
+      "大穿甲",
+      "无尽",
+      "海克斯镜片",
+      "公理圆弧"
+    ],
+    "time": 36,
+    "timeLabel": "00:27–00:46",
+    "image": "assets/frames/bv1zgycz8ers-jhin.webp",
+    "fullImage": "assets/frames/bv1zgycz8ers-jhin.jpg",
+    "imageTime": 36,
+    "sections": [
+      {
+        "heading": "收益来源",
+        "text": "00:28–00:32 字幕「鼓声暴起提供的攻击速度」「可以被烬的被动」「转换成巨额攻击力」「后期轻松破千」。00:32–00:34「而且移动释放大招」「就是BUG」，作者称其为 BUG，热修后可能失效。"
+      },
+      {
+        "heading": "出装（约 00:35–00:39 面板）",
+        "text": "常规套面板标签依次为：守护者之刃、收集者、大穿甲、无尽、海克斯镜片、公理圆弧。00:36–00:37 字幕「如果你有亮剑那就来这套」，但 00:37–00:39 画面面板与常规套完全相同，没有看到另一套装备；亮剑分支是否只是说法不同，原片没有解释。「大穿甲」是面板简称。"
+      },
+      {
+        "heading": "避坑：火炮与大腕",
+        "text": "00:39–00:42 字幕「不要出火炮，不要拿大腕」「大腕禁的被动冲突」（字幕原字如此，意思应为大腕与烬的被动冲突）。画面统计「大腕」胜率 46.7%、胜率收益 −2.1%、搭配场次 951,625。00:43–00:45 作者说选取率却是最高的，害人不浅。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:28 · 鼓声暴起提供的攻击速度",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=28"
+      },
+      {
+        "label": "00:31 · 后期轻松破千",
+        "time": 31,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=31"
+      },
+      {
+        "label": "00:33 · 而且移动释放大招",
+        "time": 33,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=33"
+      },
+      {
+        "label": "00:36 · 如果你有亮剑那就来这套",
+        "time": 36,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=36"
+      },
+      {
+        "label": "00:39 · 不要出火炮，不要拿大腕",
+        "time": 39,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=39"
+      },
+      {
+        "label": "00:41 · 大腕禁的被动冲突",
+        "time": 41,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=41"
+      }
+    ]
+  },
+  {
+    "id": "bv1zgycz8ers-shaco",
+    "hero": "萨科",
+    "bvid": "BV1Zgycz8ERS",
+    "title": "鼓声小丑：技能加攻速后不要平A，直接开大让分身继承高攻速面板",
+    "summary": "释放技能增加攻速之后不要平A，这时释放大招，大招就会继承当前面板，一直拥有极高攻速；作者说以前卡 bug 也是这个法子。出装面板为守护者之刃、收集者、大穿甲、无尽、涡流剑、无穷饥渴。画面统计小丑 AP 出装胜率高于 AD，但作者说 AD 的爽局上限更高。",
+    "category": "操作",
+    "tags": [
+      "萨科",
+      "恶魔小丑",
+      "小丑",
+      "Shaco",
+      "鼓声暴起",
+      "大招",
+      "分身",
+      "守护者之刃",
+      "收集者",
+      "大穿甲",
+      "无尽",
+      "涡流剑",
+      "无穷饥渴",
+      "AP",
+      "AD"
+    ],
+    "time": 52,
+    "timeLabel": "00:46–01:06",
+    "image": "assets/frames/bv1zgycz8ers-shaco.webp",
+    "fullImage": "assets/frames/bv1zgycz8ers-shaco.jpg",
+    "imageTime": 58,
+    "sections": [
+      {
+        "heading": "操作顺序",
+        "items": [
+          "00:46–00:48 字幕「清朝老bug」",
+          "00:49–00:50 释放技能增加攻速之后，不要平A",
+          "00:51–00:52 这个时候释放大招",
+          "00:52–00:54 大招就会继承你当前的面板，一直拥有极高攻速",
+          "00:54–00:56 以前卡从刃，也是这个法子（字幕原字「从刃」，含义待核）"
+        ]
+      },
+      {
+        "heading": "出装（约 00:57–00:59 面板）",
+        "text": "面板标签依次为：守护者之刃、收集者、大穿甲、无尽、涡流剑、无穷饥渴。「涡流剑」对应装备数据里的「电震涡流剑」，这里保留面板简称。"
+      },
+      {
+        "heading": "AP 与 AD",
+        "text": "00:58–01:02 字幕「小丑AP的胜率」「胜率远高于AD」「但是AD的爽局上限更高」。画面统计：AD 出装 46.8%（1,151,236 场），AP 出装 52.8%（671,108 场），为片中展示口径。作者说的继承面板属于 BUG 类用法，热修后可能失效。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:49 · 释放技能增加攻速之后",
+        "time": 49,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=49"
+      },
+      {
+        "label": "00:50 · 不要平A",
+        "time": 50,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=50"
+      },
+      {
+        "label": "00:52 · 大招就会继承你当前的面板",
+        "time": 52,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=52"
+      },
+      {
+        "label": "00:54 · 一直拥有极高攻速",
+        "time": 54,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=54"
+      },
+      {
+        "label": "00:59 · 小丑AP的胜率",
+        "time": 59,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=59"
+      },
+      {
+        "label": "01:01 · 但是AD的爽局上限更高",
+        "time": 61,
+        "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=61"
+      }
+    ]
   }
 ];
