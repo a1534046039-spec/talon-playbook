@@ -21995,5 +21995,419 @@ window.IDEAS = [
         "url": "https://www.bilibili.com/video/BV1Zgycz8ERS/?t=61"
       }
     ]
+  },
+  {
+    "id": "bv1ddu2zceq7-mechanism",
+    "title": "AP大卑：E 可主动打断，先 E 再 W 实现 W/E 互刷",
+    "summary": "正常来说大卑的 E 有二段，无法实现基本的 W/E 互刷。但 E 的技能说明写着「使用另一个技能或再次施放这个技能会使这个技能提前结束」，所以先放 E 再放 W，E 会自动结束。这种情况下有大法师，就可以无限互刷。技能加点按字幕为一级 W 和满级 E，两者冷却时间均为 12 秒，大概 190 左右的技能急速就可以实现互刷。",
+    "category": "机制",
+    "tags": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "Belveth",
+      "AP大卑",
+      "大法师",
+      "E主动打断",
+      "横冲直撞",
+      "W/E互刷",
+      "技能急速"
+    ],
+    "time": 6,
+    "timeLabel": "00:04–00:24",
+    "image": "assets/frames/bv1ddu2zceq7-mechanism.webp",
+    "fullImage": "assets/frames/bv1ddu2zceq7-mechanism.jpg",
+    "sections": [
+      {
+        "heading": "为什么要打断 E",
+        "items": [
+          "00:04–00:05「第一个海克斯当属大法师」",
+          "00:07「正常来说」",
+          "00:08「大卑E有二段」",
+          "00:09–00:10「无法实现基本的WE互刷」"
+        ]
+      },
+      {
+        "heading": "E 的说明",
+        "text": "00:11–00:13 画面弹出 E 技能说明，红框标出「使用另一个技能或再次施放这个技能会使这个技能提前结束」。字幕依次为「但是介绍上写着」「使用另外一个技能」「可以让这个技能提前结束」「也就是说放E再放W」「E会自动结束」。"
+      },
+      {
+        "heading": "配合大法师",
+        "items": [
+          "00:17「这种情况下有大法师」",
+          "00:17–00:18「就可以无限互刷了」"
+        ]
+      },
+      {
+        "heading": "加点与急速门槛",
+        "items": [
+          "00:19–00:20「技能加点一级W和满级E」",
+          "00:21–00:22「冷却时间均为12秒」",
+          "00:23「大概190左右的CD」",
+          "00:24「就可以实现互刷」",
+          "以上数值为原片字幕口径，未做当前版本实测。技能栏点数较小，未逐格核对加点。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:08 · 大卑E有二段",
+        "time": 8,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=8"
+      },
+      {
+        "label": "00:10 · 无法实现基本的WE互刷",
+        "time": 10,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=10"
+      },
+      {
+        "label": "00:12 · E 技能说明：使用另一个技能会使这个技能提前结束",
+        "time": 12,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=12"
+      },
+      {
+        "label": "00:16 · 也就是说放E再放W",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=16"
+      },
+      {
+        "label": "00:18 · 就可以无限互刷了",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=18"
+      },
+      {
+        "label": "00:20 · 技能加点一级W和满级E",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=20"
+      },
+      {
+        "label": "00:22 · 冷却时间均为12秒",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=22"
+      },
+      {
+        "label": "00:23 · 大概190左右的CD",
+        "time": 23,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=23"
+      }
+    ],
+    "bvid": "BV1ddU2zcEq7",
+    "hero": "卑尔维斯",
+    "imageTime": 12
+  },
+  {
+    "id": "bv1ddu2zceq7-hexes",
+    "title": "海克斯：大法师为核心，再拿鼓声暴起·低音轰鸣，最后赌纯粹主义者 – 术师",
+    "summary": "第一个海克斯当属大法师。第二个海克斯作者全部刷新掉，之后拿下鼓声暴起·低音轰鸣：施放技能提供爆发攻速，然后转化为 230 技能急速，所以不用再出任何冷却装备，去实现 W/E 互刷。最后一个海克斯就为赌一手纯粹主义者 – 术师。",
+    "category": "海克斯",
+    "tags": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "Belveth",
+      "AP大卑",
+      "大法师",
+      "鼓声暴起",
+      "低音轰鸣",
+      "纯粹主义者",
+      "术师",
+      "刷新"
+    ],
+    "time": 5,
+    "timeLabel": "00:04–00:45",
+    "image": "assets/frames/bv1ddu2zceq7-hexes.webp",
+    "fullImage": "assets/frames/bv1ddu2zceq7-hexes.jpg",
+    "sections": [
+      {
+        "heading": "核心：大法师",
+        "text": "00:06 画面出现大法师卡面（棱彩）。00:04–00:06「第一个海克斯当属大法师」。"
+      },
+      {
+        "heading": "第二个海克斯",
+        "items": [
+          "00:26–00:27「第二个海克斯全部D光」：作者把这一轮选项全部刷新。",
+          "00:27–00:28「拿下鼓声暴起低音轰鸣」。",
+          "00:44–00:45「搭配前面的」「鼓声暴起低音轰鸣」。"
+        ]
+      },
+      {
+        "heading": "鼓声暴起·低音轰鸣的作用",
+        "items": [
+          "00:46–00:47「释放一个技能提供爆发攻速」",
+          "00:48–00:49「然后转化为230技能急速」",
+          "00:50–00:51「所以不用再出任何CD装备」",
+          "00:51–00:52「去实现WE互刷」",
+          "230 为原片字幕口径。卡面上的加成系数以图标显示，未核实具体数字。"
+        ]
+      },
+      {
+        "heading": "最后一个海克斯",
+        "items": [
+          "00:29–00:30 字幕「就为赌一手纯粹主义者」，画面卡名「纯粹主义者 – 术师」。",
+          "卡面文字：「获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。」",
+          "00:41–00:43「最后一个海克斯」「纯粹主义者刷脸」。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:06 · 大老婆大法师",
+        "time": 6,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=6"
+      },
+      {
+        "label": "00:12 · E 技能说明",
+        "time": 12,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=12"
+      },
+      {
+        "label": "00:26 · 第二个海克斯全部D光",
+        "time": 26,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=26"
+      },
+      {
+        "label": "00:28 · 拿下鼓声暴起低音轰鸣",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=28"
+      },
+      {
+        "label": "00:30 · 纯粹主义者 – 术师",
+        "time": 30,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=30"
+      },
+      {
+        "label": "00:45 · 搭配前面的鼓声暴起低音轰鸣",
+        "time": 45,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=45"
+      },
+      {
+        "label": "00:49 · 然后转化为230技能急速",
+        "time": 49,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=49"
+      },
+      {
+        "label": "00:51 · 所以不用再出任何CD装备",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=51"
+      }
+    ],
+    "bvid": "BV1ddU2zcEq7",
+    "hero": "卑尔维斯",
+    "imageTime": 29
+  },
+  {
+    "id": "bv1ddu2zceq7-build",
+    "title": "出装：前期往冷却出，星界驱驰、暴击书、蜕生、视界专注、振奋等；成型后置换成伤害和坦度",
+    "summary": "这套核心是 W 的击飞和伤害，并且 W 有着 150% 法强的恐怖加成，所以完全不用担心没有伤害，出装就往冷却方面出：星界驱驰、暴击书、蜕生、视界专注、振奋等等。拿到鼓声暴起后不用再出冷却装备；最后一个海克斯之后，前面的所有装备都可以置换，直接往伤害和坦度方面去怼：星界驱驰换影焰，最后一件补帽子，然后可以把视界专注换千变者贾修。",
+    "category": "出装",
+    "tags": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "Belveth",
+      "AP大卑",
+      "星界驱驰",
+      "暴击书",
+      "蜕生",
+      "视界专注",
+      "振奋",
+      "影焰",
+      "灭世者的死亡之帽",
+      "千变者贾修",
+      "鼓声暴起"
+    ],
+    "time": 33,
+    "timeLabel": "00:30–00:61",
+    "image": "assets/frames/bv1ddu2zceq7-build.webp",
+    "fullImage": "assets/frames/bv1ddu2zceq7-build.jpg",
+    "sections": [
+      {
+        "heading": "为什么敢往冷却出",
+        "items": [
+          "00:30–00:31「这个套路核心是」",
+          "00:31–00:32「W的击飞和伤害」",
+          "00:33–00:34「并且W有着150%」",
+          "00:35「法强的恐怖加成」",
+          "00:36–00:37「所以完全不用担心没有伤害」",
+          "00:37–00:38「出装就往CD方面出」"
+        ]
+      },
+      {
+        "heading": "前期冷却装（字幕点名）",
+        "text": "00:38–00:41 字幕依次列出「星界驱驰」「暴击书」「蜕生」「视界专注」「振奋等等」。「暴击书」保留原片简称，原片没有给出完整装备名。「等等」表示作者没有穷举。鞋子等其余格子未在字幕中点名，不按图标补全。"
+      },
+      {
+        "heading": "拿到鼓声暴起后",
+        "text": "00:50–00:51「所以不用再出任何CD装备」。"
+      },
+      {
+        "heading": "最后一个海克斯后的置换",
+        "items": [
+          "00:53–00:54「此时前面的所有装备」「都可以置换」",
+          "00:55–00:56「直接往伤害和坦度方面」「去怼就可以」",
+          "00:57–00:58「星界驱驰换影焰」",
+          "00:58–00:59「最后一件补帽子」",
+          "01:00–01:01「然后可以把」「视界专注换千变者贾修」",
+          "00:59 前后画面装备栏出现帽子图标；01:01 前后装备栏图标有变化，但格子较小，未逐格确认置换结果。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:34 · 并且W有着150%",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=34"
+      },
+      {
+        "label": "00:35 · 法强的恐怖加成",
+        "time": 35,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=35"
+      },
+      {
+        "label": "00:38 · 出装就往CD方面出",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=38"
+      },
+      {
+        "label": "00:40 · 蜕生",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=40"
+      },
+      {
+        "label": "00:51 · 所以不用再出任何CD装备",
+        "time": 51,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=51"
+      },
+      {
+        "label": "00:55 · 直接往伤害和坦度方面",
+        "time": 55,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=55"
+      },
+      {
+        "label": "00:57 · 星界驱驰换影焰",
+        "time": 57,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=57"
+      },
+      {
+        "label": "00:59 · 最后一件补帽子",
+        "time": 59,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=59"
+      },
+      {
+        "label": "01:01 · 视界专注换千变者贾修",
+        "time": 61,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=61"
+      }
+    ],
+    "bvid": "BV1ddU2zcEq7",
+    "hero": "卑尔维斯",
+    "imageTime": 40
+  },
+  {
+    "id": "bv1ddu2zceq7-play",
+    "title": "实战：E 一下让隐身显形，W 砸到就是无限击飞；换成伤害装后三下打掉阿克尚",
+    "summary": "团战里只要被击飞一次，对面就可以双手离开键盘。遇到小鱼人、小丑这类隐身，用 E 一下让他显形，再用 W 四面八方开砸，砸到就是无限击飞，没有任何反抗的余地。后面换了伤害装备之后，砸阿克尚只需要三下，直接暴毙，作者展示此时约 500 法强，并说「AP大杯真有说法」。",
+    "category": "操作",
+    "tags": [
+      "卑尔维斯",
+      "虚空女皇",
+      "大卑",
+      "Bel'Veth",
+      "Belveth",
+      "AP大卑",
+      "无限击飞",
+      "显形",
+      "隐身",
+      "小鱼人",
+      "小丑",
+      "阿克尚",
+      "500法强"
+    ],
+    "time": 62,
+    "timeLabel": "01:02–01:24",
+    "image": "assets/frames/bv1ddu2zceq7-play.webp",
+    "fullImage": "assets/frames/bv1ddu2zceq7-play.jpg",
+    "sections": [
+      {
+        "heading": "击飞压制",
+        "items": [
+          "01:02–01:03「只要被击飞一次」",
+          "01:04–01:05「对面就可以双手离开键盘」",
+          "01:06「直接玩手机」",
+          "01:07「回泉水等复活」"
+        ]
+      },
+      {
+        "heading": "对付隐身",
+        "items": [
+          "01:09「像这波一样」",
+          "01:09–01:10「小鱼人小丑学院隐身」",
+          "01:11–01:12「我们E一下让他显性」（字幕原文如此，指显形）",
+          "01:12–01:13「W四面八方开砸」",
+          "01:13–01:14「砸到就是无限击飞」",
+          "01:14–01:15「没有任何反抗的余地」"
+        ]
+      },
+      {
+        "heading": "换成伤害装后",
+        "items": [
+          "01:16–01:17「后面换了伤害装备之后」",
+          "01:18–01:19「给你们看一下砸」「阿克尚的伤害」",
+          "01:19–01:20「就只需要三下」",
+          "01:20–01:21「直接暴毙」",
+          "01:21–01:22「500法强这个伤害」",
+          "01:23–01:24「AP大杯真有说法」",
+          "01:20 前后属性面板法强显示 500，与字幕一致。三下击杀是这一局的展示，不是通用结论。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "01:03 · 只要被击飞一次",
+        "time": 63,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=63"
+      },
+      {
+        "label": "01:05 · 对面就可以双手离开键盘",
+        "time": 65,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=65"
+      },
+      {
+        "label": "01:11 · 我们E一下让他显性",
+        "time": 71,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=71"
+      },
+      {
+        "label": "01:13 · 砸到就是无限击飞",
+        "time": 73,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=73"
+      },
+      {
+        "label": "01:17 · 后面换了伤害装备之后",
+        "time": 77,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=77"
+      },
+      {
+        "label": "01:20 · 就只需要三下",
+        "time": 80,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=80"
+      },
+      {
+        "label": "01:21 · 500法强这个伤害",
+        "time": 81,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=81"
+      },
+      {
+        "label": "01:23 · AP大杯真有说法",
+        "time": 83,
+        "url": "https://www.bilibili.com/video/BV1ddU2zcEq7/?t=83"
+      }
+    ],
+    "bvid": "BV1ddU2zcEq7",
+    "hero": "卑尔维斯",
+    "imageTime": 80
   }
 ];
