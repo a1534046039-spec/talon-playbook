@@ -7,6 +7,14 @@
   try { const ids = JSON.parse(localStorage.getItem('talon-saved-v1') || '[]'); if (Array.isArray(ids)) state.saved = new Set(ids.filter(id => ideas.some(i => i.id === id))); } catch {}
   const names = { ideas: '思路图鉴', videos: '视频目录', saved: '我的收藏' };
   const normalize = value => String(value).normalize('NFKC').toLowerCase().replace(/[\s·:：_—–-]/g, '');
+  const heroAliases = window.HeroAliases;
+  const aliasText = parts => (heroAliases ? heroAliases.enrich(parts) : []);
+  const queryVariants = term => {
+    const base = normalize(term);
+    const extra = heroAliases ? heroAliases.expandTerm(term).map(normalize) : [];
+    return [...new Set([base, ...extra].filter(Boolean))];
+  };
+  const textMatchesTerm = (text, term) => queryVariants(term).some(variant => text.includes(variant));
   const escape = value => String(value).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
   const time = value => { const seconds = Math.max(0, Math.floor(value)); return `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`; };
   const sourceFor = item => videos.find(v => v.bvid === item.bvid);
@@ -20,11 +28,26 @@
   function searchable(item) {
     const sections = (item.sections || []).map(s => [s.heading, s.text || '', ...(s.items || [])].join(' '));
     const source = item.sections ? sourceFor(item) : item;
-    return normalize([item.title, item.summary || '', item.category || '', item.hero || '', item.mode || '', source.title, authorName(source), ...platforms(source), ...(source.alsoSources || []).map(s => s.author || ''), source.mode || '', ...(item.tags || []), ...(item.aliases || []), ...(source.aliases || []), ...sections].join(' '));
+    const parts = [item.title, item.summary || '', item.category || '', item.hero || '', item.mode || '', source.title, source.hero || '', source.bvid || '', source.published || '', authorName(source), ...platforms(source), ...(source.alsoSources || []).flatMap(s => [s.author || '', s.title || '']), source.mode || '', ...(item.tags || []), ...(item.aliases || []), ...(source.aliases || []), ...sections];
+    return normalize([...parts, ...aliasText([item.hero, source.hero, item.title, source.title, ...(item.aliases || []), ...(source.aliases || []), ...(item.tags || [])])].join(' '));
   }
   function matches(item) {
     const text = searchable(item);
-    return state.query.trim().split(/\s+/).filter(Boolean).every(term => text.includes(normalize(term)));
+    return state.query.trim().split(/\s+/).filter(Boolean).every(term => textMatchesTerm(text, term));
+  }
+  function videoLabel(video) {
+    return video ? `${video.published.slice(5,10)} · ${video.title}` : '全部视频';
+  }
+  function videoSearchText(video) {
+    const extras = (video.alsoSources || []).flatMap(s => [s.author || '', s.title || '', s.platform || '', s.published || '']);
+    const parts = [video.title, video.hero || '', video.bvid || '', video.published || '', video.publishedDisplay || '', authorName(video), platformName(video), ...(video.aliases || []), ...extras];
+    return normalize([...parts, video.published.slice(5,10), video.published.slice(0,10), ...aliasText([video.hero, video.title, ...(video.aliases || [])])].join(' '));
+  }
+  function videoPickerMatches(video, query) {
+    const terms = query.trim().split(/\s+/).filter(Boolean);
+    if (!terms.length) return true;
+    const text = videoSearchText(video);
+    return terms.every(term => textMatchesTerm(text, term) || normalize(video.published).includes(normalize(term)) || String(video.bvid).toLowerCase().includes(term.trim().toLowerCase()));
   }
   function toast(message) {
     $('#toast').textContent = message;
@@ -41,6 +64,7 @@
     state.view = view;
     state.category = '全部';
     if (clear) { state.query = ''; state.hero = '全部'; state.video = '全部'; state.platform = '全部'; $('#search').value = ''; }
+    if (typeof closeVideoPicker === 'function') closeVideoPicker();
     render();
   }
   function save(id) {
@@ -93,6 +117,7 @@
     $('[data-category="全部"] span').textContent = ideas.length;
     $('#hero-filter').value = state.hero;
     $('#video-filter').value = state.video;
+    $('#video-picker-label').textContent = videoLabel(videos.find(v => v.bvid === state.video));
     $('#platform-filter').value = state.platform;
     $('#results').classList.toggle('video-grid', isVideo);
     if (results.length) $('#results').innerHTML = results.map(isVideo ? videoCard : (item => card(item, ideas.indexOf(item)))).join('');
@@ -118,7 +143,7 @@
     if (updateHash) history.replaceState(null, '', `#idea-${item.id}`);
   }
   function openInfo(sources = false) {
-    $('#info-content').innerHTML = sources ? `<div class="eyebrow muted">SOURCES & NOTES</div><h2>每个思路，都有来处。</h2><h3>内容来源</h3><p>以<a href="https://space.bilibili.com/434873769/upload/video" target="_blank" rel="noopener noreferrer">太农712 的 B 站视频 ↗</a>为基础，补充用户指定的 B 站与小红书创作者视频。默认批量范围为 2026 年 10 月 13 日起；另按用户指定补录 10 月 9 日原片。截至 12 月 16 日，已核对 ${videos.length} 组公开视频（同主题与跨平台补充出处合并），共 ${ideas.length} 个图文拆解。</p><p>根据各原片配音、画面字幕、装备和海克斯画面归纳；每张思路卡都保留对应原视频、时间点与实际截图。未公开、已删除或未被索引的视频不在这份清单内。本次核对 B 站收藏夹 24 条，其中 6 条新来源符合日期范围。小红书收藏板标示 95 篇，网页列表可见 88 篇，其中 10 篇为上次未见。赛娜笔记只显示编辑日期，原始发布日期待核实。与上次清单相比，有 7 篇旧条目未重新显示。此前来源保留原核对日。</p><h3>不同日期与模式</h3><p>作者评级、数值和机制均按原视频保留；本页未做当前版本游戏实测。自定义测试、版本改动、Bug 或触发限制会在对应思路中说明，请结合原片日期使用。</p><h3>图片与交互参考</h3><ul><li>截图与封面来自对应原视频，版权归原作者及相关权利方。</li><li>背景原画来自 <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Pantheon_0.jpg" target="_blank" rel="noopener noreferrer">Riot Games / Data Dragon ↗</a>。</li><li>检索与分类逻辑参考 <a href="https://www.bilibili.com/blackboard/era/bpQtFXp5di6uI4BZ.html" target="_blank" rel="noopener noreferrer">海斗活动页面 ↗</a>。</li></ul>` : `<div class="eyebrow muted">QUICK START</div><h2>想玩什么，直接搜。</h2><h3>快速调取</h3><p>按 ⌘ K、Ctrl K 或 / 聚焦搜索框。支持英雄别名、海克斯和装备名称；用空格组合多个关键词，如「腕豪 针插垫」。</p><h3>先选英雄，再看搭配</h3><p>用英雄、视频与平台下拉框和思路分类缩小范围。「视频目录」中的「查看思路」会直接筛出该条视频的所有拆解。</p><h3>从图片回到原片</h3><p>点击「展开思路」查看图文详情。点击图片放大，B 站时间链接可跳到对应片段；小红书打开原笔记后，按标注时间定位；也可以复制带出处的思路文字。</p><h3>常用思路留在手边</h3><p>点击 ☆ 收藏，之后从「我的收藏」打开。收藏保存在当前浏览器中，暂不跨设备同步；初版潘森收藏与链接保持兼容。</p>`;
+    $('#info-content').innerHTML = sources ? `<div class="eyebrow muted">SOURCES & NOTES</div><h2>每个思路，都有来处。</h2><h3>内容来源</h3><p>以<a href="https://space.bilibili.com/434873769/upload/video" target="_blank" rel="noopener noreferrer">太农712 的 B 站视频 ↗</a>为基础，补充用户指定的 B 站与小红书创作者视频。默认批量范围为 2026 年 10 月 13 日起；另按用户指定补录 10 月 9 日原片。截至 12 月 16 日，已核对 ${videos.length} 组公开视频（同主题与跨平台补充出处合并），共 ${ideas.length} 个图文拆解。</p><p>根据各原片配音、画面字幕、装备和海克斯画面归纳；每张思路卡都保留对应原视频、时间点与实际截图。未公开、已删除或未被索引的视频不在这份清单内。本次核对 B 站收藏夹 24 条，其中 6 条新来源符合日期范围。小红书收藏板标示 95 篇，网页列表可见 88 篇，其中 10 篇为上次未见。赛娜笔记只显示编辑日期，原始发布日期待核实。与上次清单相比，有 7 篇旧条目未重新显示。此前来源保留原核对日。</p><h3>不同日期与模式</h3><p>作者评级、数值和机制均按原视频保留；本页未做当前版本游戏实测。自定义测试、版本改动、Bug 或触发限制会在对应思路中说明，请结合原片日期使用。</p><h3>图片与交互参考</h3><ul><li>截图与封面来自对应原视频，版权归原作者及相关权利方。</li><li>背景原画来自 <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Pantheon_0.jpg" target="_blank" rel="noopener noreferrer">Riot Games / Data Dragon ↗</a>。</li><li>检索与分类逻辑参考 <a href="https://www.bilibili.com/blackboard/era/bpQtFXp5di6uI4BZ.html" target="_blank" rel="noopener noreferrer">海斗活动页面 ↗</a>。</li></ul>` : `<div class="eyebrow muted">QUICK START</div><h2>想玩什么，直接搜。</h2><h3>快速调取</h3><p>按 ⌘ K、Ctrl K 或 / 聚焦搜索框。支持英雄别名、海克斯和装备名称；用空格组合多个关键词，如「腕豪 针插垫」。搜「猴子」「齐天大圣」或「鳄鱼」「沙漠屠夫」都能对上同一英雄。</p><h3>先选英雄，再看搭配</h3><p>用英雄、视频与平台筛选和思路分类缩小范围。点开「全部视频」后，可在面板里单独搜索标题、日期、作者、BV 号或英雄别称。「视频目录」中的「查看思路」会直接筛出该条视频的所有拆解。</p><h3>从图片回到原片</h3><p>点击「展开思路」查看图文详情。点击图片放大，B 站时间链接可跳到对应片段；小红书打开原笔记后，按标注时间定位；也可以复制带出处的思路文字。</p><h3>常用思路留在手边</h3><p>点击 ☆ 收藏，之后从「我的收藏」打开。收藏保存在当前浏览器中，暂不跨设备同步；初版潘森收藏与链接保持兼容。</p>`;
     $('#info-dialog').showModal();
   }
   document.addEventListener('click', async event => {
@@ -161,11 +186,80 @@
   $('#detail-dialog').addEventListener('close',()=>{if(location.hash.startsWith('#idea-'))history.replaceState(null,'',location.pathname+location.search);});
   window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#idea-'))openDetail(location.hash.slice(6),false);});
   $('#hero-filter').innerHTML = '<option value="全部">全部英雄</option>' + [...new Set(ideas.map(v=>v.hero || '综合'))].map(hero=>`<option value="${escape(hero)}">${escape(hero)}</option>`).join('');
-  $('#video-filter').innerHTML = '<option value="全部">全部视频</option>' + videos.map(v=>`<option value="${v.bvid}">${escape(v.published.slice(5,10))} · ${escape(v.title)}</option>`).join('');
-  $('#hero-filter').addEventListener('change',e=>{state.hero=e.target.value;state.video='全部';render();});
+  const videoPicker = {
+    open: false,
+    query: '',
+    active: 0,
+    options: []
+  };
+  function closeVideoPicker() {
+    videoPicker.open = false;
+    $('#video-picker-panel').hidden = true;
+    $('#video-picker-toggle').setAttribute('aria-expanded', 'false');
+  }
+  function renderVideoPickerList() {
+    const query = videoPicker.query;
+    const matched = videos.filter(video => videoPickerMatches(video, query));
+    videoPicker.options = [{ value: '全部', label: '全部视频', meta: '不限视频' }, ...matched.map(video => ({ value: video.bvid, label: videoLabel(video), meta: `${video.hero || '综合'} · ${authorName(video)}` }))];
+    if (videoPicker.active >= videoPicker.options.length) videoPicker.active = Math.max(0, videoPicker.options.length - 1);
+    $('#video-picker-list').innerHTML = videoPicker.options.map((option, index) => `<li role="option" id="video-option-${index}" data-video-option="${escape(option.value)}" aria-selected="${option.value === state.video}" class="${index === videoPicker.active ? 'active' : ''} ${option.value === state.video ? 'selected' : ''}"><span>${escape(option.label)}</span><small>${escape(option.meta)}</small></li>`).join('');
+    $('#video-picker-empty').hidden = matched.length > 0 || !query.trim();
+    $('#video-picker-clear').hidden = !query;
+    const active = $(`#video-option-${videoPicker.active}`);
+    if (active) active.scrollIntoView({ block: 'nearest' });
+  }
+  function openVideoPicker() {
+    videoPicker.open = true;
+    videoPicker.query = '';
+    $('#video-picker-query').value = '';
+    videoPicker.active = Math.max(0, ['全部', ...videos.map(v => v.bvid)].indexOf(state.video));
+    $('#video-picker-panel').hidden = false;
+    $('#video-picker-toggle').setAttribute('aria-expanded', 'true');
+    renderVideoPickerList();
+    $('#video-picker-query').focus();
+  }
+  function chooseVideo(value) {
+    state.video = value;
+    state.hero = '全部';
+    closeVideoPicker();
+    render();
+    $('#video-picker-toggle').focus();
+  }
+  $('#video-picker-toggle').addEventListener('click', event => {
+    event.stopPropagation();
+    if (videoPicker.open) closeVideoPicker(); else openVideoPicker();
+  });
+  $('#video-picker-query').addEventListener('input', event => {
+    videoPicker.query = event.target.value;
+    videoPicker.active = videoPicker.query.trim() ? 1 : 0;
+    renderVideoPickerList();
+    if (videoPicker.active >= videoPicker.options.length) videoPicker.active = 0;
+    renderVideoPickerList();
+  });
+  $('#video-picker-clear').addEventListener('click', event => {
+    event.stopPropagation();
+    videoPicker.query = '';
+    $('#video-picker-query').value = '';
+    videoPicker.active = 0;
+    renderVideoPickerList();
+    $('#video-picker-query').focus();
+  });
+  $('#video-picker-list').addEventListener('click', event => {
+    const option = event.target.closest('[data-video-option]');
+    if (option) chooseVideo(option.dataset.videoOption);
+  });
+  $('#video-picker-panel').addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); closeVideoPicker(); $('#video-picker-toggle').focus(); }
+    if (event.key === 'ArrowDown') { event.preventDefault(); videoPicker.active = Math.min(videoPicker.options.length - 1, videoPicker.active + 1); renderVideoPickerList(); }
+    if (event.key === 'ArrowUp') { event.preventDefault(); videoPicker.active = Math.max(0, videoPicker.active - 1); renderVideoPickerList(); }
+    if (event.key === 'Enter') { event.preventDefault(); const option = videoPicker.options[videoPicker.active]; if (option) chooseVideo(option.value); }
+  });
+  document.addEventListener('click', event => {
+    if (videoPicker.open && !event.target.closest('#video-picker')) closeVideoPicker();
+  });
+  $('#hero-filter').addEventListener('change',e=>{state.hero=e.target.value;state.video='全部';closeVideoPicker();render();});
   $('#platform-filter').addEventListener('change',e=>{state.platform=e.target.value;render();});
-  $('#video-filter').addEventListener('change',e=>{state.video=e.target.value;state.hero='全部';render();});
-  $('#reset-filters').addEventListener('click',()=>{setView(state.view,true);});
+  $('#reset-filters').addEventListener('click',()=>{closeVideoPicker();setView(state.view,true);});
   render();
   if (location.hash.startsWith('#idea-')) openDetail(location.hash.slice(6),false);
 })();
