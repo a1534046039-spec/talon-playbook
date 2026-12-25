@@ -22834,5 +22834,374 @@ window.IDEAS = [
     "bvid": "BV1ZoSpzKEAk",
     "hero": "琴女",
     "imageTime": 114
+  },
+  {
+    "id": "bv1krs8z8enp-mechanism",
+    "title": "牛头 WQ 互刷：吞噬灵魂叠生命，贪欲束缚把控制转成续航",
+    "summary": "作者把这套叫天胡定制牛。开局吞噬灵魂让定身叠最大生命值；无限循环往复和大法师把冷却堆起来后，牛头 Q、W 冷却一致，升满都是 10 秒基础冷却，加上 190 左右的 CD，就可以实现 WQ 互刷。互刷的同时无限控制，吞噬灵魂继续叠生命值，生命值再通过贪欲束缚变成续航。",
+    "category": "机制",
+    "tags": [
+      "牛头酋长",
+      "牛头",
+      "老牛",
+      "阿利斯塔",
+      "Alistar",
+      "吞噬灵魂",
+      "无限循环往复",
+      "大法师",
+      "贪欲束缚",
+      "WQ",
+      "互刷",
+      "控制"
+    ],
+    "time": 40,
+    "timeLabel": "00:08–01:03",
+    "image": "assets/frames/bv1krs8z8enp-mechanism.webp",
+    "fullImage": "assets/frames/bv1krs8z8enp-mechanism.jpg",
+    "imageTime": 41,
+    "sections": [
+      {
+        "heading": "为什么是牛头",
+        "items": [
+          "00:08「牛头4个技能」",
+          "00:09「3个控制」",
+          "00:10–00:11「还有一个AOE控制」",
+          "00:12「叠吞噬灵魂的速度」"
+        ],
+        "text": "作者用控制次数解释吞噬灵魂叠得快。字幕没有逐个点名这 3 个控制和那个 AOE 控制分别是哪个技能，这里不补技能名。"
+      },
+      {
+        "heading": "被动治疗和冷却",
+        "items": [
+          "00:19「牛头被动给附近所有」",
+          "00:20–00:21「友方英雄提供治疗效果」",
+          "00:22–00:23「拿助攻可以说是轻轻又松松」",
+          "00:24「CD问题解决了」",
+          "00:25「牛头的强度就是直线上升」",
+          "00:26–00:28「更何况还有吞噬灵魂的无限生命值」"
+        ]
+      },
+      {
+        "heading": "WQ 互刷",
+        "items": [
+          "00:40「牛头QW CD一致」",
+          "00:41–00:42「全部升满为10秒基础冷却」",
+          "00:43「加上190左右的CD」",
+          "00:44–00:45「就可以实现WQ互刷」"
+        ],
+        "text": "00:41 前后画面属性栏能看到技能急速约 190，和字幕「190左右的CD」对得上。这是原片这一局的口径，不是通用门槛实测。"
+      },
+      {
+        "heading": "控制和续航接在一起",
+        "items": [
+          "00:53–00:54「无限循环往复提供高额CD」",
+          "00:55–00:56「通过大法师让WQ实现互刷」",
+          "00:57–00:58「互刷的同时无限控制」",
+          "00:59–01:00「通过吞噬灵魂叠加生命值」",
+          "01:01「生命值又可以通过贪欲束缚」",
+          "01:02–01:03「让牛头无限续航」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:09 · 3个控制",
+        "time": 9,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=9"
+      },
+      {
+        "label": "00:20 · 友方英雄提供治疗效果",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=20"
+      },
+      {
+        "label": "00:40 · 牛头QW CD一致",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=40"
+      },
+      {
+        "label": "00:43 · 加上190左右的CD",
+        "time": 43,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=43"
+      },
+      {
+        "label": "00:56 · 通过大法师让WQ实现互刷",
+        "time": 56,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=56"
+      },
+      {
+        "label": "01:02 · 让牛头无限续航",
+        "time": 62,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=62"
+      }
+    ],
+    "bvid": "BV1krS8z8ENp",
+    "hero": "牛头酋长"
+  },
+  {
+    "id": "bv1krs8z8enp-hexes",
+    "title": "海克斯顺序：吞噬灵魂、无限循环往复、大法师、贪欲束缚",
+    "summary": "开局小刷新后拿下吞噬灵魂。第二个海克斯拿下无限循环往复。第三个海克斯作者说不管怎么样都是选择大法师。最后一个海克斯里甚至还有贪欲束缚。",
+    "category": "海克斯",
+    "tags": [
+      "牛头酋长",
+      "牛头",
+      "阿利斯塔",
+      "Alistar",
+      "吞噬灵魂",
+      "无限循环往复",
+      "大法师",
+      "贪欲束缚",
+      "野蛮冲撞",
+      "技能急速"
+    ],
+    "time": 5,
+    "timeLabel": "00:04–00:52",
+    "image": "assets/frames/bv1krs8z8enp-hexes.webp",
+    "fullImage": "assets/frames/bv1krs8z8enp-hexes.jpg",
+    "imageTime": 49,
+    "sections": [
+      {
+        "heading": "第一个：吞噬灵魂",
+        "items": [
+          "00:04「开局小D一下」",
+          "00:05「拿下吞噬灵魂」",
+          "00:06「定身一次」",
+          "00:07「获得30最大生命值」"
+        ],
+        "text": "00:05 卡面写：定身一个敌方英雄时会提供30最大生命值。如果是你的第二个强化符文，会自带300生命值。本局是开局第一个海克斯，字幕只讲定身一次获得30最大生命值，不把「第二个强化符文自带300生命值」算进这局收益。"
+      },
+      {
+        "heading": "第二个：无限循环往复",
+        "items": [
+          "00:13–00:14「第二凯厄斯全部刷光」",
+          "00:15「拿下无限循环往复」",
+          "00:16–00:17「获得60CD每参与一个击杀」",
+          "00:18「获得3点技能急速」"
+        ],
+        "text": "00:15 卡面写：获得60技能急速，外加每次参与击杀3技能急速。画面提示还写了「当前技能急速：60」。字幕里的「60CD」按这张卡面理解为技能急速。"
+      },
+      {
+        "heading": "第三个：大法师",
+        "items": [
+          "00:36「第三个海克斯」",
+          "00:37「大法师残忍刷脸」",
+          "00:38–00:39「不管怎么样都是选择大法师」"
+        ],
+        "text": "00:37 大法师卡面可见：释放一个技能会返还另一个随机技能的花费，数额相当于30%原技能冷却时间。左侧首字略被裁切，按可见文字记录。"
+      },
+      {
+        "heading": "最后一个：贪欲束缚",
+        "items": [
+          "00:46–00:47「最后一个海克斯全部D光」",
+          "00:48「甚至还有贪欲束缚」",
+          "00:49「用w控制一下」",
+          "00:50「有额外伤害」",
+          "00:51「以及法强生命值加成的」",
+          "00:52「治疗效果」"
+        ],
+        "text": "00:49 贪欲束缚卡面写：用你的【野蛮冲撞】技能定身或缚地敌方英雄时造成额外伤害并对你进行治疗。卡面标了 [W]。字幕补充的是「法强生命值加成的治疗效果」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:05 · 拿下吞噬灵魂",
+        "time": 5,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=5"
+      },
+      {
+        "label": "00:07 · 获得30最大生命值",
+        "time": 7,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=7"
+      },
+      {
+        "label": "00:15 · 拿下无限循环往复",
+        "time": 15,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=15"
+      },
+      {
+        "label": "00:18 · 获得3点技能急速",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=18"
+      },
+      {
+        "label": "00:38 · 不管怎么样都是选择大法师",
+        "time": 38,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=38"
+      },
+      {
+        "label": "00:48 · 甚至还有贪欲束缚",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=48"
+      }
+    ],
+    "bvid": "BV1krS8z8ENp",
+    "hero": "牛头酋长"
+  },
+  {
+    "id": "bv1krs8z8enp-build",
+    "title": "出装：不要心之钢，带饭盒后按坦度或伤害补",
+    "summary": "作者建议牛头尽量不要出心之钢，直接堆 CD 和坦度。出装带个饭盒；其余想要坦度就补千变者振奋，想要伤害就补蜕生峡谷。这些叫法保留原片用词。",
+    "category": "出装",
+    "tags": [
+      "牛头酋长",
+      "牛头",
+      "阿利斯塔",
+      "Alistar",
+      "心之钢",
+      "饭盒",
+      "千变者振奋",
+      "蜕生峡谷",
+      "坦度",
+      "CD"
+    ],
+    "time": 30,
+    "timeLabel": "00:29–01:09",
+    "image": "assets/frames/bv1krs8z8enp-build.webp",
+    "fullImage": "assets/frames/bv1krs8z8enp-build.jpg",
+    "imageTime": 66,
+    "sections": [
+      {
+        "heading": "尽量不要出心之钢",
+        "items": [
+          "00:29「牛头这个英雄」",
+          "00:30–00:31「尽量还是不要出心之钢」",
+          "00:32「叠钢难受的同时」",
+          "00:33「生命值收益非常低」",
+          "00:34–00:35「建议直接堆CD和坦度就可以」"
+        ]
+      },
+      {
+        "heading": "饭盒，再按需求补",
+        "items": [
+          "01:04「出装带个饭盒」",
+          "01:05「其余的想要坦度」",
+          "01:06「补千变者振奋」",
+          "01:07「想要伤害」",
+          "01:08「补蜕生峡谷」",
+          "01:09「成型速度极快」"
+        ],
+        "text": "「饭盒」「千变者振奋」「蜕生峡谷」都是原片字幕用词。01:04 到 01:08 画面叠了装备图标，但没有打出官方全名，装备栏格子也较小，不按图标改写成别的官方装备名。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:30 · 尽量还是不要出心之钢",
+        "time": 30,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=30"
+      },
+      {
+        "label": "00:34 · 建议直接堆CD和坦度就可以",
+        "time": 34,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=34"
+      },
+      {
+        "label": "01:04 · 出装带个饭盒",
+        "time": 64,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=64"
+      },
+      {
+        "label": "01:06 · 补千变者振奋",
+        "time": 66,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=66"
+      },
+      {
+        "label": "01:08 · 补蜕生峡谷",
+        "time": 68,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=68"
+      }
+    ],
+    "bvid": "BV1krS8z8ENp",
+    "hero": "牛头酋长"
+  },
+  {
+    "id": "bv1krs8z8enp-play",
+    "title": "实战：蹲草顶人，顶到一次就能把血量顶回来",
+    "summary": "成型后作者说对面完全奈何不了你。这波蹲草再顶死维克托，并打出无限击飞。后面尽管被波比挡住 W，德莱文还白嫖了三斧并闪现躲掉一次 WQ，血量掉下 60%，但只要顶到一次，血量瞬间回满。",
+    "category": "操作",
+    "tags": [
+      "牛头酋长",
+      "牛头",
+      "阿利斯塔",
+      "Alistar",
+      "蹲草",
+      "WQ",
+      "击飞",
+      "维克托",
+      "波比",
+      "德莱文",
+      "续航"
+    ],
+    "time": 71,
+    "timeLabel": "01:10–01:26",
+    "image": "assets/frames/bv1krs8z8enp-play.webp",
+    "fullImage": "assets/frames/bv1krs8z8enp-play.jpg",
+    "imageTime": 71,
+    "sections": [
+      {
+        "heading": "蹲草再顶",
+        "items": [
+          "01:10「对面完全奈何不了你」",
+          "01:11「这波蹲草」",
+          "01:12–01:13「再顶死维克托」",
+          "01:14「无限击飞」"
+        ]
+      },
+      {
+        "heading": "被挡、被白嫖之后仍能回满",
+        "items": [
+          "01:15「尽管被波比挡住w」",
+          "01:16–01:17「德莱文白嫖了三斧」",
+          "01:18「并且闪现躲掉一次WQ」",
+          "01:19–01:20「血量掉下60%」",
+          "01:21「但只要顶到一次」",
+          "01:22「血量瞬间回满」"
+        ],
+        "text": "「血量掉下60%」和「血量瞬间回满」是原片字幕对这一波的描述，没有另给精确血量数字。"
+      },
+      {
+        "heading": "收尾",
+        "items": [
+          "01:23「德莱文就不一样了」",
+          "01:24「拼了命的拉扯」",
+          "01:25–01:26「不如别人天胡的随意一脚」"
+        ],
+        "text": "原片没有讲技能加点顺序，这张卡不补加点。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:11 · 这波蹲草",
+        "time": 71,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=71"
+      },
+      {
+        "label": "01:12 · 再顶死维克托",
+        "time": 72,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=72"
+      },
+      {
+        "label": "01:14 · 无限击飞",
+        "time": 74,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=74"
+      },
+      {
+        "label": "01:18 · 并且闪现躲掉一次WQ",
+        "time": 78,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=78"
+      },
+      {
+        "label": "01:21 · 但只要顶到一次",
+        "time": 81,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=81"
+      },
+      {
+        "label": "01:22 · 血量瞬间回满",
+        "time": 82,
+        "url": "https://www.bilibili.com/video/BV1krS8z8ENp/?t=82"
+      }
+    ],
+    "bvid": "BV1krS8z8ENp",
+    "hero": "牛头酋长"
   }
 ];
