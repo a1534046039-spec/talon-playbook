@@ -23203,5 +23203,1009 @@ window.IDEAS = [
     ],
     "bvid": "BV1krS8z8ENp",
     "hero": "牛头酋长"
+  },
+  {
+    "id": "bv1wusvzdetu-mechanism",
+    "title": "究极大泥鳅：大法师鳄鱼把 E 冷却压到 2.1 秒以下，实现 QE 互刷",
+    "summary": "作者把这套叫究极大泥鳅。鳄鱼 Q 全等级冷却 7 秒，E 升满还需要 10 秒冷却。所以只要让 E 的冷却到 2.1 秒以下，就可以实现 QE 互刷。实测不带纯粹主义者时要 285 的 CD 才实现，带纯粹也需要 180 CD 才能实现。",
+    "category": "机制",
+    "tags": [
+      "鳄鱼",
+      "雷克顿",
+      "沙漠屠夫",
+      "泥鳅",
+      "Renekton",
+      "大法师",
+      "纯粹主义者 - 术师",
+      "回归基本功",
+      "旋转至胜",
+      "QE互刷"
+    ],
+    "time": 20,
+    "timeLabel": "00:16–00:32",
+    "image": "assets/frames/bv1wusvzdetu-mechanism.webp",
+    "fullImage": "assets/frames/bv1wusvzdetu-mechanism.jpg",
+    "imageTime": 20,
+    "sections": [
+      {
+        "heading": "冷却门槛",
+        "items": [
+          "00:18 前后字幕讲鳄鱼 Q 全等级冷却 7 秒",
+          "随后字幕「而E升满还需要10秒冷却」",
+          "00:20「7x0.3=2.1」「所以只要让E的冷却」",
+          "「到2.1秒以下」「就可以实现QE互刷」"
+        ],
+        "text": "2.1 秒来自画面算式 7×0.3=2.1，是原片口径。"
+      },
+      {
+        "heading": "带不带纯粹的 CD",
+        "items": [
+          "00:24「难度比较高」",
+          "「实测不带纯粹285的CD实现」",
+          "00:28「带纯粹也需要」「180CD才能实现」"
+        ],
+        "text": "「纯粹」对应第二个海克斯卡面「纯粹主义者 - 术师」。285 与 180 是原片实测口径，未做当前版本复测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 拿下大法师",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=16"
+      },
+      {
+        "label": "00:20 · 7x0.3=2.1",
+        "time": 20,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=20"
+      },
+      {
+        "label": "00:28 · 带纯粹也需要",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=28"
+      }
+    ],
+    "bvid": "BV1WUSVzDETU",
+    "hero": "鳄鱼"
+  },
+  {
+    "id": "bv1wusvzdetu-hexes",
+    "title": "海克斯顺序：大法师、纯粹主义者 - 术师、回归基本功、旋转至胜",
+    "summary": "第一个海克斯全部刷新后拿下大法师。第二个海克斯字幕称「二老婆」，卡面是纯粹主义者 - 术师，提供加法计算的 10% 冷却缩减，并且攻速转化为 CD，大幅降低 QE 互刷难度。第四个海克斯全部刷新后拿下回归基本功。最后一个海克斯旋转至胜刷出后光速拿下。",
+    "category": "海克斯",
+    "tags": [
+      "鳄鱼",
+      "雷克顿",
+      "沙漠屠夫",
+      "泥鳅",
+      "Renekton",
+      "大法师",
+      "纯粹主义者 - 术师",
+      "回归基本功",
+      "旋转至胜",
+      "QE互刷",
+      "旋转制胜"
+    ],
+    "time": 16,
+    "timeLabel": "00:16–01:16",
+    "image": "assets/frames/bv1wusvzdetu-hexes.webp",
+    "fullImage": "assets/frames/bv1wusvzdetu-hexes.jpg",
+    "imageTime": 16,
+    "sections": [
+      {
+        "heading": "前两个海克斯",
+        "items": [
+          "00:16「第一个海克斯全部D光」「拿下大法师」",
+          "00:33 前后「第二个海克斯二老婆」「纯粹主义者刷脸」「果断拿下」",
+          "「提供加法计算的」「10%冷却缩减」「并且攻速转化为CD」",
+          "00:40「大幅降低了QE互刷的难度」"
+        ],
+        "text": "卡面标题为「纯粹主义者 - 术师」。字幕「纯粹主义者刷脸」与卡面一致。"
+      },
+      {
+        "heading": "回归基本功",
+        "items": [
+          "01:00「第四个海克斯全部D光」「拿下回归基本功」",
+          "「获得35%技能伤害」「治疗效果和70CD」",
+          "「不仅可以增幅QE伤害」",
+          "「Q的回血和毁坏仪式的护盾」「都可以吃满收益」",
+          "01:08「并且70CD也大幅」「加快了成型的速度」"
+        ],
+        "text": "卡面写明：你的终极技能已被封印。获得 35% 技能伤害、治疗效果、护盾和 70 技能急速。"
+      },
+      {
+        "heading": "旋转至胜",
+        "items": [
+          "01:12「最后一个海克斯」「旋转制胜刷脸」「光速拿下」",
+          "01:16「旋转的Q和E」「都被算作旋转技能」「吃满CD和增伤」"
+        ],
+        "text": "字幕写作「旋转制胜」，既有图鉴卡面用名是「旋转至胜」。这里按卡面用名记录，字幕用字保留在引用里。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 拿下大法师",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=16"
+      },
+      {
+        "label": "00:33 · 纯粹主义者刷脸",
+        "time": 33,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=33"
+      },
+      {
+        "label": "01:00 · 拿下回归基本功",
+        "time": 60,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=60"
+      },
+      {
+        "label": "01:12 · 旋转制胜刷脸",
+        "time": 72,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=72"
+      }
+    ],
+    "bvid": "BV1WUSVzDETU",
+    "hero": "鳄鱼"
+  },
+  {
+    "id": "bv1wusvzdetu-build",
+    "title": "出装内定：狂妄、死亡之舞、无穷饥渴、大穿，再加青龙刀和毁坏仪式",
+    "summary": "拿到纯粹主义者之后，作者说所以我们还是选择经典的狂妄无穷饥渴套装，出装也已经内定。字幕列出狂妄、死舞、无穷饥渴、大穿，以及青龙刀加毁坏仪式。这些装备提供 CD。",
+    "category": "出装",
+    "tags": [
+      "鳄鱼",
+      "雷克顿",
+      "沙漠屠夫",
+      "泥鳅",
+      "Renekton",
+      "大法师",
+      "纯粹主义者 - 术师",
+      "回归基本功",
+      "旋转至胜",
+      "QE互刷",
+      "狂妄",
+      "死亡之舞",
+      "无穷饥渴",
+      "大穿",
+      "青龙刀",
+      "毁坏仪式"
+    ],
+    "time": 44,
+    "timeLabel": "00:32–00:56",
+    "image": "assets/frames/bv1wusvzdetu-build.webp",
+    "fullImage": "assets/frames/bv1wusvzdetu-build.jpg",
+    "imageTime": 44,
+    "sections": [
+      {
+        "heading": "六件套",
+        "items": [
+          "00:32「所以我们还是选择经典的」「狂妄无穷饥渴套装」",
+          "00:40「出装也已经内定」",
+          "00:44「狂妄死舞无穷饥渴大穿」",
+          "「青龙刀加毁坏仪式」「这些装备提供CD」"
+        ],
+        "text": "「死舞」「大穿」「青龙刀」保留原片简称。画面装备栏能看到对应图标，但没有逐件打出官方全名，这里不改写成未出现的全名。毁坏仪式在画面说明里可见「怒火与破坏」，持续获得暴击几率。"
+      },
+      {
+        "heading": "为什么这样配",
+        "items": [
+          "00:48「最重要的是」「死舞的持续作战能力」「以及和毁坏仪式的联动」",
+          "00:52「高频重刷盾」「抵消死舞的流血效果」",
+          "「大穿就不用多说了」「想要伤害高」「必不可少的装备」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:32 · 狂妄无穷饥渴套装",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=32"
+      },
+      {
+        "label": "00:44 · 狂妄死舞无穷饥渴大穿",
+        "time": 44,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=44"
+      },
+      {
+        "label": "00:52 · 高频重刷盾",
+        "time": 52,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=52"
+      }
+    ],
+    "bvid": "BV1WUSVzDETU",
+    "hero": "鳄鱼"
+  },
+  {
+    "id": "bv1wusvzdetu-play",
+    "title": "团战游龙：哪里人多就往哪里钻，Q 的目标越多回血越多",
+    "summary": "成型后作者说要伤害有伤害，要抗伤有抗伤，要位移有位移，要回复有回复，已经可以在团战游龙，没有任何对手。复活直接抵达打架现场，哪里人多就往哪里钻。即便不小心被控制也无所谓，死舞的 30% 抗伤发挥巨大作用。",
+    "category": "操作",
+    "tags": [
+      "鳄鱼",
+      "雷克顿",
+      "沙漠屠夫",
+      "泥鳅",
+      "Renekton",
+      "大法师",
+      "纯粹主义者 - 术师",
+      "回归基本功",
+      "旋转至胜",
+      "QE互刷",
+      "游龙",
+      "钻"
+    ],
+    "time": 92,
+    "timeLabel": "01:20–01:40",
+    "image": "assets/frames/bv1wusvzdetu-play.webp",
+    "fullImage": "assets/frames/bv1wusvzdetu-play.jpg",
+    "imageTime": 92,
+    "sections": [
+      {
+        "heading": "进场",
+        "items": [
+          "01:20「这个大法师玩法」「双重增伤」「加上成型速度快」",
+          "01:24「要伤害有伤害」「要抗伤有抗伤」「要位移有位移」「要回复有回复」",
+          "01:28「已经可以在团战游龙」「没有任何对手」",
+          "「复活直接抵达打架现场」"
+        ]
+      },
+      {
+        "heading": "钻人堆和抗控制",
+        "items": [
+          "01:32「哪里人多就往哪里钻」「Q的目标越多」「回血越多」",
+          "「即便不小心被控制也无所谓」",
+          "01:36「死舞的30%抗伤」「发挥巨大作用」",
+          "01:40「控制结束全部走不掉」「离着十万八千里」"
+        ],
+        "text": "原片没有讲技能加点顺序。"
+      }
+    ],
+    "references": [
+      {
+        "label": "01:20 · 这个大法师玩法",
+        "time": 80,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=80"
+      },
+      {
+        "label": "01:32 · 哪里人多就往哪里钻",
+        "time": 92,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=92"
+      },
+      {
+        "label": "01:36 · 死舞的30%抗伤",
+        "time": 96,
+        "url": "https://www.bilibili.com/video/BV1WUSVzDETU/?t=96"
+      }
+    ],
+    "bvid": "BV1WUSVzDETU",
+    "hero": "鳄鱼"
+  },
+  {
+    "id": "bv1nsuezmezh-mechanism",
+    "title": "叫鸡流蛮王：不需要太高 CD 就能 QW 互刷，W 减攻击力可以叠加",
+    "summary": "作者说大法师蛮王点一换 E，CD 来到 193 就能和 Q 互刷，直接化身飞陀螺。但叫鸡流蛮王不需要太高 CD 就能 QW 互刷，原因在于蛮王 QW 的固定 CD 差不多。要想一次性叫十只鸡，把对面攻击力消磨变负，得拿到 W 的回响绽放。",
+    "category": "机制",
+    "tags": [
+      "蛮王",
+      "泰达米尔",
+      "Tryndamere",
+      "叫鸡",
+      "大法师",
+      "回响绽放",
+      "纯粹主义者 - 术师",
+      "QW互刷"
+    ],
+    "time": 36,
+    "timeLabel": "00:20–00:55",
+    "image": "assets/frames/bv1nsuezmezh-mechanism.webp",
+    "fullImage": "assets/frames/bv1nsuezmezh-mechanism.jpg",
+    "imageTime": 36,
+    "sections": [
+      {
+        "heading": "和陀螺流的差别",
+        "items": [
+          "开场字幕「一次性叫十只鸡」「让对手全都软趴无力」",
+          "「众所周知」「大法师蛮王点一换E」",
+          "「CD来到193就能和Q互刷」「直接化身飞陀螺」",
+          "「但叫鸡流蛮王」「不需要太高CD就能QW互刷」",
+          "「原因在于」「蛮王QW的固定CD差不多」"
+        ],
+        "text": "193 是原片对大法师陀螺蛮王的口径。叫鸡流强调不需要太高 CD。"
+      },
+      {
+        "heading": "W 的减攻击力",
+        "items": [
+          "「要想一次性叫十只鸡」",
+          "「将对面攻击力消磨变负」",
+          "「得拿到W的回响绽放」",
+          "「蛮王W的减速虽然不叠加」",
+          "「但减攻击力可以叠加」",
+          "「满级能减80点攻击力」「持续四秒」",
+          "「减速不是控制」",
+          "「不能受到海斗控制免疫的影响」",
+          "「理论上只要一直叫鸡」「对面就一直胶黏走不动道」"
+        ],
+        "text": "「回响绽放」保留原片用词。图鉴正文里没有单独核定这个名字的国服全称。"
+      }
+    ],
+    "references": [
+      {
+        "label": "大法师蛮王点一换E",
+        "time": 30,
+        "url": "https://www.bilibili.com/video/BV1NSUezmEZH/?t=30"
+      },
+      {
+        "label": "CD来到193就能和Q互刷",
+        "time": 36,
+        "url": "https://www.bilibili.com/video/BV1NSUezmEZH/?t=36"
+      },
+      {
+        "label": "得拿到W的回响绽放",
+        "time": 48,
+        "url": "https://www.bilibili.com/video/BV1NSUezmEZH/?t=48"
+      }
+    ],
+    "bvid": "BV1NSUezmEZH",
+    "hero": "蛮王"
+  },
+  {
+    "id": "bv1nsuezmezh-hexes",
+    "title": "海克斯：大法师和回响绽放，还可以拿 W 的 CD、纯粹主义者 - 术师等 CD 类海克斯",
+    "summary": "海克斯除了大法师和回响绽放，还可以拿 W 的 CD、纯粹主义术士等各种 CD 类海克斯。画面提示写着「面包和果酱：你的 W 获得 100 技能急速」，以及「纯粹主义者 - 术师」。",
+    "category": "海克斯",
+    "tags": [
+      "蛮王",
+      "泰达米尔",
+      "Tryndamere",
+      "叫鸡",
+      "大法师",
+      "回响绽放",
+      "纯粹主义者 - 术师",
+      "QW互刷",
+      "面包和果酱",
+      "W的CD"
+    ],
+    "time": 78,
+    "timeLabel": "海克斯段",
+    "image": "assets/frames/bv1nsuezmezh-hexes.webp",
+    "fullImage": "assets/frames/bv1nsuezmezh-hexes.jpg",
+    "imageTime": 78,
+    "sections": [
+      {
+        "heading": "字幕",
+        "items": [
+          "「海克斯除了大法师和回响绽放」",
+          "「还可以拿W的CD、纯粹主义术士等」",
+          "「各种CD类海克斯」"
+        ],
+        "text": "字幕「纯粹主义术士」对应画面卡名「纯粹主义者 - 术师」。"
+      },
+      {
+        "heading": "画面提示",
+        "items": [
+          "画面提示「面包和果酱」「你的W获得100技能急速。」",
+          "画面提示「纯粹主义者 - 术师」「获得10%冷却缩减。核心转换：你的所有攻击速度都会被转化为技能急速。」"
+        ],
+        "text": "字幕说的「W的CD」和画面「面包和果酱」同时出现，按原片并列记录，不额外断言二者是否就是同一个海克斯。"
+      }
+    ],
+    "references": [
+      {
+        "label": "还可以拿W的CD、纯粹主义术士等",
+        "time": 78,
+        "url": "https://www.bilibili.com/video/BV1NSUezmEZH/?t=78"
+      }
+    ],
+    "bvid": "BV1NSUezmEZH",
+    "hero": "蛮王"
+  },
+  {
+    "id": "bv1nsuezmezh-build",
+    "title": "出装依旧是 AP 流：视界专注、推推棒、星界驱驰、冰心",
+    "summary": "这套叫鸡流的出装依旧是 AP 流。主要原因是 Q 和 E 都为 AP 加成，W 则是固定数值。这套可以出视界专注、推推棒、星界驱驰、冰心。",
+    "category": "出装",
+    "tags": [
+      "蛮王",
+      "泰达米尔",
+      "Tryndamere",
+      "叫鸡",
+      "大法师",
+      "回响绽放",
+      "纯粹主义者 - 术师",
+      "QW互刷",
+      "视界专注",
+      "推推棒",
+      "星界驱驰",
+      "冰心",
+      "AP"
+    ],
+    "time": 66,
+    "timeLabel": "出装段",
+    "image": "assets/frames/bv1nsuezmezh-build.webp",
+    "fullImage": "assets/frames/bv1nsuezmezh-build.jpg",
+    "imageTime": 66,
+    "sections": [
+      {
+        "heading": "为什么走 AP",
+        "items": [
+          "「这套叫鸡流的出装」「依旧是AP流」",
+          "「主要原因是Q和E都为AP加成」",
+          "「W则是固定数值」"
+        ]
+      },
+      {
+        "heading": "列出的装备",
+        "items": [
+          "「这套可以出」",
+          "「视界专注、推推棒、星界驱驰、冰心」"
+        ],
+        "text": "「推推棒」「冰心」保留原片简称，字幕没有打出这两件的官方全名。原片没有讲购买顺序。"
+      }
+    ],
+    "references": [
+      {
+        "label": "视界专注、推推棒、星界驱驰、冰心",
+        "time": 66,
+        "url": "https://www.bilibili.com/video/BV1NSUezmEZH/?t=66"
+      }
+    ],
+    "bvid": "BV1NSUezmEZH",
+    "hero": "蛮王"
+  },
+  {
+    "id": "bv1nsuezmezh-play",
+    "title": "前期疯狂叫鸡胶黏对手，后期 CD 到 195 以上再转陀螺流",
+    "summary": "这套初期可以疯狂叫鸡，无限胶黏对手。后期 CD 到了 195 以上，就可以转为陀螺流蛮王。作者说先从自家水晶转陀螺转到对面水晶，绕场一周，就在对面泉水面前疯狂叫鸡。",
+    "category": "操作",
+    "tags": [
+      "蛮王",
+      "泰达米尔",
+      "Tryndamere",
+      "叫鸡",
+      "大法师",
+      "回响绽放",
+      "纯粹主义者 - 术师",
+      "QW互刷",
+      "陀螺",
+      "泉水"
+    ],
+    "time": 88,
+    "timeLabel": "后期转陀螺",
+    "image": "assets/frames/bv1nsuezmezh-play.webp",
+    "fullImage": "assets/frames/bv1nsuezmezh-play.jpg",
+    "imageTime": 88,
+    "sections": [
+      {
+        "heading": "前后期切换",
+        "items": [
+          "「这套初期可以疯狂叫鸡」「无限胶黏对手」",
+          "「后期CD到了195以上」",
+          "「就可以转为陀螺流蛮王」"
+        ]
+      },
+      {
+        "heading": "绕场",
+        "items": [
+          "「你就这样玩」",
+          "「先从自家水晶」",
+          "「转陀螺转到对面水晶」",
+          "「绕场一周」",
+          "「就在对面泉水面前疯狂叫鸡」",
+          "「对面阵容但凡两个AD以上」",
+          "「碰到叫鸡流蛮王都会无比窒息」"
+        ],
+        "text": "原片没有讲技能加点顺序。"
+      }
+    ],
+    "references": [
+      {
+        "label": "后期CD到了195以上",
+        "time": 84,
+        "url": "https://www.bilibili.com/video/BV1NSUezmEZH/?t=84"
+      },
+      {
+        "label": "就在对面泉水面前疯狂叫鸡",
+        "time": 88,
+        "url": "https://www.bilibili.com/video/BV1NSUezmEZH/?t=88"
+      }
+    ],
+    "bvid": "BV1NSUezmEZH",
+    "hero": "蛮王"
+  },
+  {
+    "id": "bv1a1cdzdecv-mechanism",
+    "title": "巨魔之王六种玩法：从贪欲束缚 E 回血，到王冠大招斩杀",
+    "summary": "片头标题是「巨魔之王-6种玩法」。作者按六套讲：第一套贪欲束缚 E + 死亡之环；第二套大法师+贪欲束缚E；第三套地形专家+大法师；第四套钴蓝闪光Q巨魔；第五套术士+低音轰鸣或者屹立不倒；第六套王冠大招斩杀流。",
+    "category": "机制",
+    "tags": [
+      "巨魔",
+      "巨魔之王",
+      "Trundle",
+      "六种玩法",
+      "贪欲束缚",
+      "死亡之环",
+      "大法师",
+      "地形专家",
+      "钴蓝闪光",
+      "术士"
+    ],
+    "time": 2,
+    "timeLabel": "片头至六套标题",
+    "image": "assets/frames/bv1a1cdzdecv-mechanism.webp",
+    "fullImage": "assets/frames/bv1a1cdzdecv-mechanism.jpg",
+    "imageTime": 2,
+    "sections": [
+      {
+        "heading": "六套",
+        "items": [
+          "片头「巨魔之王-6种玩法」",
+          "「第一套：贪欲束缚 E + 死亡之环」",
+          "「第二套：大法师+贪欲束缚E」",
+          "「第三套：地形专家+大法师」",
+          "「第四套：钴蓝闪光Q巨魔」",
+          "「第五套：术士+低音轰鸣或者屹立不倒」",
+          "「第六套：王冠大招斩杀流！」"
+        ],
+        "text": "小红书收藏标题是「巨魔最爽6种玩法」，封面系列名是「海克斯大乱斗 战士篇 巨魔之王-6种玩法」。这条 B 站片头同样写「巨魔之王-6种玩法」，作者同为乱斗螃蟹。小红书原笔记链接没有公开取得，因此不写入 alsoSources。"
+      },
+      {
+        "heading": "第一套机制",
+        "items": [
+          "「这套玩法是靠：贪欲束缚的E 触发回血！」",
+          "「联动死亡之环！」",
+          "「死亡之环触发的时候」「周围人越多造成的伤害越高！」",
+          "「我们们E之前 一定要开W」",
+          "「后期大招的回血同样可以触发死亡之环！」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "片头 · 巨魔之王-6种玩法",
+        "time": 2,
+        "url": "https://www.bilibili.com/video/BV1a1CDzdECV/?t=2"
+      },
+      {
+        "label": "第一套 · 贪欲束缚 E + 死亡之环",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1a1CDzdECV/?t=18"
+      }
+    ],
+    "bvid": "BV1a1CDzdECV",
+    "hero": "巨魔"
+  },
+  {
+    "id": "bv1a1cdzdecv-hexes",
+    "title": "六套核心海克斯，以及各套点名的适配海克斯",
+    "summary": "第一套适配溢流、回归基本功、歌利亚巨人、科学狂人。第四套推荐联动虚幻武器、低音轰鸣。第六套优先物理转魔法、科学狂人、歌利亚巨人、尤里卡；彩色没有好的海克斯时可以联动夺金。",
+    "category": "海克斯",
+    "tags": [
+      "巨魔",
+      "巨魔之王",
+      "Trundle",
+      "六种玩法",
+      "贪欲束缚",
+      "死亡之环",
+      "大法师",
+      "地形专家",
+      "钴蓝闪光",
+      "术士",
+      "溢流",
+      "回归基本功",
+      "科学狂人",
+      "虚幻武器",
+      "低音轰鸣",
+      "屹立不倒",
+      "王冠",
+      "夺金",
+      "尤里卡"
+    ],
+    "time": 52,
+    "timeLabel": "各套海克斯",
+    "image": "assets/frames/bv1a1cdzdecv-hexes.webp",
+    "fullImage": "assets/frames/bv1a1cdzdecv-hexes.jpg",
+    "imageTime": 62,
+    "sections": [
+      {
+        "heading": "第一套到第三套",
+        "items": [
+          "第一套适配：「溢流、回归基本功、歌利亚巨人、科学狂人」",
+          "「因为贪欲束缚回血吃生命值 + 法强加成」",
+          "「而且这个版本贪欲束缚 E！」",
+          "第二套：「大法师+贪欲束缚E」",
+          "「单大法师成型条件：需要CD180左右」",
+          "「有术士的情况下：140CD就可以成型！」",
+          "第三套：「地形专家+大法师」，后期成型无限伤害的柱子"
+        ]
+      },
+      {
+        "heading": "第四套到第六套",
+        "items": [
+          "第四套推荐联动：「虚幻武器、低音轰鸣」",
+          "「钴蓝闪光 Q 命中英雄柱上 4 秒的标记」",
+          "「打中标记目标返还 Q 65% 冷却」",
+          "第五套：「术士+低音轰鸣或者屹立不倒」",
+          "「这套是500CD成型最快的一套！」",
+          "「通过术士全部转化成CD」「大约为：130 点技能急速」",
+          "第六套优先配套：「物理转魔法 科学狂人 歌利亚巨人 尤里卡」",
+          "「如果彩色没有好的海克斯 可以联动 夺金」",
+          "「巨魔的E技能不能触发小蜜蜂」「但是可以直接被夺金！」"
+        ],
+        "text": "「术士」保留原片用词。180、140、500、130、65% 都是原片字幕口径。"
+      }
+    ],
+    "references": [
+      {
+        "label": "第一套适配海克斯",
+        "time": 52,
+        "url": "https://www.bilibili.com/video/BV1a1CDzdECV/?t=52"
+      },
+      {
+        "label": "第四套 · 钴蓝闪光",
+        "time": 114,
+        "url": "https://www.bilibili.com/video/BV1a1CDzdECV/?t=114"
+      },
+      {
+        "label": "第六套 · 王冠大招斩杀流",
+        "time": 160,
+        "url": "https://www.bilibili.com/video/BV1a1CDzdECV/?t=160"
+      }
+    ],
+    "bvid": "BV1a1CDzdECV",
+    "hero": "巨魔"
+  },
+  {
+    "id": "bv1a1cdzdecv-build",
+    "title": "各套都展示「出装直接来这套」，图标没有打出装备全名",
+    "summary": "六套都出现「出装直接来这套」的装备图标叠层。画面没有逐件写出装备官方全名，所以这里不把图标认成具体装备名。第三套字幕提到前期优先叠 CD 能量装备。",
+    "category": "出装",
+    "tags": [
+      "巨魔",
+      "巨魔之王",
+      "Trundle",
+      "六种玩法",
+      "贪欲束缚",
+      "死亡之环",
+      "大法师",
+      "地形专家",
+      "钴蓝闪光",
+      "术士",
+      "出装直接来这套"
+    ],
+    "time": 32,
+    "timeLabel": "出装图标段",
+    "image": "assets/frames/bv1a1cdzdecv-build.webp",
+    "fullImage": "assets/frames/bv1a1cdzdecv-build.jpg",
+    "imageTime": 32,
+    "sections": [
+      {
+        "heading": "原片怎么给出装",
+        "items": [
+          "多套字幕「出装直接来这套」",
+          "第三套：「前期优先叠CD能量装备」",
+          "「不用太高的伤害 避免敌方投降！」"
+        ],
+        "text": "装备图标未标注全名，待有更清晰的装备名画面再补。不根据图标猜测全名。"
+      },
+      {
+        "heading": "成型数字",
+        "items": [
+          "第二套单大法师需要 CD 180 左右，有术士时 140 CD 就可以成型",
+          "第五套字幕称 500CD 成型最快的一套"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "出装直接来这套",
+        "time": 32,
+        "url": "https://www.bilibili.com/video/BV1a1CDzdECV/?t=32"
+      }
+    ],
+    "bvid": "BV1a1CDzdECV",
+    "hero": "巨魔"
+  },
+  {
+    "id": "bv1a1cdzdecv-play",
+    "title": "第一套 E 前回血先开 W；第四套用 QA 衔接；后期再看夺金",
+    "summary": "第一套强调巨魔 E 之前一定要开 W，因为 W 开启时自带 25% 治疗增幅。第四套说 QA 衔接丝滑，配上装备后期可以轻松无限喷人。结尾字幕「后期快速6神装备」「学会了直接冲！」。",
+    "category": "操作",
+    "tags": [
+      "巨魔",
+      "巨魔之王",
+      "Trundle",
+      "六种玩法",
+      "贪欲束缚",
+      "死亡之环",
+      "大法师",
+      "地形专家",
+      "钴蓝闪光",
+      "术士",
+      "开W",
+      "QA"
+    ],
+    "time": 46,
+    "timeLabel": "操作细节",
+    "image": "assets/frames/bv1a1cdzdecv-play.webp",
+    "fullImage": "assets/frames/bv1a1cdzdecv-play.jpg",
+    "imageTime": 18,
+    "sections": [
+      {
+        "heading": "第一套",
+        "items": [
+          "「前期我们走向巨魔，扎进人堆里面」",
+          "「E技能命中多个敌人」「回血的同时」「直接触发死亡之环」",
+          "「后期一个柱子就可以秒人！」",
+          "「然后巨魔的W开启的时候自带25%的治疗增幅」",
+          "「我们们E之前 一定要开W」「非常重要！」"
+        ]
+      },
+      {
+        "heading": "第四套和收尾",
+        "items": [
+          "「这套是爆发最高的一套」「喜欢正面打架的就选他」",
+          "「QA 衔接丝滑」",
+          "「配上装备后期可以轻松无限喷人」",
+          "「后期快速6神装备！」「学会了直接冲！」"
+        ],
+        "text": "原片没有单独讲统一的技能加点顺序。第二套字幕有「加点：4 级 W、满级E」。"
+      }
+    ],
+    "references": [
+      {
+        "label": "E之前一定要开W",
+        "time": 46,
+        "url": "https://www.bilibili.com/video/BV1a1CDzdECV/?t=46"
+      },
+      {
+        "label": "QA 衔接丝滑",
+        "time": 120,
+        "url": "https://www.bilibili.com/video/BV1a1CDzdECV/?t=120"
+      }
+    ],
+    "bvid": "BV1a1CDzdECV",
+    "hero": "巨魔"
+  },
+  {
+    "id": "bv1ebsyzkezv-mechanism",
+    "title": "一人成军大头：3 个 Q 都能刷新大招，CD 上来后可以无限开大",
+    "summary": "作者称这是新版海斗大头玩法，一个人就是一个军队。核心是大头 3 个 Q 都可以刷新大招。单个 Q 大约能刷新大招 6 秒的 CD，3 个 Q 就可以刷新大招。前期只要拿到大法师，基本上就能无限开大。",
+    "category": "机制",
+    "tags": [
+      "大头",
+      "黑默丁格",
+      "Heimerdinger",
+      "一人成军",
+      "命运之武器",
+      "术士",
+      "大法师",
+      "仆从大师"
+    ],
+    "time": 60,
+    "timeLabel": "核心机制段",
+    "image": "assets/frames/bv1ebsyzkezv-mechanism.webp",
+    "fullImage": "assets/frames/bv1ebsyzkezv-mechanism.jpg",
+    "imageTime": 60,
+    "sections": [
+      {
+        "heading": "Q 刷新大招",
+        "items": [
+          "「这套核心就是：」「大头3个Q 都可以刷新大招！」",
+          "「而且在使用了一台之后，会自动刷新冷却」",
+          "「单个Q 大约能刷新大招 6 秒的CD」",
+          "「3个Q就可以刷新大招」",
+          "「前期只要拿到大法师」「基本上就能无限开大！」"
+        ],
+        "text": "刷新秒数按字幕「大约 6 秒」记录。"
+      },
+      {
+        "heading": "炮台数量跟着 CD 涨",
+        "items": [
+          "「大招炮台数量会跟着CD疯狂涨」",
+          "「300CD 左右：大招 3 台」",
+          "「350CD 左右：4台左右」",
+          "「面板们CD冲到：400」「就会质变」「一个 Q 就能刷新大招」",
+          "「经过 实战测试」「最多可以叠出 10 个大招炮台」",
+          "「小炮台无缩放！」"
+        ],
+        "text": "这些 CD 和台数是原片口径，未做当前版本实测。"
+      }
+    ],
+    "references": [
+      {
+        "label": "大头3个Q都可以刷新大招",
+        "time": 60,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=60"
+      },
+      {
+        "label": "300CD左右大招3台",
+        "time": 80,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=80"
+      },
+      {
+        "label": "最多可以叠出10个大招炮台",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=90"
+      }
+    ],
+    "bvid": "BV1EbSYzKEZv",
+    "hero": "大头"
+  },
+  {
+    "id": "bv1ebsyzkezv-hexes",
+    "title": "海克斯：命运之武器、术士、大法师、怪兽巢洞，成型推荐再联动仆从大师",
+    "summary": "开局拿到命运之武器。第二个拿到核心海克斯术士。第三个大法师到手。最后一手拿到怪兽巢洞，四个海克斯完成联动。术士把技能转化成 CD，联动怪兽巢洞。作者还说第一下完美海克斯是大法师 + 术士 + 怪兽巢洞 + 仆从大师。",
+    "category": "海克斯",
+    "tags": [
+      "大头",
+      "黑默丁格",
+      "Heimerdinger",
+      "一人成军",
+      "命运之武器",
+      "术士",
+      "大法师",
+      "仆从大师",
+      "怪兽巢洞",
+      "尤里卡",
+      "无限循环往复",
+      "缩小引擎"
+    ],
+    "time": 45,
+    "timeLabel": "海克斯联动段",
+    "image": "assets/frames/bv1ebsyzkezv-hexes.webp",
+    "fullImage": "assets/frames/bv1ebsyzkezv-hexes.jpg",
+    "imageTime": 28,
+    "sections": [
+      {
+        "heading": "本局顺序",
+        "items": [
+          "「开局拿到命运之武器」",
+          "「第二个拿到核心海克斯：术士」",
+          "「第三个：大法师到手」",
+          "「最后一手，拿到怪兽巢洞」",
+          "「四个海克斯完成联动！」",
+          "「术士把技能转化成CD，联动怪兽巢洞」",
+          "「让我们在14分钟CD就来到了恐怖的300！」"
+        ],
+        "text": "「怪兽巢洞」「术士」保留原片字幕用词。"
+      },
+      {
+        "heading": "推荐组合",
+        "items": [
+          "「大法师 + 术士 + 怪兽巢洞 + 仆从大师」",
+          "画面还列出「尤里卡、无限循环往复、缩小引擎、命运之武器」",
+          "「所以有术士一定要拿！ 是成型的关键」",
+          "「如果还能联动到仆从大师」「效果更加震撼！」",
+          "「拿到命运之武器，直接升级视界专注就行」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "海克斯顺序",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=28"
+      },
+      {
+        "label": "四个海克斯完成联动",
+        "time": 45,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=45"
+      },
+      {
+        "label": "大法师 + 术士 + 怪兽巢洞 + 仆从大师",
+        "time": 125,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=125"
+      }
+    ],
+    "bvid": "BV1EbSYzKEZv",
+    "hero": "大头"
+  },
+  {
+    "id": "bv1ebsyzkezv-build",
+    "title": "前期优先 CD 装备过渡，CD 够了再换成最终套装",
+    "summary": "作者说因为成型条件比较苛刻，前期出装优先 CD 装备过渡。CD 够了之后，可以慢慢换成最终套装。画面展示出装合集图标，但没有逐件打出全部官方全名。字幕另说拿到命运之武器，直接升级视界专注就行。",
+    "category": "出装",
+    "tags": [
+      "大头",
+      "黑默丁格",
+      "Heimerdinger",
+      "一人成军",
+      "命运之武器",
+      "术士",
+      "大法师",
+      "仆从大师",
+      "视界专注",
+      "CD装备"
+    ],
+    "time": 125,
+    "timeLabel": "出装段",
+    "image": "assets/frames/bv1ebsyzkezv-build.webp",
+    "fullImage": "assets/frames/bv1ebsyzkezv-build.jpg",
+    "imageTime": 125,
+    "sections": [
+      {
+        "heading": "过渡和最终套",
+        "items": [
+          "「然后出装思路非常重要」「因为成型条件比较苛刻」",
+          "「前期出装直接来这套：」「优先 CD 装备过渡！」",
+          "「CD够了之后」「可以慢慢换成这套最终套装」",
+          "「拿到命运之武器，直接升级视界专注就行」"
+        ],
+        "text": "最终套装只有图标和一句难以辨认的顺口溜字幕，不把图标猜成装备全名。"
+      }
+    ],
+    "references": [
+      {
+        "label": "优先 CD 装备过渡",
+        "time": 110,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=110"
+      },
+      {
+        "label": "出装合集",
+        "time": 125,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=125"
+      }
+    ],
+    "bvid": "BV1EbSYzKEZv",
+    "hero": "大头"
+  },
+  {
+    "id": "bv1ebsyzkezv-play",
+    "title": "前期先存好 3 台炮台再开大，成型后去对面泉水堆炮台",
+    "summary": "反制细节是前期一定要先存好 3 台炮台再起手。先放大招，然后 3 个 Q 直接刷新大招。不要在只有 1–2 个炮台就开大招，因为大招不能刷新 Q 的充能冷却，循环直接断档。成型之后直接去对面泉水。",
+    "category": "操作",
+    "tags": [
+      "大头",
+      "黑默丁格",
+      "Heimerdinger",
+      "一人成军",
+      "命运之武器",
+      "术士",
+      "大法师",
+      "仆从大师",
+      "炮台",
+      "泉水"
+    ],
+    "time": 90,
+    "timeLabel": "操作细节",
+    "image": "assets/frames/bv1ebsyzkezv-play.webp",
+    "fullImage": "assets/frames/bv1ebsyzkezv-play.jpg",
+    "imageTime": 90,
+    "sections": [
+      {
+        "heading": "起手",
+        "items": [
+          "「前期一定要先存好 3 台炮台再起手！」",
+          "「先放大招，然后3个Q直接刷新大招」",
+          "「不要在有1-2个炮台就开大招」",
+          "「因为大招不能刷新Q的充能冷却」",
+          "「循环直接断档！」",
+          "「而且这套玩法，前期还可以一层W满血E」"
+        ]
+      },
+      {
+        "heading": "成型后",
+        "items": [
+          "「成型之后，直接去对面泉水」",
+          "「炮台堆叠起来的之后」",
+          "「无限炮台的同时 就可以无限抗泉水！」",
+          "「学会了直接冲！」"
+        ],
+        "text": "原片没有讲技能加点顺序。"
+      }
+    ],
+    "references": [
+      {
+        "label": "先存好3台炮台再起手",
+        "time": 90,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=90"
+      },
+      {
+        "label": "成型之后直接去对面泉水",
+        "time": 135,
+        "url": "https://www.bilibili.com/video/BV1EbSYzKEZv/?t=135"
+      }
+    ],
+    "bvid": "BV1EbSYzKEZv",
+    "hero": "大头"
   }
 ];
