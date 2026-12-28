@@ -3159,7 +3159,22 @@ window.VIDEOS = [
     "addedOn": "2026-12-28",
     "publishedDisplay": "2026-12-18 13:51:17 北京时间",
     "dateEvidence": "B站 wbi/view 接口 pubdate=2026-12-18 13:51:17 Asia/Shanghai；时长 271 秒，cid 44549277845，作者夜陨zz（mid 26582088）。按 pubdate 计入",
-    "dateVerifiedOn": "2026-12-28"
+    "dateVerifiedOn": "2026-12-28",
+    "quick": {
+      "hexes": [
+        "珠光护手",
+        "珠光手镯"
+      ],
+      "build": [
+        "守护者之刃",
+        "魔切",
+        "视界专注",
+        "法穿棒",
+        "大帽"
+      ],
+      "corePlay": "频繁 Q 小兵刷大招，大招朝敌方后排放；没有大招时不要贪 Q。",
+      "pitfalls": "前期不要裸巫妖，不出残疫、不出影焰；没有珠光时走守护者之刃→魔切→视界专注→法穿棒→大帽，有珠光护手或珠光手镯才改盾书加无尽。"
+    }
   },
   {
     "bvid": "BV1V8UXzVE5A",
@@ -3191,7 +3206,24 @@ window.VIDEOS = [
     "addedOn": "2026-12-28",
     "publishedDisplay": "2026-12-24 17:00:00 北京时间",
     "dateEvidence": "B站 wbi/view 接口 pubdate=2026-12-24 17:00:00 Asia/Shanghai；时长 75 秒，cid 44710823630，作者晚风乱斗（mid 110780688）。按 pubdate 计入",
-    "dateVerifiedOn": "2026-12-28"
+    "dateVerifiedOn": "2026-12-28",
+    "quick": {
+      "hexes": [
+        "狙神飞星",
+        "无限循环",
+        "科学狂人",
+        "尤里卡"
+      ],
+      "build": [
+        "失落章节",
+        "黯炎火炬",
+        "瑞莱的冰晶节杖",
+        "虚空之杖",
+        "影焰"
+      ],
+      "corePlay": "功能副 C：有冰杖后单 E 禁锢、双 E 眩晕；配合套盾队友回血，R 命中英雄会延长，可以 R 闪。",
+      "pitfalls": "鞋子和重伤占两格，只剩四格；不建议把火炬换成眼泪加帝国指令。小课堂内容较为基础，适用于不太会玩但是想玩的朋友。"
+    }
   },
   {
     "bvid": "BV1okSjzHEfW",
@@ -3224,7 +3256,25 @@ window.VIDEOS = [
     "addedOn": "2026-12-28",
     "publishedDisplay": "2026-12-26 12:37:11 北京时间",
     "dateEvidence": "B站 wbi/view 接口 pubdate=2026-12-26 12:37:11 Asia/Shanghai；时长 161 秒，cid 44787108571，作者乱斗螃蟹（mid 3493140895893734）。按 pubdate 计入",
-    "dateVerifiedOn": "2026-12-28"
+    "dateVerifiedOn": "2026-12-28",
+    "quick": {
+      "hexes": [
+        "大法师",
+        "纯粹主义者 - 术师",
+        "低音轰鸣",
+        "多重射击"
+      ],
+      "build": [
+        "残疫",
+        "女神之泪",
+        "炽天使之拥",
+        "视界专注",
+        "黯炎火炬",
+        "蜕生"
+      ],
+      "corePlay": "用 Q 挂上被动标记，一边 WR 互刷一边往泉水或安全位置走。",
+      "pitfalls": "W、R 都要消耗 100 蓝量，大天使和残疫是刚需；喜欢大法师加术士这类居家流派时，开局先别急着刷新海克斯。"
+    }
   },
   {
     "bvid": "BV1GbSszPE77",
@@ -3257,7 +3307,25 @@ window.VIDEOS = [
     "addedOn": "2026-12-28",
     "publishedDisplay": "2026-12-24 11:39:26 北京时间",
     "dateEvidence": "B站 wbi/view 接口 pubdate=2026-12-24 11:39:26 Asia/Shanghai；时长 109 秒，cid 44722946648，作者乱斗螃蟹（mid 3493140895893734）。按 pubdate 计入",
-    "dateVerifiedOn": "2026-12-28"
+    "dateVerifiedOn": "2026-12-28",
+    "quick": {
+      "hexes": [
+        "单曲红人Q",
+        "弹跳蜜蜂",
+        "终极唤醒",
+        "纯粹主义者 - 术师"
+      ],
+      "build": [
+        "朔极之矛",
+        "星蚀",
+        "狂妄",
+        "电震涡流剑",
+        "无穷饥渴",
+        "界弓"
+      ],
+      "corePlay": "用巨魔 Q 自带的普攻特效稳定触发小蜜蜂，满级后基本可以无限 Q。",
+      "pitfalls": "冷却上来后 AD 搭配星蚀、涡流剑，AP 搭配面具、火炬；原片称这套玩法所有英雄都适用，没有给出技能加点顺序。"
+    }
   },
   {
     "bvid": "BV1AoUoz3E27",
@@ -3291,7 +3359,25 @@ window.VIDEOS = [
     "addedOn": "2026-12-28",
     "publishedDisplay": "2026-12-21 12:41:49 北京时间",
     "dateEvidence": "B站 wbi/view 接口 pubdate=2026-12-21 12:41:49 Asia/Shanghai；时长 156 秒，cid 44632705546，作者乱斗螃蟹（mid 3493140895893734）。按 pubdate 计入",
-    "dateVerifiedOn": "2026-12-28"
+    "dateVerifiedOn": "2026-12-28",
+    "quick": {
+      "hexes": [
+        "大法师",
+        "低音轰鸣",
+        "大力",
+        "科学狂人"
+      ],
+      "build": [
+        "视界专注",
+        "纳什之牙",
+        "蜕生",
+        "无尽之刃",
+        "界弓",
+        "无穷饥渴"
+      ],
+      "corePlay": "满级 E 配一级 W 刷莲花；花的数量没有上限，只要蓝够就能无限种。",
+      "pitfalls": "前期正常 AD 对线滚雪球，后期补无穷饥渴堆冷却；锻体优先找法穿和攻击力碎片。"
+    }
   },
   {
     "bvid": "BV1gSmRz5Er3",
@@ -3324,6 +3410,24 @@ window.VIDEOS = [
     "addedOn": "2026-12-28",
     "publishedDisplay": "2026-12-17 12:01:48 北京时间",
     "dateEvidence": "B站 wbi/view 接口 pubdate=2026-12-17 12:01:48 Asia/Shanghai；时长 112 秒，cid 44519130456，作者乱斗螃蟹（mid 3493140895893734）。按 pubdate 计入",
-    "dateVerifiedOn": "2026-12-28"
+    "dateVerifiedOn": "2026-12-28",
+    "quick": {
+      "hexes": [
+        "大法师",
+        "纯粹主义者 - 术师",
+        "低音轰鸣",
+        "无限循环往复"
+      ],
+      "build": [
+        "星蚀",
+        "守护者之刃",
+        "水银之靴",
+        "界弓",
+        "智慧末刃",
+        "朔极之矛"
+      ],
+      "corePlay": "秘术冲拳加嗜血怪兽最快成型，冷却堆到 148 就可以启动；陀螺蛮王满级 Q、只点一级 E。",
+      "pitfalls": "第一套适配屹立不倒、无限循环往复、双刀流、双发快射；命运之武器按套路分别升级星蚀、纳什或视界专注。"
+    }
   }
-]
+];

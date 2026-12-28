@@ -17,3 +17,58 @@ dialog{color:var(--text);background:#19211f;border:1px solid #4a5943;padding:0;b
 
 /* 海斗焚决品牌字标 */
 .brand-mark{font-size:24px}
+
+/* 方案 1/2/4：合卡速查、英雄秒选、手机底栏 */
+.hero[hidden]{display:none!important}
+.workspace{padding-top:18px}
+.hero-picker{border:1px solid #303b33;background:#161d1b;border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.hero-picker-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.hero-picker-head strong{font-size:12px;letter-spacing:1px;color:#d5e2c8}
+.hero-chip-row{display:flex;gap:8px;align-items:flex-start;margin:8px 0}
+.hero-chip-row>span{flex:0 0 32px;font-size:10px;color:#7e8984;padding-top:6px}
+.hero-chips,.hero-letter-row,.hero-grid{display:flex;flex-wrap:wrap;gap:6px}
+.hero-chip,.hero-grid-btn,.letter-btn{border:1px solid #3b4a34;background:#1c261e;color:#bdcfad;border-radius:999px;padding:5px 9px;font-size:11px}
+.hero-chip small{color:#8ea184;margin-left:3px}
+.hero-chip.active,.hero-grid-btn.active,.letter-btn.active{background:#283327;color:var(--lime);border-color:#6f8a4d}
+.letter-btn{min-width:28px;border-radius:6px;padding:4px 7px}
+.hero-grid{margin-top:8px;max-height:132px;overflow:auto}
+.compact-filters{margin:0 0 12px;border:1px solid #2c3334;border-radius:8px;padding:8px 12px;background:#141a19}
+.compact-filters summary{cursor:pointer;font-size:11px;color:#a6b59b}
+.compact-filters .selection-bar{margin-top:10px}
+.combo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.combo-card{background:#192120;border:1px solid #303b33;border-radius:10px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:10px}
+.combo-card:hover{border-color:#75885c}
+.combo-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.combo-head h3{font-size:15px;line-height:1.45;margin:4px 0 0;font-weight:600}
+.combo-quick{display:grid;gap:8px}
+.combo-quick section{background:#141b19;border:1px solid #2b3830;border-radius:7px;padding:8px 10px}
+.combo-quick h4{margin:0 0 5px;font-size:10px;letter-spacing:1px;color:var(--lime);font-weight:600}
+.combo-quick p{margin:0;font-size:12px;line-height:1.65;color:#c5d2b8}
+.quick-tags{display:flex;flex-wrap:wrap;gap:5px}
+.quick-tags span{font-size:11px;color:#d7ecc0;background:#273024;border-radius:3px;padding:3px 6px}
+.quick-build{font-weight:600;color:#f1dfb8!important}
+.combo-details{border-top:1px solid #313c30;padding-top:8px}
+.combo-details summary{cursor:pointer;font-size:12px;color:#c7dbaf}
+.combo-detail-list{display:grid;gap:12px;margin-top:10px}
+.combo-detail{border:1px solid #2c3830;border-radius:8px;padding:10px;background:#141a19}
+.combo-detail-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.combo-shot{display:block;width:100%;min-height:160px;position:relative;border-radius:6px;overflow:hidden;margin-top:8px}
+.combo-shot img{width:100%;height:180px;object-fit:contain;background:#101413}
+.combo-foot{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#8e9e82}
+.combo-foot a:hover{color:var(--lime)}
+.load-more-wrap{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:16px}
+#load-more{padding:9px 16px;border:1px solid #46543d;border-radius:5px;color:#d5edbd;background:#1c261e}
+#load-sentinel{width:100%;height:1px}
+.thumb-bar{display:none}
+@media(max-width:1150px){.combo-grid{grid-template-columns:1fr}}
+@media(max-width:768px){
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .thumb-bar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:#13191af2;border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:6px}
+  .thumb-bar button{position:relative;min-height:44px;border-radius:8px;background:#1c261e;color:#d5e2c8;font-size:12px}
+  .thumb-badge{position:absolute;top:4px;right:10px;min-width:16px;height:16px;border-radius:999px;background:var(--lime);color:#192019;font:10px/16px sans-serif;padding:0 4px}
+  .combo-grid,.idea-grid{grid-template-columns:1fr}
+  .hero-grid{max-height:108px}
+  #toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+  footer{padding-bottom:18px}
+}
+@media(min-width:769px){body{padding-bottom:0}}
