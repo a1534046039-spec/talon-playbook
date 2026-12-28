@@ -1,0 +1,25 @@
+{
+  "name": "海斗焚决",
+  "short_name": "海斗焚决",
+  "description": "海克斯大乱斗玩法检索与原片参考。按英雄、海克斯、装备检索局内速查套路。",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "lang": "zh-CN",
+  "background_color": "#101516",
+  "theme_color": "#101516",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
