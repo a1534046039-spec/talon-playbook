@@ -30,6 +30,8 @@ dialog{color:var(--text);background:#19211f;border:1px solid #4a5943;padding:0;b
 .hero-chip,.hero-grid-btn,.letter-btn{border:1px solid #3b4a34;background:#1c261e;color:#bdcfad;border-radius:999px;padding:5px 9px;font-size:11px}
 .hero-chip small{color:#8ea184;margin-left:3px}
 .hero-chip.active,.hero-grid-btn.active,.letter-btn.active{background:#283327;color:var(--lime);border-color:#6f8a4d}
+.hero-chip-general{border-color:#c8f27c;color:#e8f7c4;background:#24301c;font-weight:600}
+.hero-chip-general small{color:#c8f27c}
 .letter-btn{min-width:28px;border-radius:6px;padding:4px 7px}
 .hero-grid{margin-top:8px;max-height:132px;overflow:auto}
 .compact-filters{margin:0 0 12px;border:1px solid #2c3334;border-radius:8px;padding:8px 12px;background:#141a19}

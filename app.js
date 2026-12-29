@@ -21,6 +21,8 @@
   const comboKey = bvid => `combo:${bvid}`;
   const PAGE_SIZE = 24;
   const RECENT_KEY = 'talon-recent-heroes-v1';
+  const GENERAL_HERO = '通用思路';
+  const isListedHero = hero => Boolean(hero) && hero !== '综合' && hero !== GENERAL_HERO;
   const state = {
     view: 'ideas', category: '全部', hero: '全部', video: '全部', platform: '全部', query: '',
     saved: new Set(), current: null, letter: '', visible: PAGE_SIZE, heroPickerOpen: true
@@ -202,12 +204,15 @@
     } catch { return []; }
   }
   function rememberHero(hero) {
-    if (!hero || hero === '全部' || hero === '综合') return;
+    if (!hero || hero === '全部' || !isListedHero(hero)) return;
     const next = [hero, ...readRecent().filter(item => item !== hero)].slice(0, 8);
     try { localStorage.setItem(RECENT_KEY, JSON.stringify(next)); } catch {}
   }
   function catalogHeroes() {
-    return [...videosByHero.keys()].filter(hero => hero && hero !== '综合');
+    return [...videosByHero.keys()].filter(isListedHero);
+  }
+  function generalHeroCount() {
+    return (videosByHero.get(GENERAL_HERO) || []).length;
   }
   function heroLetter(hero) {
     if (!heroAliases) return hero.slice(0, 1).toUpperCase();
@@ -330,8 +335,10 @@
     const recent = readRecent().filter(hero => heroes.includes(hero));
     $('#recent-heroes').hidden = !recent.length;
     $('#recent-hero-chips').innerHTML = recent.map(hero => `<button type="button" class="hero-chip ${state.hero===hero?'active':''}" data-hero-pick="${escape(hero)}">${escape(hero)}</button>`).join('');
-    const popular = [...videosByHero.entries()].filter(([hero]) => hero && hero !== '综合').sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'zh-CN')).slice(0, 10);
-    $('#popular-hero-chips').innerHTML = `<button type="button" class="hero-chip ${state.hero==='全部'?'active':''}" data-hero-pick="全部">全部</button>` + popular.map(([hero, list]) => `<button type="button" class="hero-chip ${state.hero===hero?'active':''}" data-hero-pick="${escape(hero)}">${escape(hero)} <small>${list.length}</small></button>`).join('');
+    const popular = [...videosByHero.entries()].filter(([hero]) => isListedHero(hero)).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'zh-CN')).slice(0, 10);
+    const generalCount = generalHeroCount();
+    const generalChip = generalCount ? `<button type="button" class="hero-chip hero-chip-general ${state.hero===GENERAL_HERO?'active':''}" data-hero-pick="${GENERAL_HERO}">通用思路 <small>${generalCount}</small></button>` : '';
+    $('#popular-hero-chips').innerHTML = `<button type="button" class="hero-chip ${state.hero==='全部'?'active':''}" data-hero-pick="全部">全部</button>` + generalChip + popular.map(([hero, list]) => `<button type="button" class="hero-chip ${state.hero===hero?'active':''}" data-hero-pick="${escape(hero)}">${escape(hero)} <small>${list.length}</small></button>`).join('');
     const letters = ['全部', ...unique(heroes.map(heroLetter)).sort()];
     $('#hero-letters').innerHTML = letters.map(letter => `<button type="button" class="letter-btn ${state.letter===letter?'active':''}" data-letter="${escape(letter)}">${escape(letter)}</button>`).join('');
     const visible = !state.letter ? [] : heroes.filter(hero => state.letter === '全部' || heroLetter(hero) === state.letter);
@@ -414,7 +421,7 @@
     if (updateHash) history.replaceState(null, '', `#idea-${item.id}`);
   }
   function openInfo(sources = false) {
-    $('#info-content').innerHTML = sources ? `<div class="eyebrow muted">SOURCES & NOTES</div><h2>每个思路，都有来处。</h2><h3>内容来源</h3><p>以<a href="https://space.bilibili.com/434873769/upload/video" target="_blank" rel="noopener noreferrer">太农712 的 B 站视频 ↗</a>为基础，补充用户指定的 B 站与小红书创作者视频。默认批量范围为 2026 年 10 月 13 日起；另按用户指定补录 10 月 9 日原片。截至 12 月 28 日，已核对 ${videos.length} 组公开视频（同主题与跨平台补充出处合并），共 ${ideas.length} 个图文拆解。</p><p>根据各原片配音、画面字幕、装备和海克斯画面归纳；每张思路卡都保留对应原视频、时间点与实际截图。未公开、已删除或未被索引的视频不在这份清单内。</p><h3>不同日期与模式</h3><p>作者评级、数值和机制均按原视频保留；本页未做当前版本游戏实测。自定义测试、版本改动、Bug 或触发限制会在对应思路中说明，请结合原片日期使用。</p><h3>图片与交互参考</h3><ul><li>截图与封面来自对应原视频，版权归原作者及相关权利方。</li><li>背景原画来自 <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Pantheon_0.jpg" target="_blank" rel="noopener noreferrer">Riot Games / Data Dragon ↗</a>。</li><li>检索与分类逻辑参考 <a href="https://www.bilibili.com/blackboard/era/bpQtFXp5di6uI4BZ.html" target="_blank" rel="noopener noreferrer">海斗活动页面 ↗</a>。</li></ul>` : `<div class="eyebrow muted">QUICK START</div><h2>想玩什么，直接搜。</h2><h3>快速调取</h3><p>按 ⌘ K、Ctrl K 或 / 聚焦搜索框。支持英雄别名、拼音首字母、海克斯和装备名称；用空格组合多个关键词。搜「ps」「潘森」「mw」「蛮王」「fn」「风女」都能对上同一英雄。</p><h3>先选英雄，再看搭配</h3><p>首屏英雄秒选格可按最近、热门和首字母定位。原有「全部视频」搜索面板和平台筛选收在折叠区。「视频目录」中的「查看思路」会直接筛出该条视频的套路卡。</p><h3>局内一屏速查</h3><p>主列表按视频合并为套路卡，首屏直接看到推荐海克斯、出装顺序、核心操作和避坑注意。展开后可看原拆解、截图和时间戳；旧链接 #idea-编号 仍会打开对应思路。</p><h3>常用思路留在手边</h3><p>点击 ☆ 可收藏整套套路或原来的单卡。收藏保存在当前浏览器的 talon-saved-v1 中，旧收藏继续可用。</p>`;
+    $('#info-content').innerHTML = sources ? `<div class="eyebrow muted">SOURCES & NOTES</div><h2>每个思路，都有来处。</h2><h3>内容来源</h3><p>以<a href="https://space.bilibili.com/434873769/upload/video" target="_blank" rel="noopener noreferrer">太农712 的 B 站视频 ↗</a>为基础，补充用户指定的 B 站与小红书创作者视频。默认批量范围为 2026 年 10 月 13 日起；另按用户指定补录 10 月 9 日原片。截至 12 月 29 日，已核对 ${videos.length} 组公开视频（同主题与跨平台补充出处合并），共 ${ideas.length} 个图文拆解。</p><p>根据各原片配音、画面字幕、装备和海克斯画面归纳；每张思路卡都保留对应原视频、时间点与实际截图。未公开、已删除或未被索引的视频不在这份清单内。</p><h3>不同日期与模式</h3><p>作者评级、数值和机制均按原视频保留；本页未做当前版本游戏实测。自定义测试、版本改动、Bug 或触发限制会在对应思路中说明，请结合原片日期使用。</p><h3>图片与交互参考</h3><ul><li>截图与封面来自对应原视频，版权归原作者及相关权利方。</li><li>背景原画来自 <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Pantheon_0.jpg" target="_blank" rel="noopener noreferrer">Riot Games / Data Dragon ↗</a>。</li><li>检索与分类逻辑参考 <a href="https://www.bilibili.com/blackboard/era/bpQtFXp5di6uI4BZ.html" target="_blank" rel="noopener noreferrer">海斗活动页面 ↗</a>。</li></ul>` : `<div class="eyebrow muted">QUICK START</div><h2>想玩什么，直接搜。</h2><h3>快速调取</h3><p>按 ⌘ K、Ctrl K 或 / 聚焦搜索框。支持英雄别名、拼音首字母、海克斯和装备名称；用空格组合多个关键词。搜「ps」「潘森」「mw」「蛮王」「fn」「风女」都能对上同一英雄。</p><h3>先选英雄，再看搭配</h3><p>首屏英雄秒选格可按最近、热门和首字母定位。原有「全部视频」搜索面板和平台筛选收在折叠区。「视频目录」中的「查看思路」会直接筛出该条视频的套路卡。</p><h3>局内一屏速查</h3><p>主列表按视频合并为套路卡，首屏直接看到推荐海克斯、出装顺序、核心操作和避坑注意。展开后可看原拆解、截图和时间戳；旧链接 #idea-编号 仍会打开对应思路。</p><h3>常用思路留在手边</h3><p>点击 ☆ 可收藏整套套路或原来的单卡。收藏保存在当前浏览器的 talon-saved-v1 中，旧收藏继续可用。</p>`;
     $('#info-dialog').showModal();
   }
   document.addEventListener('click', async event => {
@@ -484,7 +491,7 @@
   document.querySelectorAll('dialog').forEach(dialog => dialog.addEventListener('click',event=>{ if(event.target===dialog){const b=dialog.getBoundingClientRect();if(event.clientX<b.left||event.clientX>b.right||event.clientY<b.top||event.clientY>b.bottom)dialog.close();}}));
   $('#detail-dialog').addEventListener('close',()=>{if(location.hash.startsWith('#idea-'))history.replaceState(null,'',location.pathname+location.search);});
   window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#idea-'))openDetail(location.hash.slice(6),false);});
-  $('#hero-filter').innerHTML = '<option value="全部">全部英雄</option>' + catalogHeroes().map(hero=>`<option value="${escape(hero)}">${escape(hero)}</option>`).join('');
+  $('#hero-filter').innerHTML = '<option value="全部">全部英雄</option>' + (generalHeroCount() ? `<option value="${GENERAL_HERO}">通用思路（基石通用基础思路）</option>` : '') + catalogHeroes().map(hero=>`<option value="${escape(hero)}">${escape(hero)}</option>`).join('');
   const videoPicker = {
     open: false,
     query: '',

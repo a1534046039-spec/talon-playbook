@@ -27190,5 +27190,1173 @@ window.IDEAS = [
     ],
     "bvid": "BV1gSmRz5Er3",
     "hero": "蛮王"
+  },
+  {
+    "id": "bv1fj27zle4m-mechanism",
+    "title": "蛋白粉奶昔：固定 25% 治疗与护盾强度，再按额外双抗转化",
+    "summary": "棱彩海克斯蛋白粉奶昔固定给 25% 治疗与护盾强度，再按额外护甲加额外魔抗转化：每 100 点额外双抗再加 35% 治疗与护盾强度。照搬纯软辅装没有额外双抗，直接六件纯肉又几乎没有法强，两边都吃亏。",
+    "category": "机制",
+    "tags": [
+      "通用思路",
+      "蛋白粉奶昔",
+      "Protein Shake",
+      "软辅",
+      "奶盾",
+      "卡尔玛",
+      "拉克丝",
+      "索拉卡",
+      "米利欧",
+      "风女",
+      "迦娜",
+      "璐璐",
+      "萨勒芬妮",
+      "悠米",
+      "娜美",
+      "琴女",
+      "娑娜",
+      "月石再生器",
+      "黎明核心",
+      "死亡之帽",
+      "中娅沙漏",
+      "女妖面纱",
+      "千变者贾修",
+      "振奋铠甲"
+    ],
+    "time": 27,
+    "timeLabel": "00:21–00:40",
+    "image": "assets/frames/bv1fj27zle4m-mechanism.webp",
+    "fullImage": "assets/frames/bv1fj27zle4m-mechanism.jpg",
+    "imageTime": 27,
+    "sections": [
+      {
+        "heading": "公式",
+        "items": [
+          "00:22「蛋白粉奶昔机制：固定+25%治疗与护盾强度」",
+          "00:26「再按额外双抗转化：+0.35%×（额外护甲+额外魔抗）」",
+          "画面：每 100 点额外双抗 → 白嫖 +35% 治疗与护盾强度"
+        ]
+      },
+      {
+        "heading": "两个误区",
+        "items": [
+          "00:31「误区①：照搬纯软辅装（香炉/流水/救赎），0 双抗白白浪费海克斯」",
+          "00:36「误区②：直接六件纯肉叠双抗，结果 0 AP，技能基础奶盾低到离谱」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:22 · 固定 25% 治疗与护盾强度",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=22"
+      },
+      {
+        "label": "00:26 · 按额外双抗转化",
+        "time": 26,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=26"
+      },
+      {
+        "label": "00:31 · 纯软辅装误区",
+        "time": 31,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=31"
+      }
+    ],
+    "bvid": "BV1fJ27zLE4m",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1fj27zle4m-hexes",
+    "title": "海克斯：必拿蛋白粉奶昔，10 位软辅、13 个治疗或护盾技能同一套最优",
+    "summary": "这条讲的是拿到蛋白粉奶昔之后怎么出。画面写明：静态脱战与满层贾修两种工况下，10 位软辅、13 个核心治疗或护盾技能，100% 收敛至同一套。原片没有另列必须搭配的第二个海克斯。",
+    "category": "海克斯",
+    "tags": [
+      "通用思路",
+      "蛋白粉奶昔",
+      "Protein Shake",
+      "软辅",
+      "奶盾",
+      "卡尔玛",
+      "拉克丝",
+      "索拉卡",
+      "米利欧",
+      "风女",
+      "迦娜",
+      "璐璐",
+      "萨勒芬妮",
+      "悠米",
+      "娜美",
+      "琴女",
+      "娑娜",
+      "月石再生器",
+      "黎明核心",
+      "死亡之帽",
+      "中娅沙漏",
+      "女妖面纱",
+      "千变者贾修",
+      "振奋铠甲"
+    ],
+    "time": 45,
+    "timeLabel": "00:41–00:56",
+    "image": "assets/frames/bv1fj27zle4m-hexes.webp",
+    "fullImage": "assets/frames/bv1fj27zle4m-hexes.jpg",
+    "imageTime": 45,
+    "sections": [
+      {
+        "heading": "适用范围",
+        "items": [
+          "00:41「168,245 套合法六神装穷举结果：10 位软辅全员唯一真神」",
+          "画面：10 位软辅 13 个核心治疗/护盾技能 100% 收敛至同一套",
+          "00:50「从索拉卡/风女/璐璐到卡尔玛/拉克丝，13 个技能数学最优解完全一致」"
+        ]
+      },
+      {
+        "heading": "唯一一套",
+        "items": [
+          "00:44「月石+黎明核心+死亡之帽+中娅沙漏+女妖面纱+千变者贾修」",
+          "00:56「562AP + 满贾修 234 双抗 → 127.4% 总疗盾强度 + 月石独立乘区」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:41 · 10 位软辅全员唯一真神",
+        "time": 41,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=41"
+      },
+      {
+        "label": "00:44 · 六神装名单",
+        "time": 44,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=44"
+      },
+      {
+        "label": "00:56 · 面板",
+        "time": 56,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=56"
+      }
+    ],
+    "bvid": "BV1fJ27zLE4m",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1fj27zle4m-build",
+    "title": "出装：月石再生器 → 中娅或女妖 → 补另一件 → 死亡之帽 → 千变者贾修 → 卖鞋补黎明核心",
+    "summary": "实战顺序：第一件月石再生器；第二件看对面主物理还是主法术，先出中娅沙漏或女妖面纱；第三件补另一件；第四件死亡之帽；第五件千变者贾修；第六件卖鞋补黎明核心。要留鞋子时舍掉黎明核心。",
+    "category": "出装",
+    "tags": [
+      "通用思路",
+      "蛋白粉奶昔",
+      "Protein Shake",
+      "软辅",
+      "奶盾",
+      "卡尔玛",
+      "拉克丝",
+      "索拉卡",
+      "米利欧",
+      "风女",
+      "迦娜",
+      "璐璐",
+      "萨勒芬妮",
+      "悠米",
+      "娜美",
+      "琴女",
+      "娑娜",
+      "月石再生器",
+      "黎明核心",
+      "死亡之帽",
+      "中娅沙漏",
+      "女妖面纱",
+      "千变者贾修",
+      "振奋铠甲"
+    ],
+    "time": 150,
+    "timeLabel": "02:14–02:29",
+    "image": "assets/frames/bv1fj27zle4m-build.webp",
+    "fullImage": "assets/frames/bv1fj27zle4m-build.jpg",
+    "imageTime": 150,
+    "sections": [
+      {
+        "heading": "六神装",
+        "items": [
+          "画面终局：月石再生器 + 黎明核心 + 死亡之帽 + 中娅沙漏 + 女妖面纱 + 千变者贾修"
+        ]
+      },
+      {
+        "heading": "实战顺序",
+        "items": [
+          "02:18「①月石再生器（蓝量/技能急速/折射）→ ②中娅沙漏 / 女妖面纱」",
+          "画面第 2 件：看对面主 AD 还是 AP，先出对应件",
+          "02:23「③补齐中娅+女妖双件 → ④死亡之帽」",
+          "02:29「⑤千变者贾修（双抗×1.30 质变）→ ⑥卖鞋补黎明核心」",
+          "画面：前期过渡可用铁板靴 / 水银之靴"
+        ]
+      },
+      {
+        "heading": "留鞋变体",
+        "items": [
+          "02:01「变体②：带铁板靴舍黎明核心；满层自然之力 / 8 秒实化器可进一步冲顶」",
+          "画面留鞋 5 神装：月石 + 帽子 + 中娅 + 女妖 + 贾修 + 铁板靴"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "02:15 · 实战出装顺序",
+        "time": 135,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=135"
+      },
+      {
+        "label": "02:30 · 第 5、6 件",
+        "time": 150,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=150"
+      },
+      {
+        "label": "02:01 · 留鞋舍黎明核心",
+        "time": 121,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=121"
+      }
+    ],
+    "bvid": "BV1fJ27zLE4m",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1fj27zle4m-play",
+    "title": "操作与避坑：不要出振奋铠甲给队友加奶盾；别再盲目出纯肉或纯香炉",
+    "summary": "振奋铠甲的 +25% 只对自身受到的治疗和护盾生效，给队友的治疗和护盾完全不触发。大乱斗对各英雄的减疗、减盾平衡系数是等比缩放，作者称不改变这套最优出装。结尾提醒下次拿到蛋白粉奶昔，不要再盲目出纯肉或纯香炉。",
+    "category": "操作",
+    "tags": [
+      "通用思路",
+      "蛋白粉奶昔",
+      "Protein Shake",
+      "软辅",
+      "奶盾",
+      "卡尔玛",
+      "拉克丝",
+      "索拉卡",
+      "米利欧",
+      "风女",
+      "迦娜",
+      "璐璐",
+      "萨勒芬妮",
+      "悠米",
+      "娜美",
+      "琴女",
+      "娑娜",
+      "月石再生器",
+      "黎明核心",
+      "死亡之帽",
+      "中娅沙漏",
+      "女妖面纱",
+      "千变者贾修",
+      "振奋铠甲"
+    ],
+    "time": 120,
+    "timeLabel": "01:51–02:35",
+    "image": "assets/frames/bv1fj27zle4m-play.webp",
+    "fullImage": "assets/frames/bv1fj27zle4m-play.jpg",
+    "imageTime": 120,
+    "sections": [
+      {
+        "heading": "振奋铠甲",
+        "items": [
+          "01:55「防坑①：振奋铠甲 +25% 仅对自身生效，奶/盾队友完全不触发」"
+        ]
+      },
+      {
+        "heading": "边界与提醒",
+        "items": [
+          "02:08「透明边界③：大乱斗英雄平衡系数等比缩放，不改变最优出装结论」",
+          "02:35「下次刷到蛋白粉奶昔，快去试试中娅+女妖+贾修+帽子」"
+        ]
+      },
+      {
+        "heading": "峰值举例（原片口径）",
+        "items": [
+          "画面：卡尔玛 RE 强化主盾 3178.5；拉克丝 W 1995；索拉卡 W 1334。均为满层贾修加月石的理论峰值，未实测。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "01:55 · 振奋铠甲不触发队友奶盾",
+        "time": 115,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=115"
+      },
+      {
+        "label": "02:08 · 平衡系数不改变排序",
+        "time": 128,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=128"
+      },
+      {
+        "label": "02:35 · 结尾提醒",
+        "time": 155,
+        "url": "https://www.bilibili.com/video/BV1fJ27zLE4m/?t=155"
+      }
+    ],
+    "bvid": "BV1fJ27zLE4m",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1wx2jzpe6k-mechanism",
+    "title": "迷人蝴蝶：18 级 7 只齐射，治疗与护盾强度直接加成总魔伤",
+    "summary": "画面公式：18 级满 7 只蝴蝶总魔伤 = 550 + 55% AP + 5.5% 额外生命 + 16.5 × 治疗与护盾强度（%）。每 1% 疗盾约等于 30 点法强；10% 疗盾等于 +165 伤害，画面称远超死亡之帽收益，而且全吃法穿放大。",
+    "category": "机制",
+    "tags": [
+      "通用思路",
+      "迷人蝴蝶",
+      "Enchanting Butterflies",
+      "蛋白粉奶昔",
+      "歌之权冠",
+      "颂歌冠冕",
+      "女神泪",
+      "黎明核心",
+      "米凯尔的祝福",
+      "炽热香炉",
+      "影焰",
+      "虚空之杖",
+      "深渊面具",
+      "千变者贾修",
+      "败魔",
+      "琴女",
+      "索拉卡",
+      "悠米",
+      "卡尔玛",
+      "风女",
+      "拉克丝",
+      "璐璐"
+    ],
+    "time": 30,
+    "timeLabel": "00:23–00:40",
+    "image": "assets/frames/bv1wx2jzpe6k-mechanism.webp",
+    "fullImage": "assets/frames/bv1wx2jzpe6k-mechanism.jpg",
+    "imageTime": 30,
+    "sections": [
+      {
+        "heading": "公式",
+        "items": [
+          "00:29「7只蝴蝶总魔伤=550+55%AP+5.5%额外生命+」",
+          "00:35「+16.5×治疗与护盾强度（%）！每 1% 疗盾≈30 点法强」",
+          "00:40「10%疗盾=+165伤害 → 远超死亡之帽收益，而且全吃法穿放大」"
+        ]
+      },
+      {
+        "heading": "和蛋白粉奶昔的差别",
+        "items": [
+          "画面：有蛋白粉奶昔时，每 100 额外双抗 +35% 疗盾，再换算蝴蝶伤害。没有奶昔时，不能靠纯双抗把蝴蝶伤害堆起来。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:29 · 7 只蝴蝶公式",
+        "time": 29,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=29"
+      },
+      {
+        "label": "00:35 · 疗盾强度换算",
+        "time": 35,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=35"
+      },
+      {
+        "label": "00:40 · 对比死亡之帽",
+        "time": 40,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=40"
+      }
+    ],
+    "bvid": "BV1Wx2jzpE6k",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1wx2jzpe6k-hexes",
+    "title": "海克斯：必拿迷人蝴蝶；同时拿到蛋白粉奶昔才走双抗肉装加穿透",
+    "summary": "90% 对局更常见的是只有单海克斯迷人蝴蝶、没有蛋白粉奶昔。双海克斯迷人蝴蝶加蛋白粉奶昔是天胡场景，出装会反过来走肉装加穿透。",
+    "category": "海克斯",
+    "tags": [
+      "通用思路",
+      "迷人蝴蝶",
+      "Enchanting Butterflies",
+      "蛋白粉奶昔",
+      "歌之权冠",
+      "颂歌冠冕",
+      "女神泪",
+      "黎明核心",
+      "米凯尔的祝福",
+      "炽热香炉",
+      "影焰",
+      "虚空之杖",
+      "深渊面具",
+      "千变者贾修",
+      "败魔",
+      "琴女",
+      "索拉卡",
+      "悠米",
+      "卡尔玛",
+      "风女",
+      "拉克丝",
+      "璐璐"
+    ],
+    "time": 68,
+    "timeLabel": "00:46–01:48",
+    "image": "assets/frames/bv1wx2jzpe6k-hexes.webp",
+    "fullImage": "assets/frames/bv1wx2jzpe6k-hexes.jpg",
+    "imageTime": 68,
+    "sections": [
+      {
+        "heading": "双海克斯",
+        "items": [
+          "00:46「双海克斯天胡：迷人蝴蝶+蛋白粉奶昔（满层贾修。21.9 万套穷举）」"
+        ]
+      },
+      {
+        "heading": "单海克斯更常见",
+        "items": [
+          "01:43「90% 对局更常见：单海克斯迷人蝴蝶（无蛋白粉奶昔）怎么出？」",
+          "01:49「避坑：无奶昔出纯肉，100 抗仅 315 伤害！纯 AP 大帽流也仅 704」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:46 · 双海克斯天胡",
+        "time": 46,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=46"
+      },
+      {
+        "label": "01:43 · 90% 只有单迷人蝴蝶",
+        "time": 103,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=103"
+      },
+      {
+        "label": "01:49 · 无奶昔别出纯肉",
+        "time": 109,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=109"
+      }
+    ],
+    "bvid": "BV1Wx2jzpE6k",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1wx2jzpe6k-build",
+    "title": "出装：单蝴蝶走黎明核心、歌之权冠、米凯尔、香炉、影焰、虚空之杖",
+    "summary": "只有迷人蝴蝶时，穷举最优是黎明核心 + 歌之权冠 + 米凯尔的祝福 + 炽热香炉 + 影焰 + 虚空之杖。原片画面写「颂歌冠冕（女神泪）」。对照官方装备库，Diadem of Songs 的国服名是「歌之权冠」，本卡正文用官方名，并保留原片写法便于对照。双海克斯时按 700 码内外分开出。",
+    "category": "出装",
+    "tags": [
+      "通用思路",
+      "迷人蝴蝶",
+      "Enchanting Butterflies",
+      "蛋白粉奶昔",
+      "歌之权冠",
+      "颂歌冠冕",
+      "女神泪",
+      "黎明核心",
+      "米凯尔的祝福",
+      "炽热香炉",
+      "影焰",
+      "虚空之杖",
+      "深渊面具",
+      "千变者贾修",
+      "败魔",
+      "琴女",
+      "索拉卡",
+      "悠米",
+      "卡尔玛",
+      "风女",
+      "拉克丝",
+      "璐璐"
+    ],
+    "time": 116,
+    "timeLabel": "01:55–03:05",
+    "image": "assets/frames/bv1wx2jzpe6k-build.webp",
+    "fullImage": "assets/frames/bv1wx2jzpe6k-build.jpg",
+    "imageTime": 116,
+    "sections": [
+      {
+        "heading": "单迷人蝴蝶（90% 对局）",
+        "items": [
+          "01:55「21.9 万套穷举最优：黎明核心+颂歌冠冕+米凯尔+香炉+影焰+虚空」",
+          "画面原文：黎明核心 + 颂歌冠冕（女神泪） + 米凯尔的祝福 + 炽热香炉 + 影焰 + 虚空之杖",
+          "画面：绝不出大帽、绝不出纯肉",
+          "画面：琴女/奶妈/悠米想光速叠 7 只蝴蝶，把米凯尔或香炉换月石再生器加速触发",
+          "02:22 三件套性价比：黎明 + 颂歌冠冕（女神泪） + 法穿鞋"
+        ]
+      },
+      {
+        "heading": "迷人蝴蝶 + 蛋白粉奶昔",
+        "items": [
+          "700 码外满血：千变者贾修 + 败魔 + 冰心 + 兰顿 + 反甲 + 虚空之杖。冰心、反甲是原片简称，官方装备库对应冰霜之心、荆棘之甲",
+          "700 码外残血：千变者贾修 + 败魔 + 兰顿 + 反甲 + 影焰 + 虚空之杖",
+          "700 码内满血：贾修 + 败魔 + 兰顿 + 反甲 + 深渊面具 + 虚空之杖",
+          "700 码内残血：把反甲换成影焰",
+          "02:59「700 码内必出深渊面具；700 码外满血 5 肉虚空 / 残血 4 抗影焰虚空」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "01:55 · 单蝴蝶最优六件",
+        "time": 115,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=115"
+      },
+      {
+        "label": "01:08 · 双海克斯三强",
+        "time": 68,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=68"
+      },
+      {
+        "label": "02:50 · 三场景速查表",
+        "time": 170,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=170"
+      },
+      {
+        "label": "02:22 · 三件套",
+        "time": 142,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=142"
+      }
+    ],
+    "bvid": "BV1Wx2jzpE6k",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1wx2jzpe6k-play",
+    "title": "操作与避坑：单蝴蝶绝不出大帽、绝不出纯肉；双海克斯肉装会明显降低治疗量",
+    "summary": "单迷人蝴蝶时画面写绝不出大帽、绝不出纯肉。双海克斯走蝴蝶肉装时，单发伤害上去了，但索拉卡 W 奶量会从上期的 1334 降到 633～737。队伍还要保治疗时，不要把双海克斯伤害装当成奶盾装。",
+    "category": "操作",
+    "tags": [
+      "通用思路",
+      "迷人蝴蝶",
+      "Enchanting Butterflies",
+      "蛋白粉奶昔",
+      "歌之权冠",
+      "颂歌冠冕",
+      "女神泪",
+      "黎明核心",
+      "米凯尔的祝福",
+      "炽热香炉",
+      "影焰",
+      "虚空之杖",
+      "深渊面具",
+      "千变者贾修",
+      "败魔",
+      "琴女",
+      "索拉卡",
+      "悠米",
+      "卡尔玛",
+      "风女",
+      "拉克丝",
+      "璐璐"
+    ],
+    "time": 100,
+    "timeLabel": "01:35–02:56",
+    "image": "assets/frames/bv1wx2jzpe6k-play.webp",
+    "fullImage": "assets/frames/bv1wx2jzpe6k-play.jpg",
+    "imageTime": 170,
+    "sections": [
+      {
+        "heading": "取舍",
+        "items": [
+          "01:35「真实取舍：蝴蝶肉装单发轰 3089，但索拉卡 W 奶量 633~737（上期 1334）」"
+        ]
+      },
+      {
+        "heading": "单蝴蝶避坑",
+        "items": [
+          "画面速查：绝不出大帽、绝不出纯肉",
+          "01:49「无奶昔出纯肉，100 抗仅 315 伤害」"
+        ]
+      },
+      {
+        "heading": "叠层",
+        "items": [
+          "画面：琴女/奶妈/悠米想光速叠满 7 只蝴蝶，可将米凯尔或香炉换成月石再生器加速触发"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "01:35 · 奶量取舍",
+        "time": 95,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=95"
+      },
+      {
+        "label": "02:50 · 绝不出大帽、绝不出纯肉",
+        "time": 170,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=170"
+      },
+      {
+        "label": "01:49 · 无奶昔纯肉刮痧",
+        "time": 109,
+        "url": "https://www.bilibili.com/video/BV1Wx2jzpE6k/?t=109"
+      }
+    ],
+    "bvid": "BV1Wx2jzpE6k",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv14rslzpeyn-mechanism",
+    "title": "大法师：放一个技能，随机给另一个技能减原冷却的 30%",
+    "summary": "核心原理：放一个技能，随机给另一个减冷却，减的是原冷却的三成。所以打团只按图上两个键。等级点高了，原冷却变短，返还反而少，直接卡死。",
+    "category": "机制",
+    "tags": [
+      "通用思路",
+      "大法师",
+      "技能急速",
+      "寒冰",
+      "时光",
+      "宝石",
+      "锐雯",
+      "提莫",
+      "机器人",
+      "婕拉",
+      "龙女",
+      "大树",
+      "女枪",
+      "潘森",
+      "巨魔",
+      "蜘蛛",
+      "米利欧",
+      "牛头",
+      "莫甘娜",
+      "杰斯",
+      "螳螂",
+      "皇子",
+      "瑞兹",
+      "EZ",
+      "奇亚娜",
+      "狮子狗",
+      "蛮王",
+      "时光之杖",
+      "黯炎火炬",
+      "炽天使之拥",
+      "星界驱驰",
+      "帝国指令",
+      "残疫",
+      "心之钢",
+      "狂徒铠甲",
+      "狂妄",
+      "青龙刀",
+      "魔切"
+    ],
+    "time": 8,
+    "timeLabel": "00:08–00:20",
+    "image": "assets/frames/bv14rslzpeyn-mechanism.webp",
+    "fullImage": "assets/frames/bv14rslzpeyn-mechanism.jpg",
+    "imageTime": 8,
+    "sections": [
+      {
+        "heading": "原理",
+        "items": [
+          "画面：「放技能 → 随机减另一技能，返还『原冷却 30%』」",
+          "00:10 口播：放一个技能，随机给另一个减冷却，减的是原冷却的三成"
+        ]
+      },
+      {
+        "heading": "控级",
+        "items": [
+          "画面：「①打团只按图上两个键！②别乱升满 → 原 CD 变短直接卡死！」",
+          "00:15 口播：打团只按核心那两个键，千万别乱点技能",
+          "00:19 口播：等级点高了，原冷却变短，返还反而少，直接卡死"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:08 · 返还原冷却 30%",
+        "time": 8,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=8"
+      },
+      {
+        "label": "00:16 · 只按两个键、别乱升满",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=16"
+      }
+    ],
+    "bvid": "BV14rSLzPEyN",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv14rslzpeyn-hexes",
+    "title": "海克斯：大法师；24 英雄按图上两个技能互刷",
+    "summary": "必拿大法师。一图流列出 24 个英雄及各自要按的两个技能。绿色英雄名表示拿了之后胜率暴涨，画面能确认的绿名是寒冰、时光、宝石。片尾 01:08 起的第三方辅助软件推广不收录。",
+    "category": "海克斯",
+    "tags": [
+      "通用思路",
+      "大法师",
+      "技能急速",
+      "寒冰",
+      "时光",
+      "宝石",
+      "锐雯",
+      "提莫",
+      "机器人",
+      "婕拉",
+      "龙女",
+      "大树",
+      "女枪",
+      "潘森",
+      "巨魔",
+      "蜘蛛",
+      "米利欧",
+      "牛头",
+      "莫甘娜",
+      "杰斯",
+      "螳螂",
+      "皇子",
+      "瑞兹",
+      "EZ",
+      "奇亚娜",
+      "狮子狗",
+      "蛮王",
+      "时光之杖",
+      "黯炎火炬",
+      "炽天使之拥",
+      "星界驱驰",
+      "帝国指令",
+      "残疫",
+      "心之钢",
+      "狂徒铠甲",
+      "狂妄",
+      "青龙刀",
+      "魔切"
+    ],
+    "time": 62,
+    "timeLabel": "00:00–01:06",
+    "image": "assets/frames/bv14rslzpeyn-hexes.webp",
+    "fullImage": "assets/frames/bv14rslzpeyn-hexes.jpg",
+    "imageTime": 62,
+    "sections": [
+      {
+        "heading": "24 英雄与双键",
+        "items": [
+          "寒冰：E、R，E 点 4 级",
+          "时光：Q、W",
+          "宝石：W、R",
+          "锐雯：Q、W、E",
+          "提莫：W、R",
+          "机器人：W、R",
+          "婕拉：Q、E",
+          "龙女：W、E",
+          "大树：E、R",
+          "女枪：W、E",
+          "潘森：W、Q",
+          "巨魔：W、E",
+          "蜘蛛：Q、E",
+          "米利欧：Q、E",
+          "牛头：W、Q",
+          "莫甘娜：Q、W",
+          "杰斯：Q、E",
+          "螳螂：W、E",
+          "皇子：E、W",
+          "瑞兹：Q、E",
+          "EZ：Q、R",
+          "奇亚娜：Q、W",
+          "狮子狗：W、E",
+          "蛮王：Q、E，E 点 1 级"
+        ],
+        "text": "技能键按一图流画面标注。锐雯画面标了 Q、W、E 三个键，其余多为两个键。"
+      },
+      {
+        "heading": "不收录",
+        "items": [
+          "片尾推广段不收录，本卡只保留一图流的 24 英雄与双键。"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "01:02 · 大法师一图流",
+        "time": 62,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=62"
+      },
+      {
+        "label": "00:00 · 开场",
+        "time": 0,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=0"
+      }
+    ],
+    "bvid": "BV14rSLzPEyN",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv14rslzpeyn-build",
+    "title": "出装：先堆技能急速；时光、寒冰、战士刺客、宝石各有代表装",
+    "summary": "全英雄出装第一铁律是先堆技能急速。时光：时光杖 + 火炬 + 大天使 + 星界，Q 留 1 级、满 W。大招流寒冰、提莫、机器人：帝国指令 + 残疫。锐雯、奇亚娜、巨魔：狂妄 + 青龙刀 + 魔切。宝石走 W、R：心之钢 + 狂徒。",
+    "category": "出装",
+    "tags": [
+      "通用思路",
+      "大法师",
+      "技能急速",
+      "寒冰",
+      "时光",
+      "宝石",
+      "锐雯",
+      "提莫",
+      "机器人",
+      "婕拉",
+      "龙女",
+      "大树",
+      "女枪",
+      "潘森",
+      "巨魔",
+      "蜘蛛",
+      "米利欧",
+      "牛头",
+      "莫甘娜",
+      "杰斯",
+      "螳螂",
+      "皇子",
+      "瑞兹",
+      "EZ",
+      "奇亚娜",
+      "狮子狗",
+      "蛮王",
+      "时光之杖",
+      "黯炎火炬",
+      "炽天使之拥",
+      "星界驱驰",
+      "帝国指令",
+      "残疫",
+      "心之钢",
+      "狂徒铠甲",
+      "狂妄",
+      "青龙刀",
+      "魔切"
+    ],
+    "time": 28,
+    "timeLabel": "00:22–00:50",
+    "image": "assets/frames/bv14rslzpeyn-build.webp",
+    "fullImage": "assets/frames/bv14rslzpeyn-build.jpg",
+    "imageTime": 28,
+    "sections": [
+      {
+        "heading": "总铁律",
+        "items": [
+          "00:22「全英雄出装第一铁律：装备先堆技能急速」"
+        ]
+      },
+      {
+        "heading": "代表出装",
+        "items": [
+          "00:28 画面：「法系 T0 时光：Q1 满 W。时光杖+火炬+大天使+星界」",
+          "00:37 画面：「大招流寒冰（E 卡 4 级）/提莫/机器人。帝国指令+残疫拉满急速，全图无限大招」",
+          "00:46 画面：「锐雯/奇亚娜/巨魔：狂妄+青龙刀+魔切。宝石 WR：心之钢+狂徒又肉又无限大」"
+        ],
+        "text": "时光杖、火炬、大天使、星界按原片简称，对应时光之杖、黯炎火炬、炽天使之拥、星界驱驰。"
+      }
+    ],
+    "references": [
+      {
+        "label": "00:22 · 先堆技能急速",
+        "time": 22,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=22"
+      },
+      {
+        "label": "00:28 · 时光出装",
+        "time": 28,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=28"
+      },
+      {
+        "label": "00:37 · 寒冰提莫机器人",
+        "time": 37,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=37"
+      },
+      {
+        "label": "00:46 · 锐雯奇亚娜巨魔与宝石",
+        "time": 46,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=46"
+      }
+    ],
+    "bvid": "BV14rSLzPEyN",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv14rslzpeyn-play",
+    "title": "操作：只按图上两个键；蛮王要卡 E 1 级且急速门槛高，别盲拿",
+    "summary": "打团只按图上两个核心键，不要乱点别的技能，也不要把该停的技能升满。蛮王画面写 E 点 1 级，并写门槛太高别盲拿。视频简介写蛮王 E 卡 1 级，并给出 193 急速门槛；口播只说门槛超高，没有清楚读出 193。",
+    "category": "操作",
+    "tags": [
+      "通用思路",
+      "大法师",
+      "技能急速",
+      "寒冰",
+      "时光",
+      "宝石",
+      "锐雯",
+      "提莫",
+      "机器人",
+      "婕拉",
+      "龙女",
+      "大树",
+      "女枪",
+      "潘森",
+      "巨魔",
+      "蜘蛛",
+      "米利欧",
+      "牛头",
+      "莫甘娜",
+      "杰斯",
+      "螳螂",
+      "皇子",
+      "瑞兹",
+      "EZ",
+      "奇亚娜",
+      "狮子狗",
+      "蛮王",
+      "时光之杖",
+      "黯炎火炬",
+      "炽天使之拥",
+      "星界驱驰",
+      "帝国指令",
+      "残疫",
+      "心之钢",
+      "狂徒铠甲",
+      "狂妄",
+      "青龙刀",
+      "魔切"
+    ],
+    "time": 55,
+    "timeLabel": "00:16–00:57",
+    "image": "assets/frames/bv14rslzpeyn-play.webp",
+    "fullImage": "assets/frames/bv14rslzpeyn-play.jpg",
+    "imageTime": 55,
+    "sections": [
+      {
+        "heading": "操作",
+        "items": [
+          "画面：「只按双键别乱升级！等级点高 → 原 CD 变短 → 直接卡死！」"
+        ]
+      },
+      {
+        "heading": "蛮王反例",
+        "items": [
+          "00:55 画面：「避坑：蛮王要卡 E1 + 超高急速。门槛太高别盲拿，纯纯陷阱！」",
+          "简介：「避坑反例：蛮王（E卡1级 + 193超高急速门槛）」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:16 · 只按双键",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=16"
+      },
+      {
+        "label": "00:55 · 蛮王别盲拿",
+        "time": 55,
+        "url": "https://www.bilibili.com/video/BV14rSLzPEyN/?t=55"
+      }
+    ],
+    "bvid": "BV14rSLzPEyN",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1tecuzpeoc-mechanism",
+    "title": "泰坦的坚决：叠层靠回血，不是靠坦度",
+    "summary": "作者说泰坦的坚决不是靠坦度叠层，靠的是回血，并称这是这个海克斯唯一的秘密。封面海克斯说明写：在承受或造成伤害时获得层数，每 10 层获得适应之力、护甲、魔法抗性、体型和韧性。",
+    "category": "机制",
+    "tags": [
+      "通用思路",
+      "泰坦的坚决",
+      "无终恨意",
+      "峡谷制造者",
+      "裂隙制造者",
+      "千变者贾修",
+      "贾修",
+      "叠层"
+    ],
+    "time": 12,
+    "timeLabel": "00:10–00:14",
+    "image": "assets/frames/bv1tecuzpeoc-mechanism.webp",
+    "fullImage": "assets/frames/bv1tecuzpeoc-mechanism.jpg",
+    "imageTime": 12,
+    "sections": [
+      {
+        "heading": "叠层",
+        "items": [
+          "00:10「第二个是峡谷制造者，泰坦的坚决不是靠坦度叠层，靠的是回血」",
+          "00:14「是这海克斯唯一的秘密」"
+        ]
+      },
+      {
+        "heading": "封面说明",
+        "items": [
+          "封面：「在承受或造成伤害时获得层数。每10层，获得适应之力、护甲、魔法抗性、体型和韧性。」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:10 · 不是靠坦度，靠回血",
+        "time": 10,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=10"
+      },
+      {
+        "label": "00:00 · 封面",
+        "time": 0,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=0"
+      }
+    ],
+    "bvid": "BV1TECuzPEoC",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1tecuzpeoc-hexes",
+    "title": "海克斯：泰坦的坚决，三件必出是无终恨意、峡谷制造者、贾修",
+    "summary": "开场：泰坦的坚决想要玩得爽，这三件装备必须出。第一件无终恨意，作者称它是唯一能够帮泰坦自动叠层的装备，可以大幅度防止层数掉落。",
+    "category": "海克斯",
+    "tags": [
+      "通用思路",
+      "泰坦的坚决",
+      "无终恨意",
+      "峡谷制造者",
+      "裂隙制造者",
+      "千变者贾修",
+      "贾修",
+      "叠层"
+    ],
+    "time": 4,
+    "timeLabel": "00:00–00:09",
+    "image": "assets/frames/bv1tecuzpeoc-hexes.webp",
+    "fullImage": "assets/frames/bv1tecuzpeoc-hexes.jpg",
+    "imageTime": 4,
+    "sections": [
+      {
+        "heading": "三件",
+        "items": [
+          "00:00「泰坦的坚决想要玩得爽，这三件装备必须出」",
+          "00:02「第一个就是无终恨意，它是唯一能够帮泰坦自动叠层的装备」",
+          "00:06「可以大幅度防止层数掉落」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:00 · 三件必须出",
+        "time": 0,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=0"
+      },
+      {
+        "label": "00:04 · 无终恨意自动叠层",
+        "time": 4,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=4"
+      }
+    ],
+    "bvid": "BV1TECuzPEoC",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1tecuzpeoc-build",
+    "title": "出装：无终恨意、峡谷制造者、千变者贾修",
+    "summary": "三件依次是无终恨意、峡谷制造者、贾修。峡谷制造者能回血，还能把泰坦的自适应之力转换成法强，物理英雄也必须出。贾修在战斗状态下提升 30% 双抗，泰坦叠出的双抗越多，贾修给的也就越多。画面装备名是「峡谷制造者」，官方装备库 Riftmaker 的国服名是「裂隙制造者」。",
+    "category": "出装",
+    "tags": [
+      "通用思路",
+      "泰坦的坚决",
+      "无终恨意",
+      "峡谷制造者",
+      "裂隙制造者",
+      "千变者贾修",
+      "贾修",
+      "叠层"
+    ],
+    "time": 16,
+    "timeLabel": "00:02–00:38",
+    "image": "assets/frames/bv1tecuzpeoc-build.webp",
+    "fullImage": "assets/frames/bv1tecuzpeoc-build.jpg",
+    "imageTime": 16,
+    "sections": [
+      {
+        "heading": "无终恨意",
+        "items": [
+          "画面：「无终恨意　自动叠层」"
+        ]
+      },
+      {
+        "heading": "峡谷制造者",
+        "items": [
+          "00:14「峡谷制造者不光能回血」",
+          "00:18「还能把泰坦的自适应之力转换成法强，物理英雄也必须出」",
+          "00:22「因为伤害少了，回血还在，才能持续性叠层」",
+          "00:29「峡谷制造者是泰坦坚决胜率最高的装备，没有之一」",
+          "画面胜率 52.5%，为原片展示，未复测"
+        ]
+      },
+      {
+        "heading": "贾修",
+        "items": [
+          "00:32「第三个就是贾修，战斗状态下提升 30% 的双抗」",
+          "00:35「泰坦叠出的双抗越多，贾修给的也就越多」",
+          "画面简称「贾修」，对应千变者贾修"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:04 · 无终恨意",
+        "time": 4,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=4"
+      },
+      {
+        "label": "00:16 · 峡谷制造者",
+        "time": 16,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=16"
+      },
+      {
+        "label": "00:33 · 贾修双抗提升 30%",
+        "time": 33,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=33"
+      }
+    ],
+    "bvid": "BV1TECuzPEoC",
+    "hero": "通用思路"
+  },
+  {
+    "id": "bv1tecuzpeoc-play",
+    "title": "操作：物理英雄也要出峡谷制造者，靠回血把层数一直叠上去",
+    "summary": "物理英雄也必须出峡谷制造者：伤害少了，回血还在，才能持续叠层。作者称峡谷制造者是泰坦的坚决胜率最高的装备。结尾是调侃，没有另给操作连招。",
+    "category": "操作",
+    "tags": [
+      "通用思路",
+      "泰坦的坚决",
+      "无终恨意",
+      "峡谷制造者",
+      "裂隙制造者",
+      "千变者贾修",
+      "贾修",
+      "叠层"
+    ],
+    "time": 26,
+    "timeLabel": "00:18–00:40",
+    "image": "assets/frames/bv1tecuzpeoc-play.webp",
+    "fullImage": "assets/frames/bv1tecuzpeoc-play.jpg",
+    "imageTime": 26,
+    "sections": [
+      {
+        "heading": "物理英雄",
+        "items": [
+          "00:18「物理英雄也必须出」",
+          "00:22「因为伤害少了，回血还在，才能持续性的叠层」"
+        ]
+      },
+      {
+        "heading": "胜率口径",
+        "items": [
+          "00:26「而且我告诉你一个秘密」",
+          "00:29「峡谷制造者是泰坦坚决胜率最高的装备没有之一」"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "00:18 · 物理英雄也必须出",
+        "time": 18,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=18"
+      },
+      {
+        "label": "00:29 · 胜率最高的装备",
+        "time": 29,
+        "url": "https://www.bilibili.com/video/BV1TECuzPEoC/?t=29"
+      }
+    ],
+    "bvid": "BV1TECuzPEoC",
+    "hero": "通用思路"
   }
 ]
