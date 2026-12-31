@@ -1,5 +1,5 @@
-/* 海斗焚决离线缓存。版本名与 index.html 的 ?v=20261231-2 同步。 */
-const CACHE = 'haidou-playbook-20261231-2';
+/* 海斗焚决离线缓存。版本名与 index.html 的 ?v=20261231-3 同步。 */
+const CACHE = 'haidou-playbook-20261231-3';
 const CORE = [
   './',
   './index.html',
