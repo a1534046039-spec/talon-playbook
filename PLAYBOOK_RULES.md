@@ -134,7 +134,7 @@ window.VIDEOS = [ ...与 catalog.json 相同的数组... ];
 - 缓存版本名与页面查询参数同步递增：
   - 页面：`?v=YYYYMMDD-N`
   - Service Worker：`haidou-playbook-YYYYMMDD-N`
-- 当前版本：`20261231-3`，缓存名 `haidou-playbook-20261231-3`。
+- 当前版本：`20270102-1`，缓存名 `haidou-playbook-20270102-1`。
 - 每次改 `index.html` / `style.css` / `app.js` / `data.js` / `catalog.js` / `hero-aliases.js` / `sw.js` 时，同步升高 `N`，并改 `sw.js` 的 `CACHE`。
 
 ## 7. 性能
